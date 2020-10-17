@@ -10,7 +10,7 @@ TEE Mining
 [Chương trình Người theo dõi Phala](https://github.com/users/Antoniaiaiaiaia/projects/2)
 
 ### `📗Thông tin`
-[Whitepaper kỹ thuật](https://files.phala.network/phala-paper.pdf)
+[Whitepaper kỹ thuật](https://files.phala.network/phala-paper.pdf)   
 [Whitepaper nền kinh tế](https://files.phala.network/phala-token-economics-en.pdf)
 
 </div>
