@@ -48,5 +48,32 @@ Trong hệ thống khai thác Ma trận, có năm cách để nhận được gi
 
 Vai trò | Mô tả | Tỷ lệ lý tưởng | Ngưỡng | Độ khó
 ---|---|---|---|---
-Thợ đào TEE trực tuyến|Trực tuyến lâu dài, cung cấp sức mạnh tính toán cho mạng Phala|Dự phòng PC Intel hỗ trợ SGX|Trung bình
-Thợ đào TEE
+Thợ đào TEE trực tuyến|Trực tuyến lâu dài, cung cấp sức mạnh tính toán cho mạng Phala|40%|Dự phòng PC Intel hỗ trợ SGX|Trung bình
+Máy tính khai thác TEE|Chịu trách nhiệm xử lý các tác vụ mạng|5%|Dự phòng PC Intel hỗ trợ SGX|Trung bình
+Đóng góp dữ liệu|Đóng góp dữ liệu của chính mình cho các sản phẩm Phala|5%|Có thể sử dụng W3A|Thấp
+Phát triển hệ sinh thái|Phát triển trên Mạng Phala|20%|Có kinh nghiệm phát triển|Cao
+Giao dịch dữ liệu|Sử dụng tài nguyên mạng Phala để phân tích hoặc cho thuê dữ liệu|5%|Nhu cầu phân tích dữ liệu|Thấp
+
+Trước khi hệ thống khai thác được khởi chạy hoàn toàn, thiết kế cụ thể có thể được xem trong [Phala Economic Whitepaper](https://files.phala.network/phala-token-economics-en.pdf)
+
+### LockDrop: 90 triệu
+Chúng tôi hy vọng việc phân phối mã thông báo của chúng tôi công bằng nhất có thể trong khi thông qua chi phí cơ hội, lọc những người dùng mục tiêu nhận ra và đánh giá cao tầm nhìn của Phala. Kết hợp mục đích thiết kế của Phala, chúng tôi quyết định tổ chức ba đợt PHA LockDrops:
+* [Đặt cọc KSM cho các nút Phala để nhận phần thưởng đặt cọc KSM và airdrop PHA](https://medium.com/phala-network/ksm-pha-stakedrop-guide-c979d01899c1) (Đã kết thúc);
+* Tham dự phiên đấu giá parachain đầu tiên (IPO) (dành cho người dùng nắm giữ DOT);
+* Khóa FIL (hoặc các giao thức lưu trữ phi tập trung khác) để nhận airdrop.
+
+Khoảng cách giữa mỗi đợt sẽ là 6 tháng. Chúng tôi sẽ phân phối 9% PHA theo cách này.
+### Tham gia vào Testnet
+Testnet của Phala sẽ được khởi chạy theo 4 giai đoạn, và các chức năng của mainnet sẽ được khởi chạy lần lượt để đảm bảo việc khởi chạy thành công của mạng chính.
+* PoC-1: Tài sản riêng, Chuyển khoản riêng
+* [PoC-2 'Rorschach'](https://khuongphanbccore.medium.com/100-000-pha-ph%C3%A2n-ph%E1%BB%91i-cho-node-%C4%91ang-ch%E1%BA%A1y-tr%C3%AAn-testnet-rorchach-d7f8b16609d4): NPoS, nút, quản trị trực tuyến, chuyển giao tài sản giữa sáng và tối
+* PoC-3: Khai thác testnet
+* PoC-4: Hệ thống phân tích dữ liệu phi tập trung W3A
+
+Mỗi phiên bản của testnet sẽ phát hành nhiều phần thưởng PHA với ngưỡng tham gia thấp để khuyến khích mọi người trải nghiệm sức hấp dẫn của Phala. Để có được PHA, nó rất được khuyến khích.
+### Vốn cổ phần tư nhân (150 triệu)
+Vốn cổ phần tư nhân của Phala chỉ mở cho các tổ chức. Hiện tại, nó đã được bán hết.
+### Phát triển cộng đồng
+Ngoài những điều trên, PHA cũng có thể nhận được thông qua hệ thống phát triển cộng đồng.
+#### Chương trình Người theo dõi
+Để đáp lại tốt hơn cho những thành viên tin tưởng vào Phala và sẵn sàng dành thời gian để xây dựng cộng đồng Phala, Phala đã phát hành [Chương trình Người theo dõi](https://medium.com/phala-network/phala-watchman-program-building-a-web3-0-trustless-world-with-phala-36900be308c4?source=collection_home---4------0-----------------------). Có nhiều cách để Người theo dõi kiếm được PHA, có thể là dịch các tài liệu và hướng dẫn về Phala sang ngôn ngữ đích và cập nhật, hoặc lãnh đạo một nhóm cộng đồng địa phương hoặc cung cấp hỗ trợ kỹ thuật, v.v. Để biết thêm thông tin, vui lòng tham khảo [Cùng nhau xây dựng Phala](https://github.com/Antoniaiaiaiaia?tab=projects).
