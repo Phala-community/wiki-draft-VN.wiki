@@ -2,7 +2,7 @@ Mã thông báo gốc của Phala được đặt tên là “PHA” và số ti
 
 * [Ứng dụng của Mã thông báo PHA](https://github.com/Phala-community/wiki-draft-VN/wiki/M%C3%A3-th%C3%B4ng-b%C3%A1o-M%E1%BA%A1ng-Phala:-PHA#ứng-dụng-của-mã-thông-báo-PHA)
 * [Giá trị thu thập bởi Phala Network](https://github.com/Phala-community/wiki-draft-VN/wiki/M%C3%A3-th%C3%B4ng-b%C3%A1o-M%E1%BA%A1ng-Phala:-PHA#Giá-trị-thu-thập-bởi-Mạng-Phala)
-* [Thiết kế kinh tế Phala](https://github.com/Phala-community/wiki-draft-VN/wiki/M%C3%A3-th%C3%B4ng-b%C3%A1o-M%E1%BA%A1ng-Phala:-PHA#Thiết-kế-kinh-tế-Phala)
+* [Thiết kế nền kinh tế Phala](https://github.com/Phala-community/wiki-draft-VN/wiki/M%C3%A3-th%C3%B4ng-b%C3%A1o-M%E1%BA%A1ng-Phala:-PHA#Thiết-kế-nền-kinh-tế-Phala)
 * [Làm thế nào để nhận PHA](https://github.com/Phala-community/wiki-draft-VN/wiki/M%C3%A3-th%C3%B4ng-b%C3%A1o-M%E1%BA%A1ng-Phala:-PHA#Làm-thế-nào-để-nhận-PHA)
 
 ***
@@ -30,12 +30,23 @@ Hợp đồng giao dịch dữ liệu được chuẩn hóa của Phala xác đ�
 
 Để xây dựng một thị trường lành mạnh và bền vững, nó đòi hỏi thiết kế cấp cao nhất và hỗ trợ hoạt động lâu dài. Phala sẽ tích hợp cơ sở hạ tầng cơ bản của giao dịch dữ liệu vào một giao thức chuẩn hóa. Một thị trường dữ liệu hoạt động tốt như vậy sẽ là một trong những tài nguyên quan trọng nhất được cung cấp như một phân khúc doanh thu thương mại có lợi nhuận đồng thời hoạt động như một ứng dụng cấp hệ thống.
 
-## Thiết kế kinh tế Phala
+## Thiết kế nền kinh tế Phala
 Để biết các vai trò, sự đồng thuận, cơ chế lạm phát, vui lòng tham khảo [Economic Whitepaper](https://files.phala.network/phala-token-economics-en.pdf)
 
 ## Làm thế nào để nhận PHA
 Khung quy tắc phân phối mã thông báo của Mạng Phala như sau:
 Mô-đun phân bổ | Tỉ lệ Phân bổ | Phương pháp phân bổ
---- | --- | ---
-Khai thác ma trận|70%|Thông qua khai thác được tham gia bởi những người thực thi tính toán (chẳng hạn như người khai thác TEE), chủ sở hữu dữ liệu và người tiêu dùng dữ liệu. 70% PHA khai thác ban đầu là cố định và sẽ không nằm trong phân phối lạm phát.
+:-: | :-: | :-:
+Khai thác ma trận| 70%|Thông qua khai thác được tham gia bởi những người thực thi tính toán (chẳng hạn như người khai thác TEE), chủ sở hữu dữ liệu và người tiêu dùng dữ liệu. 70% PHA khai thác ban đầu là cố định và sẽ không nằm trong phân phối lạm phát.
 Airdrop tới người dùng mục tiêu|9%|Thông qua việc đặt cọc KSM, DOT và FIL. PHA sẽ được mở khóa và phát hành theo “cách sử dụng” của các nhà phát triển trên mạng Phala
+Phần thưởng khi tham gia testnet|1%|Để tham gia rộng rãi vào testnet
+Bán Private|15%|Để trang trải chi phí phát triển và quảng bá của Phala. Chúng tôi sẽ không thực hiện bất kỳ hoạt động gây quỹ trực tiếp nào. Phần này của PHA sẽ được mở khóa 30% sau khi mạng chính được khởi chạy, 25% sau mỗi 6 tháng và 20% trong 6 tháng cuối.
+Phần thưởng đội|5%|Như động lực cho các nhóm phát triển. 10% của phần này sẽ được mở khóa sau khi mạng chính được khởi chạy, sau đó 5% mỗi tháng.
+
+### Khai thác ma trận: 700 triệu
+Trong hệ thống khai thác Ma trận, có năm cách để nhận được giải thưởng PHA:
+
+Vai trò | Mô tả | Tỷ lệ lý tưởng | Ngưỡng | Độ khó
+---|---|---|---|---
+Thợ đào TEE trực tuyến|Trực tuyến lâu dài, cung cấp sức mạnh tính toán cho mạng Phala|Dự phòng PC Intel hỗ trợ SGX|Trung bình
+Thợ đào TEE
