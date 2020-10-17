@@ -3,9 +3,14 @@
 
 ### `💻Phala Network`
 [Trang web chính thức](https://phala.network/)
-PHA
-Testnet
-Node Tutorials
+[PHA](https://github.com/Phala-community/wiki-draft-VN/wiki/M%C3%A3-th%C3%B4ng-b%C3%A1o-M%E1%BA%A1ng-Phala:-PHA)
+[Testnet](https://app.phala.network/#/staking)
+[Hướng dẫn nút](https://wiki.phala.network/en-us/)
 TEE Mining
-Phala Watchman Program
+[Chương trình Người theo dõi Phala](https://github.com/users/Antoniaiaiaiaia/projects/2)
+
+### `📗Thông tin`
+[Whitepaper kỹ thuật](https://files.phala.network/phala-paper.pdf)
+[Whitepaper nền kinh tế](https://files.phala.network/phala-token-economics-en.pdf)
+
 </div>
