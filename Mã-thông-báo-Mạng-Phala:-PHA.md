@@ -2,8 +2,8 @@ Mã thông báo gốc của Phala được đặt tên là “PHA” và số ti
 
 * [Ứng dụng của Mã thông báo PHA](https://github.com/Phala-community/wiki-draft-VN/wiki/M%C3%A3-th%C3%B4ng-b%C3%A1o-M%E1%BA%A1ng-Phala:-PHA#ứng-dụng-của-mã-thông-báo-PHA)
 * [Giá trị thu thập bởi Phala Network](https://github.com/Phala-community/wiki-draft-VN/wiki/M%C3%A3-th%C3%B4ng-b%C3%A1o-M%E1%BA%A1ng-Phala:-PHA#Giá-trị-thu-thập-bởi-Mạng-Phala)
-Phala Economic Design
-How to Get PHA
+* [Thiết kế kinh tế Phala](https://github.com/Phala-community/wiki-draft-VN/wiki/M%C3%A3-th%C3%B4ng-b%C3%A1o-M%E1%BA%A1ng-Phala:-PHA#Thiết-kế-kinh-tế-Phala)
+* [Làm thế nào để nhận PHA](https://github.com/Phala-community/wiki-draft-VN/wiki/M%C3%A3-th%C3%B4ng-b%C3%A1o-M%E1%BA%A1ng-Phala:-PHA#Làm-thế-nào-để-nhận-PHA)
 
 ***
 ## Ứng dụng của Mã thông báo PHA
@@ -20,3 +20,22 @@ Giá trị được PHA thu nhận là tài nguyên trong mạng và trao đổi
 * Tài nguyên lưu trữ ngoài chuỗi
 
 Ngoài ra, Phala nắm bắt giá trị của việc trao đổi dữ liệu thông qua một tập hợp các hợp đồng tiêu chuẩn hóa với giao dịch dữ liệu là khả năng cốt lõi của nó
+
+## Giá trị của giao dịch dữ liệu
+Hợp đồng giao dịch dữ liệu được chuẩn hóa của Phala xác định các vai trò sau và có các ưu đãi tương ứng:
+* Chủ sở hữu dữ liệu: có 100% quyền sở hữu đối với dữ liệu của mình. Đảm bảo quyền xóa, chuyển và bán dữ liệu. Chủ sở hữu dữ liệu cũng có thể thu lợi từ dữ liệu nếu dữ liệu được một số bên thứ ba cho phép sử dụng.
+* Người dùng dữ liệu: có thể mua dữ liệu dưới cơ sở tuân thủ và đạt được giá trị thông qua phân tích. Trong số đó, việc theo dõi độ tin cậy của các nguồn dữ liệu là một điểm khó khăn mà không ai giải quyết được.
+* Nhà phát triển: phát triển các sản phẩm phân tích dữ liệu chất lượng cao cho người tiêu dùng dữ liệu. Họ nên được tài trợ hợp lý để duy trì một thị trường lành mạnh.
+* Nhà phát triển nền tảng: các hoạt động và hỗ trợ là cần thiết để cho phép các vai trò được đề cập được thỏa mãn và thể hiện đầy đủ.
+
+Để xây dựng một thị trường lành mạnh và bền vững, nó đòi hỏi thiết kế cấp cao nhất và hỗ trợ hoạt động lâu dài. Phala sẽ tích hợp cơ sở hạ tầng cơ bản của giao dịch dữ liệu vào một giao thức chuẩn hóa. Một thị trường dữ liệu hoạt động tốt như vậy sẽ là một trong những tài nguyên quan trọng nhất được cung cấp như một phân khúc doanh thu thương mại có lợi nhuận đồng thời hoạt động như một ứng dụng cấp hệ thống.
+
+## Thiết kế kinh tế Phala
+Để biết các vai trò, sự đồng thuận, cơ chế lạm phát, vui lòng tham khảo [Economic Whitepaper](https://files.phala.network/phala-token-economics-en.pdf)
+
+## Làm thế nào để nhận PHA
+Khung quy tắc phân phối mã thông báo của Mạng Phala như sau:
+Mô-đun phân bổ | Tỉ lệ Phân bổ | Phương pháp phân bổ
+--- | --- | ---
+Khai thác ma trận|70%|Thông qua khai thác được tham gia bởi những người thực thi tính toán (chẳng hạn như người khai thác TEE), chủ sở hữu dữ liệu và người tiêu dùng dữ liệu. 70% PHA khai thác ban đầu là cố định và sẽ không nằm trong phân phối lạm phát.
+Airdrop tới người dùng mục tiêu|9%|Thông qua việc đặt cọc KSM, DOT và FIL. PHA sẽ được mở khóa và phát hành theo “cách sử dụng” của các nhà phát triển trên mạng Phala
