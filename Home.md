@@ -11,7 +11,7 @@ TEE Mining
 
 ### `📗Thông tin`
 [Whitepaper kỹ thuật](https://files.phala.network/phala-paper.pdf)   
-[Whitepaper nền kinh tế](https://files.phala.network/phala-token-economics-en.pdf)
+[Whitepaper nền kinh tế](https://files.phala.network/phala-token-economics-en.pdf)   
 [Cộng tác viên Mạng Phala](https://github.com/Phala-community/wiki-draft-VN/wiki/C%E1%BB%99ng-t%C3%A1c-vi%C3%AAn-m%E1%BA%A1ng-Phala)   
 [Tuần báo Phala](https://medium.com/phala-network/tagged/updates)  
 [Sách Hướng dẫn Kiểm tra Bo mạch chủ SGX](https://github.com/Phala-community/wiki-draft-VN/wiki/S%C3%A1ch-H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-Ki%E1%BB%83m-tra-Bo-m%E1%BA%A1ch-ch%E1%BB%A7-SGX)   
