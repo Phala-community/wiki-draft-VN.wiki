@@ -6,5 +6,80 @@ Phala cống hiến hết mình để giải phóng sức mạnh tính toán tro
 ***
 * [Nền tảng](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#N&#7873;n-t&#7843;ng)
 * [Phala là gì](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#)
+  * [Công nghệ Inovation: TEE + Blockchain](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#C&ocirc;ng-ngh&#7879;-Inovation:-TEE-+-Blockchain)
 ***
 ## Nền tảng
+Dữ liệu là nền tảng của mọi hoạt động kinh doanh ngày nay. Từ Internet, tài chính đến công nghiệp và nông nghiệp, việc nâng cao hiệu quả kinh doanh, tiến bộ công nghệ và cải thiện trải nghiệm sản phẩm đều bắt nguồn từ thuật giả kim của dữ liệu. Tuy nhiên, việc sử dụng dữ liệu của các tổ chức tập trung chắc chắn sẽ dẫn đến các vấn đề lạm dụng: rò rỉ quyền riêng tư của Facebook và các tổ chức tài chính sử dụng dữ liệu để thực hiện các giao dịch không phù hợp cũng khiến việc bảo vệ quyền riêng tư trở thành vấn đề đạo đức quan trọng nhất trong ngành công nghệ.
+
+Những người ủng hộ Web3.0 bắt đầu sử dụng blockchain và hợp đồng thông minh để giải quyết các vấn đề xấu của hợp đồng và tính toán, nhưng cũng do tính chất công khai và minh bạch của hợp đồng thông minh, bí mật thương mại, quyền riêng tư cá nhân và các chiến lược trò chơi không thể được đưa vào blockchain một cách an toàn. Điều này cũng đặt ra một vấn đề cho người dùng: họ phải đánh đổi giữa “sự không tin cậy” và “giữ bí mật”. Cho đến năm 2020, chúng tôi tin rằng điều này đã cản trở sự phát triển của tỷ lệ thâm nhập blockchain: sự thâm nhập quy mô lớn của blockchain vẫn chưa xảy ra và rất khó để các sản phẩm web3.0 vượt qua các sản phẩm web2.0 về trải nghiệm và hiệu quả sản phẩm.
+
+Các hợp đồng thông minh trong blockchain không thể được vận hành theo tiền đề bảo vệ quyền riêng tư. Vấn đề này hoàn toàn giống với tầm nhìn 'Triệu phú' do Viện sĩ Yao Qizhi đề xuất vào năm 1982. Hiện tại có hai phương pháp chính để giải quyết các vấn đề đó:
+* Sử dụng các phương pháp mật mã thuần túy, chẳng hạn như bằng chứng bằng không và mã hóa đồng hình, nhưng khả năng tính toán thực tế hiện tại vẫn còn rất hạn chế;
+* Sử dụng thiết kế phần cứng để triển khai bên thứ ba đáng tin cậy về phần cứng và thực thi trung thực logic đã thiết lập bằng cách nhận dữ liệu đầu vào được mã hóa từ nhiều bên và xuất ra kết quả chính xác
+
+Mạng Phala sử dụng TEE (Môi trường thực thi tin cậy) của CPU để triển khai công nghệ bảo mật của các hợp đồng blockchain thông minh hỗ trợ tính toán chung, do đó giải quyết vấn đề blockchain không thể hỗ trợ tính toán dữ liệu có độ nhạy cao.
+## Giải pháp
+### Công nghệ
+Mạng Phala triển khai **Hợp đồng thông minh bí mật** với **Kiến trúc kết hợp giữa TEE-Blockchain**.
+
+Các hợp đồng thông minh bí mật chạy trong một vùng đặc biệt bên trên CPU. Việc thực hiện hợp đồng hoàn toàn cách biệt với thế giới bên ngoài, đảm bảo bí mật. Đồng thời, bằng cách kết hợp blockchain, nó giải quyết các vấn đề về chức năng, bảo mật và tính dễ sử dụng của TEE. Nó làm cho TEE thực sự có thể sử dụng được. Cụ thể hơn:
+
+* Giới thiệu Thiết kế phân lớp và Tìm nguồn cung ứng sự kiện. Cho phép các hợp đồng tương tác với các hợp đồng khác và thậm chí cả các blockchains bên ngoài
+* Thiết kế nhiều lớp đảm bảo an ninh. Thời gian chết của người khai thác sẽ không ảnh hưởng đến mạng
+* Bất kỳ ai có CPU Intel đều có thể trở thành thợ đào. Blockchain chịu trách nhiệm xác minh mỗi lần thực thi của thợ đào. Người dùng có thể sử dụng hợp đồng bảo mật một cách an toàn mà không cần bất kỳ phần cứng đặc biệt nào
+
+![](https://camo.githubusercontent.com/5e6c974a4388eaa576f28aca67013180bee59487/68747470733a2f2f692e696d6775722e636f6d2f48396e4e496e4d2e706e67)
+
+Hơn nữa, Mạng Phala dựa trên Substrate. Nó cung cấp hỗ trợ hợp đồng bí mật xuyên chuỗi. Cuối cùng, tất cả các blockchain có thể chia sẻ cơ sở hạ tầng Phala, điều này làm giảm chi phí năng lượng tính toán.
+
+### Thuật toán đồng thuận NPoS
+NPoS là một thuật toán đồng thuận được Polkadot thiết kế dựa trên thuật toán PoS. Trình xác thực chạy các nút để tham gia vào quá trình sản xuất và xác nhận xác nhận các khối. Những người được đề cử có thể đặt mã thông báo của riêng họ cho các phiếu bầu để có được quyền đề cử người xác nhận mà họ tin tưởng để nhận phần thưởng.
+
+Chúng tôi hy vọng 40% mã thông báo sẽ được đặt trong hệ thống đồng thuận NPoS và 60% được sử dụng để chi tiêu lại nguồn và lưu thông thị trường. Phala dự kiến ​​tỷ lệ lạm phát hàng năm là 5% và lợi nhuận trung bình hàng năm khi đặt cọc là 12,5% với tỷ lệ đặt cọc 40%. Thông qua cơ chế điều chỉnh lạm phát NPoS, mô hình mã thông báo của Phala hướng dẫn thị trường. Để biết thêm, vui lòng tham khảo [Whitepaper Kinh tế](https://files.phala.network/phala-token-economics-en.pdf).
+
+### Quản trị: Nền dân chủ lỏng ẩn danh
+Phala, tiếp thu và áp dụng những ưu điểm của Polkadot, đề xuất những đổi mới của riêng chúng tôi:
+
+* Bỏ phiếu ẩn danh: sử dụng các hợp đồng bí mật để hoàn thành việc bỏ phiếu nhằm đảm bảo tính ẩn danh dân chủ;
+* Cơ chế bỏ phiếu dân chủ lỏng và thuật toán liên quan: để tăng đầy đủ tỷ lệ tham gia bỏ phiếu;
+* Giới thiệu DAO thay vì Ủy ban: để tăng tính cởi mở và gắn kết lợi ích của những người ra quyết định và cộng đồng bằng cách đặt cọc;
+* Tất cả những thay đổi trong chuỗi đều do quản trị viên quyết định, thay vì một vài thông số;
+* Giới thiệu khái niệm thời gian đặt cọc cho trọng số biểu quyết.
+
+### Sản phẩm
+Với sức mạnh từ hợp đồng bí mật của Mạng Phala, chúng tôi thấy có thể tạo ra một giải pháp thay thế Google Analytics hoàn toàn phi tập trung - Web3 Analytics - để cung cấp phép đo hiệu suất web, thống kê tùy chỉnh và bảng điều khiển trực quan hóa dữ liệu, theo cách phi tập trung.
+
+Web3 Analytics là một giải pháp thay thế Google Analytics phi tập trung nhằm cung cấp cho người dùng toàn quyền kiểm soát dữ liệu của họ. Nó cung cấp phép đo hiệu suất web, thống kê tùy chỉnh và bảng điều khiển trực quan hóa dữ liệu. Với sức mạnh của TEE, dữ liệu cá nhân của người dùng được giữ bí mật và chỉ có thể được sử dụng theo cách đã được phê duyệt. Do đó, người dùng thực sự có được quyền kiểm soát 100% dữ liệu của họ.
+
+![](https://camo.githubusercontent.com/fcdd8d9d89ebd22f20101943f9f07dc2941d9f9c/68747470733a2f2f692e696d6775722e636f6d2f6e676d543473782e6a7067)
+
+### Các vấn đề W3A giải quyết
+Chúng tôi sẽ xây dựng một công cụ thống kê và quản lý dữ liệu ngoài chuỗi phi tập trung để giải quyết các vấn đề sau:
+* Các nhà phát triển Web3 không có lựa chọn nào khác ngoài việc tin tưởng các công ty internet lớn và sử dụng các công cụ thống kê trực tuyến như Google Analytics. (Hơn 70% trang web đang sử dụng Google Analytics)
+* Tuy nhiên, trong các giải pháp tập trung như vậy, các công ty lớn kiểm soát tất cả dữ liệu người dùng. Người dùng không có cách nào để tải xuống hoặc xóa dữ liệu của họ, cũng không quyết định cách dữ liệu được người khác sử dụng.
+* Cuối cùng, người dùng và nhà phát triển không thể thu lợi nhuận từ giá trị bổ sung do dữ liệu của họ tạo ra.
+
+### Làm thế nào để Bảo vệ Dữ liệu Cá nhân?
+![](https://camo.githubusercontent.com/dd856a75479469e0ad3b436f31aa90526ca6e60c/68747470733a2f2f692e696d6775722e636f6d2f6a3645376d6e492e706e67)
+
+* Trong SDK phân tích Web3, dữ liệu người dùng được mã hóa đầu cuối. Dữ liệu được mã hóa được lưu trữ trong một mạng lưu trữ phi tập trung.
+* Chỉ người dùng và hợp đồng thông minh bí mật mới có quyền truy cập vào khóa mã hóa. Do đó người dùng có thể quản lý dữ liệu, quyền truy cập dữ liệu và cũng có thể tự mình xóa dữ liệu. Hợp đồng bí mật chỉ phân tích dữ liệu theo những cách được người dùng cho phép trong vùng phủ TEE.
+* Các hợp đồng bí mật được ủy quyền có thể phân tích dữ liệu người dùng được mã hóa và đưa ra kết quả phân tích. Kết quả được hiển thị trên bảng điều khiển trực quan hóa dữ liệu W3A.
+* Tất cả các yêu cầu phân tích đều được ghi lại trên blockchain. Khi phân tích là một phần của giao dịch dữ liệu, giá trị của giao dịch được ghi lại một cách minh bạch trên blockchain và lợi nhuận của giao dịch có thể được phân phối cho chủ sở hữu dữ liệu một cách minh bạch.
+
+### Mô hình kinh doanh cho Web3 Analytics là gì?
+Dữ liệu khó giao dịch vì quá dễ sao chép. Nhắm đến vấn đề tin cậy trao đổi dữ liệu giữa các công ty Internet, chúng tôi đã thiết kế một thị trường trao đổi dữ liệu chung.
+
+Với các hợp đồng thông minh bí mật, người bán có thể bán quyền sử dụng dữ liệu trong khi vẫn giữ quyền sở hữu. Những người tham gia không phải tiết lộ dữ liệu gốc mà còn có thể hoàn thành việc tính toán và phân tích chung dữ liệu, điều này bảo vệ lợi ích của tất cả các bên tham gia giao dịch.
+* Demo đã sẵn sàng
+* Dịch vụ điện toán liên đoàn bảo mật cho Enterprise Alliance
+* Thị trường dữ liệu Web3 công khai
+
+### Các chức năng
+Các mô-đun chức năng của Web3 Analytics bao gồm:
+* Cung cấp W3A-SDK trên web và ứng dụng dành cho thiết bị di động: triển khai báo cáo được mã hóa từ đầu đến cuối
+* Quản lý dữ liệu người dùng phi tập trung: người dùng có thể quản lý dữ liệu và truy cập các quyền thông qua bảng điều khiển
+* Bảng điều khiển dữ liệu nhà phát triển: hoàn thành phân tích dữ liệu thông qua các hợp đồng W3A được tạo mẫu và hiển thị chúng cho các nhà phát triển
+* Plaza dữ liệu: Giao dịch dữ liệu được thương mại hóa, cung cấp các chức năng phân tích dữ liệu chung và tạo ra giá trị
+
+## Tại sao là bây giờ?
