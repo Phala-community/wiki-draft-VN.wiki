@@ -120,3 +120,11 @@ Bằng chứng không có kiến trúc|Các thuật toán dành cho người kh�
 Mã hóa đồng hình / Điện toán đa bên|Tính toán một chức năng được nhắm mục tiêu một cách an toàn và thu được kết quả có thể xác minh được mà không bị rò rỉ đầu vào của các bên tham gia và không có bên thứ ba đáng tin cậy|Cực kỳ kém hiệu quả trong tính toán nói chung (1 triệu lần phạt hiệu suất). Nó có thể đạt được hiệu suất phạt từ 1-10 lần trong một số tình huống được thiết kế cẩn thận|ARPA
 Máy tính đáng tin cậy|Kết hợp phần cứng, nó tạo ra một vùng độc lập bên trong CPU. Nó có thể đạt được tính toán mục đích chung an toàn mà không tiết lộ đầu vào, đầu ra hoặc thông tin trung gian|An ninh và hiệu quả được cân bằng. Tính toán đa bên hiệu suất cao có thể đạt được bằng phần cứng thông thường. Ngành công nghiệp đã trưởng thành|Oasis Labs, TEEX, Phala
 ### Giải pháp TEE Blockchain
+#### Đặc điểm kỹ thuật
+Dự án|TEE|Trạng thái<1>|Khả dụng<2>|Khả năng tương tác giữa các hợp đồng<3>|Chuỗi chéo
+---|---|---|---|---|---
+Oasis Labs|✓|✓|✓|×|×
+TEEX|✓|×|×|×|×
+Mạng Phala|✓|✓|✓|✓|✓
+
+Ghi chú:
