@@ -8,6 +8,10 @@ Phala cống hiến hết mình để giải phóng sức mạnh tính toán tro
 * [Phala là gì](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#giải-pháp)
   * [Công nghệ Inovation: TEE + Blockchain](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#C&ocirc;ng-ngh&#7879;)
   * [Kích hoạt sản phẩm: W3A](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#sản-phẩm)
+
+* [Tại sao là bây giờ](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#T&#7841;i-sao-l&agrave;-b&acirc;y-gi&#7901;?)
+  * [Công nghệ Inovation: TEE + Blockchain](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#C&ocirc;ng-ngh&#7879;)
+  * [Kích hoạt sản phẩm: W3A](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#sản-phẩm)
 ***
 ## Nền tảng
 Dữ liệu là nền tảng của mọi hoạt động kinh doanh ngày nay. Từ Internet, tài chính đến công nghiệp và nông nghiệp, việc nâng cao hiệu quả kinh doanh, tiến bộ công nghệ và cải thiện trải nghiệm sản phẩm đều bắt nguồn từ thuật giả kim của dữ liệu. Tuy nhiên, việc sử dụng dữ liệu của các tổ chức tập trung chắc chắn sẽ dẫn đến các vấn đề lạm dụng: rò rỉ quyền riêng tư của Facebook và các tổ chức tài chính sử dụng dữ liệu để thực hiện các giao dịch không phù hợp cũng khiến việc bảo vệ quyền riêng tư trở thành vấn đề đạo đức quan trọng nhất trong ngành công nghệ.
@@ -84,3 +88,14 @@ Các mô-đun chức năng của Web3 Analytics bao gồm:
 * Plaza dữ liệu: Giao dịch dữ liệu được thương mại hóa, cung cấp các chức năng phân tích dữ liệu chung và tạo ra giá trị
 
 ## Tại sao là bây giờ?
+### Đã đến lúc chạy điều này trên blockchain
+* Trong thế giới Web 2.0, thị trường không có yêu cầu cao về việc “không tin cậy”. Công nghệ bảo vệ dữ liệu chủ yếu được sử dụng trong lĩnh vực DRM.
+* Bitcoin ra đời vào năm 2009. Kể từ đó, thế giới dần mất niềm tin vào các công ty Internet lớn như Facebook. Khái niệm về Web 3.0 đã được đề xuất, blockchain đã được sử dụng để giải quyết các vấn đề về niềm tin và thị trường đã dần phát triển
+* Các blockchain hiện tại không thể đạt được tính bảo mật dữ liệu, điều này hạn chế đáng kể các tình huống ứng dụng.
+
+### Công nghệ bảo mật dữ liệu đã sẵn sàng
+* Bằng chứng không có tri thức, mã hóa đồng hình / tính toán đa bên có lịch sử lâu đời, nhưng không thực tế
+* Intel SGX TEE được ra mắt vào năm 2016. Sau 3 năm phát triển, nó đã dần trở nên phổ biến. Phần cứng và hệ sinh thái đang phát triển
+
+TEE vẫn có các kịch bản ứng dụng và bảo mật hạn chế khi sử dụng nó một mình, nhưng blockchain và TEE hoàn toàn phù hợp với nhau.
+## Kích thước thị trường
