@@ -8,8 +8,14 @@ Phala cống hiến hết mình để giải phóng sức mạnh tính toán tro
 * [Phala là gì](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#giải-pháp)
   * [Công nghệ Inovation: TEE + Blockchain](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#C&ocirc;ng-ngh&#7879;)
   * [Kích hoạt sản phẩm: W3A](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#sản-phẩm)
+* [Tại sao là Phala?](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#&#273;&#7889;i-th&#7911;)
+  * [Các loại công nghệ tính toán bí mật khác](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#Các-loại-công-nghệ-tính-toán-bí-mật-khác)
+  * [Kích hoạt sản phẩm: W3A](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#sản-phẩm)
 * [Tại sao là bây giờ](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#T&#7841;i-sao-l&agrave;-b&acirc;y-gi&#7901;)
   * [Nhu cầu cao](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#&#272;&atilde;-&#273;&#7871;n-l&uacute;c-ch&#7841;y-&#273;i&#7873;u-n&agrave;y-tr&ecirc;n-blockchain)
+  * [Công nghệ bảo mật dữ liệu đã sẵn sàng](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#C&ocirc;ng-ngh&#7879;-b&#7843;o-m&#7853;t-d&#7919;-li&#7879;u-&#273;&atilde;-s&#7861;n-s&agrave;ng)
+* [Mô hình kinh doanh](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#T&#7841;i-sao-l&agrave;-b&acirc;y-gi&#7901;)
+  * [Kích thước thị trường](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#Kích-thước-thị-trường)
   * [Công nghệ bảo mật dữ liệu đã sẵn sàng](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#C&ocirc;ng-ngh&#7879;-b&#7843;o-m&#7853;t-d&#7919;-li&#7879;u-&#273;&atilde;-s&#7861;n-s&agrave;ng)
 ***
 ## Nền tảng
@@ -93,8 +99,24 @@ Các mô-đun chức năng của Web3 Analytics bao gồm:
 * Các blockchain hiện tại không thể đạt được tính bảo mật dữ liệu, điều này hạn chế đáng kể các tình huống ứng dụng.
 
 ### Công nghệ bảo mật dữ liệu đã sẵn sàng
-* Bằng chứng không có tri thức, mã hóa đồng hình / tính toán đa bên có lịch sử lâu đời, nhưng không thực tế
+* Bằng chứng không có kiến trúc, mã hóa đồng hình / tính toán đa bên có lịch sử lâu đời, nhưng không thực tế
 * Intel SGX TEE được ra mắt vào năm 2016. Sau 3 năm phát triển, nó đã dần trở nên phổ biến. Phần cứng và hệ sinh thái đang phát triển
 
 TEE vẫn có các kịch bản ứng dụng và bảo mật hạn chế khi sử dụng nó một mình, nhưng blockchain và TEE hoàn toàn phù hợp với nhau.
 ## Kích thước thị trường
+Theo báo cáo khảo sát của trang [statista.com](https://www.statista.com/statistics/254266/global-big-data-market-forecast/), ước tính đến năm 2027, thị trường dữ liệu lớn toàn cầu sẽ phát triển lên tới 103 tỷ đô la Mỹ, gấp hơn hai lần quy mô thị trường dự kiến ​​vào năm 2018. Thị trường giao dịch dữ liệu dựa trên lớp ứng dụng sẽ chia sẻ 45% toàn bộ giá trị kinh doanh dữ liệu, là 46,4 tỷ đô la Mỹ.
+
+Khi so sánh, chúng tôi thấy rằng quy mô tài chính của các chương trình bảo mật dữ liệu dựa trên blockchain là rất lớn:
+* Vào năm 2019, Google đã mua lại Looker, một công ty phân tích dữ liệu và phần mềm thông minh, với giá mua 2,6 tỷ đô la Mỹ. Đây cũng là thương vụ mua lại lớn nhất của công ty mẹ Alphabet của Google sau thương vụ mua lại công ty trang trí nhà thông minh Nest trị giá 3,2 tỷ đô la Mỹ vào năm 2014.
+* Oasis Labs, dự án blockchain MPC dựa trên TEE, đã huy động được 45 triệu đô la Mỹ vào tháng 7 năm 2019 và giá trị dự kiến ​​vào khoảng 500 triệu đô la Mỹ. Vườn ươm Binance, tiền điện tử a16z, Foundation Capital, Metastable, Pantera và Polychain được đầu tư bởi các tổ chức nổi tiếng
+* Platon, chương trình blockchain MPC từ Trung Quốc, đã huy động được 40 triệu đô la Mỹ vào đầu năm 2020 và định giá của nó dự kiến ​​vào khoảng 400 triệu đô la Mỹ
+* Mã thông báo của Enigma, một dự án blockchain cung cấp các giải pháp MPC cho Ethereum, có giá trị khoảng 17 triệu đô la Mỹ trên thị trường vào năm 2020
+## Đối thủ
+Các đối thủ cạnh tranh chính của Phala bao gồm các giao thức blockchain sử dụng bằng chứng không có kiến trúc, MPC và TEE.
+### Các loại công nghệ tính toán bí mật khác
+Công nghệ|Mô tả|Đặc trưng|Dự án
+---|---|---|---
+Bằng chứng không có kiến trúc|Các thuật toán dành cho người khám phá để chứng minh với bất kỳ bên thứ ba nào rằng họ sở hữu dữ liệu cụ thể mà không tiết lộ dữ liệu cá nhân|Chỉ có thể được sử dụng trong các trường hợp cụ thể như chuyển quyền riêng tư. Không thể được sử dụng cho các hợp đồng mục đích chung|Zcash, Aztec
+Mã hóa đồng hình / Điện toán đa bên|Tính toán một chức năng được nhắm mục tiêu một cách an toàn và thu được kết quả có thể xác minh được mà không bị rò rỉ đầu vào của các bên tham gia và không có bên thứ ba đáng tin cậy|Cực kỳ kém hiệu quả trong tính toán nói chung (1 triệu lần phạt hiệu suất). Nó có thể đạt được hiệu suất phạt từ 1-10 lần trong một số tình huống được thiết kế cẩn thận|ARPA
+Máy tính đáng tin cậy|Kết hợp phần cứng, nó tạo ra một vùng độc lập bên trong CPU. Nó có thể đạt được tính toán mục đích chung an toàn mà không tiết lộ đầu vào, đầu ra hoặc thông tin trung gian|An ninh và hiệu quả được cân bằng. Tính toán đa bên hiệu suất cao có thể đạt được bằng phần cứng thông thường. Ngành công nghiệp đã trưởng thành|Oasis Labs, TEEX, Phala
+### Giải pháp TEE Blockchain
