@@ -14,9 +14,13 @@ Phala cống hiến hết mình để giải phóng sức mạnh tính toán tro
 * [Tại sao là bây giờ](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#T&#7841;i-sao-l&agrave;-b&acirc;y-gi&#7901;)
   * [Nhu cầu cao](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#&#272;&atilde;-&#273;&#7871;n-l&uacute;c-ch&#7841;y-&#273;i&#7873;u-n&agrave;y-tr&ecirc;n-blockchain)
   * [Công nghệ bảo mật dữ liệu đã sẵn sàng](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#C&ocirc;ng-ngh&#7879;-b&#7843;o-m&#7853;t-d&#7919;-li&#7879;u-&#273;&atilde;-s&#7861;n-s&agrave;ng)
-* [Mô hình kinh doanh](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#T&#7841;i-sao-l&agrave;-b&acirc;y-gi&#7901;)
+* [Mô hình kinh doanh](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#Mô-hình-kinh-doanh)
   * [Kích thước thị trường](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#Kích-thước-thị-trường)
-  * [Công nghệ bảo mật dữ liệu đã sẵn sàng](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#C&ocirc;ng-ngh&#7879;-b&#7843;o-m&#7853;t-d&#7919;-li&#7879;u-&#273;&atilde;-s&#7861;n-s&agrave;ng)
+  * [Doanh thu: từ tài nguyên dịch vụ trao đổi dữ liệu](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#Doanh-thu-t&#7915;-t&agrave;i-nguy&ecirc;n-d&#7883;ch-v&#7909;-trao-&#273;&#7893;i-d&#7919;-li&#7879;u)
+  * [Khởi động chiến lược: phân bổ PHA ban đầu](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#Kh&#7903;i-&#273;&#7897;ng-chi&#7871;n-l&#432;&#7907;c-ph&acirc;n-b&#7893;-PHA-ban-&#273;&#7847;u)
+* [Chúng tôi là ai](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#&#273;&#7897;i)
+* [Cột mốc](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#cột-mốc)
+* [Nguồn](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#nguồn)
 ***
 ## Nền tảng
 Dữ liệu là nền tảng của mọi hoạt động kinh doanh ngày nay. Từ Internet, tài chính đến công nghiệp và nông nghiệp, việc nâng cao hiệu quả kinh doanh, tiến bộ công nghệ và cải thiện trải nghiệm sản phẩm đều bắt nguồn từ thuật giả kim của dữ liệu. Tuy nhiên, việc sử dụng dữ liệu của các tổ chức tập trung chắc chắn sẽ dẫn đến các vấn đề lạm dụng: rò rỉ quyền riêng tư của Facebook và các tổ chức tài chính sử dụng dữ liệu để thực hiện các giao dịch không phù hợp cũng khiến việc bảo vệ quyền riêng tư trở thành vấn đề đạo đức quan trọng nhất trong ngành công nghệ.
@@ -121,10 +125,121 @@ Mã hóa đồng hình / Điện toán đa bên|Tính toán một chức năng �
 Máy tính đáng tin cậy|Kết hợp phần cứng, nó tạo ra một vùng độc lập bên trong CPU. Nó có thể đạt được tính toán mục đích chung an toàn mà không tiết lộ đầu vào, đầu ra hoặc thông tin trung gian|An ninh và hiệu quả được cân bằng. Tính toán đa bên hiệu suất cao có thể đạt được bằng phần cứng thông thường. Ngành công nghiệp đã trưởng thành|Oasis Labs, TEEX, Phala
 ### Giải pháp TEE Blockchain
 #### Đặc điểm kỹ thuật
-Dự án|TEE|Trạng thái<1>|Khả dụng<2>|Khả năng tương tác giữa các hợp đồng<3>|Chuỗi chéo
+Dự án|TEE|Trạng thái<1>|Tính khả dụng<2>|Khả năng tương tác giữa các hợp đồng<3>|Chuỗi chéo
 ---|---|---|---|---|---
 Oasis Labs|✓|✓|✓|×|×
 TEEX|✓|×|×|×|×
 Mạng Phala|✓|✓|✓|✓|✓
 
-Ghi chú:
+Chú thích:
+* Trạng thái <1> ： Hợp đồng không trạng thái chỉ thích hợp để thực hiện một lần các tác vụ tính toán. Vì chúng không thể liên kết nhiều lần thực thi trước và sau nên chúng không phù hợp với các hợp đồng thông minh có mục đích chung. Các hợp đồng điển hình là trạng thái: số dư mã thông báo ERC20, dữ liệu vị trí DEX, thông tin nhận dạng DID, v.v. Hợp đồng trạng thái được sử dụng trong các tình huống khác nhau.
+* Tính khả dụng <2> ： Có nghĩa là việc thực hiện hợp đồng là tự động và bắt buộc, và sẽ không bị đình trệ bởi các hành động độc hại của bất kỳ bên nào (chẳng hạn như không cung cấp dữ liệu theo yêu cầu của hợp đồng). Tính khả dụng là một trong những đảm bảo an ninh cơ bản của các blockchain như Ethereum.
+* Khả năng tương tác giữa các hợp đồng <3> ： Đề cập đến việc gọi và kết hợp giữa các hợp đồng. Ví dụ, 80% trong số 10 hợp đồng hàng đầu trên Ethereum sử dụng lệnh gọi và kết hợp các hợp đồng. Trong các dự án DeFi, sự kết hợp của nhiều mã thông báo ERC20 là cách sử dụng phổ biến nhất của các hợp đồng thông minh.
+#### Đặc điểm sản phẩm
+Dự án|Cung cấp các hợp đồng bí mật cho các chuỗi khác|Chạy các hợp đồng thông minh bí mật|Xây dựng các ứng dụng phức tạp<1>
+---|---|---|---
+Oasis Labs|×|✓|×
+TEEX|✓|×|×
+Mạng Phala|✓|✓|✓
+
+Chú thích:
+* Xây dựng các ứng dụng phức tạp <1> ： Các ứng dụng phức tạp là các ứng dụng sử dụng bất kỳ hoặc nhiều hơn một trong các dịch vụ sau
+   * Khả năng tương tác giữa nhiều hơn một hợp đồng
+   * Tính toán chung dữ liệu bí mật Khả năng tương tác chuỗi chéo của hợp đồng
+
+## Mô hình kinh doanh
+Phala sẽ thu hút sự phát triển của thị trường dữ liệu thông qua các hợp đồng thông minh bí mật và nắm bắt giá trị của thị trường dữ liệu thông qua mã thông báo gốc:
+
+Mã thông báo gốc của Phala được đặt tên là “PHA” và số tiền phát hành lần đầu của PHA là 1 tỷ.
+
+### Doanh thu từ tài nguyên dịch vụ trao đổi dữ liệu
+Phala nắm bắt giá trị của việc trao đổi dữ liệu thông qua một tập hợp các hợp đồng được tiêu chuẩn hóa với giao dịch dữ liệu là khả năng cốt lõi của nó. Giá trị được PHA thu nhận là tài nguyên trong mạng và trao đổi dữ liệu.
+* Bằng tài nguyên máy tính đáng tin cậy: tài nguyên máy tính, lưu trữ trên chuỗi, lưu trữ ngoài chuỗi, v.v.
+* Phí trao đổi dữ liệu: Phala cung cấp cơ sở hạ tầng trao đổi dữ liệu dựa trên hợp đồng cho các giao thức thu thập, phân tích và giao dịch dữ liệu được tiêu chuẩn hóa. Với giao thức của Phala, một hệ sinh thái trao đổi bí mật nhưng đáng tin cậy được xây dựng cho cả người mua và người bán.
+* Đảm bảo an ninh: Để trở thành Người giữ cổng, người ta phải đặt cọc một số tiền PHA nhất định. Tiền cọc sẽ bị phạt và bị lấy nếu anh ta phản bội các quy tắc của Người giữ cổng.
+* Quản trị: Các bên liên quan sở hữu một lượng PHA nhất định sẽ có thể tham gia PhalaDAO để tham gia sâu hơn vào quản trị cộng đồng.
+* Các khoản thanh toán khác: Các khoản thanh toán cho các dịch vụ hoặc sản phẩm khác như Web3 Analytics, cầu nối chuỗi chéo cho các chuỗi không được phép
+
+Phala được phát triển dựa trên Substrate, vì vậy sau khi triển khai chuỗi Polkadot, Phala sẽ có khả năng cung cấp các thành phần Lớp 2 cho bất kỳ nhà phát triển blockchain nào để họ có thể dễ dàng sử dụng các hợp đồng thông minh bí mật của Phala và nắm bắt giá trị tính toán của dữ liệu bí mật từ các chuỗi công khai khác, bao gồm:
+* pLIBRA: Dự án Tài trợ của Quỹ Web3. Bằng cách kết nối chuỗi khối Libra với Polkadot, nó cung cấp cho Libra khả năng giao dịch an toàn và được bảo vệ quyền riêng tư. Đã gần hoàn thành.
+* pETH: Cung cấp các thành phần tích hợp hợp đồng thông minh bí mật cho các nhà phát triển hợp đồng thông minh Ethereum. Bởi vì Phala hỗ trợ hợp đồng thông minh WASM, bất kỳ ngôn ngữ nào hỗ trợ WASM đều có thể được sử dụng để phát triển hợp đồng Phala. Các nhà phát triển Ethereum có thể gọi Phala thông qua hợp đồng chuyển trên ETH hoặc họ hoàn toàn có thể chuyển để có được hiệu suất tốt hơn - - Đối với mã Solidity hiện có, các nhà phát triển có thể sử dụng trình biên dịch để tự động chuyển từ Solidity sang WASM.
+
+### Khởi động chiến lược phân bổ PHA ban đầu
+Phala áp dụng chiến lược phân phối mã thông báo tích cực sẽ phân phối 80% PHA cho người dùng mục tiêu, chỉ để lại 5% cho nhóm của chúng tôi và 15% để gây quỹ. Phala sẽ áp dụng chiến lược phân phối mã thông báo “theo sự đóng góp của cộng đồng” càng nhiều càng tốt cho những người nỗ lực thực sự cho giao thức Phala.
+
+Mô-đun phân bổ | Tỉ lệ Phân bổ | Phương pháp phân bổ
+:-: | :-: | :-:
+Khai thác ma trận| 70%|Thông qua khai thác được tham gia bởi những người thực thi tính toán (chẳng hạn như người khai thác TEE), chủ sở hữu dữ liệu và người tiêu dùng dữ liệu. 70% PHA khai thác ban đầu là cố định và sẽ không nằm trong phân phối lạm phát.
+Airdrop tới người dùng mục tiêu|9%|Thông qua việc đặt cọc KSM, DOT và FIL. PHA sẽ được mở khóa và phát hành theo “cách sử dụng” của các nhà phát triển trên mạng Phala
+Phần thưởng khi tham gia testnet|1%|Để tham gia rộng rãi vào testnet
+Bán Private|15%|Để trang trải chi phí phát triển và quảng bá của Phala. Chúng tôi sẽ không thực hiện bất kỳ hoạt động gây quỹ trực tiếp nào. Phần này của PHA sẽ được mở khóa 30% sau khi mạng chính được khởi chạy, 25% sau mỗi 6 tháng và 20% trong 6 tháng cuối.
+Phần thưởng đội|5%|Như động lực cho các nhóm phát triển. 10% của phần này sẽ được mở khóa sau khi mạng chính được khởi chạy, sau đó 5% mỗi tháng.
+
+Sự suy giảm phần thưởng PHA là không tích cực. Chúng tôi hy vọng những người khai thác ban đầu có thể tận hưởng tỷ lệ phần thưởng cao trong khi liên tục hỗ trợ sức mạnh tính toán và dữ liệu trong tương lai trên Mạng. Phala đã thiết kế một mô hình phát hành giảm dần (tương tự như giảm một nửa Bitcoin), trong đó tốc độ phát hành phần thưởng giảm dần theo thời gian. Các vai trò sinh thái khác nhau cạnh tranh để giành phần thưởng theo một tỷ lệ nhất định. Để đạt được hiệu ứng khuyến khích bền vững, nó điều chỉnh tốc độ phát hành phần thưởng thông qua hệ số khó khăn.
+
+![](https://camo.githubusercontent.com/24e41c689b79d60ca382626dc29498f7768049ed/68747470733a2f2f6861636b6d642e696f2f5f75706c6f6164732f53797075306c34454c2e706e67)
+
+Đồng thời, 9% PHA sẽ thu hút sự tham gia rộng rãi từ Polkadot và cộng đồng giao thức lưu trữ phi tập trung thông qua LockDrop.
+
+## Đội
+### Đồng sáng lập & Giám đốc điều hành : [Marvin Tong](https://www.linkedin.com/in/marvintong/)
+* Giàu kinh nghiệm về chiến lược sản phẩm, vận hành và quản lý sản phẩm.
+* Cựu Giám đốc Sản phẩm tại Tencent, thiết kế hàng đầu của Tencent Dingdang và Tencent Auto Intelligence, được hợp tác với Mercedes Benz, Guangzhou Automobile, Changan và các công ty ô tô khác.
+* Cựu Giám đốc Sản phẩm Cấp cao tại Didi, người dẫn đầu thiết kế chiến lược giao dịch hàng triệu người dùng với kinh nghiệm sâu sắc về thiết kế chiến lược, quyết định theo hướng dữ liệu và thiết kế mô hình kinh doanh.
+* Đồng sáng lập EOSnameSwap
+* Thạc sĩ khoa học tự nhiên, Khai thác dữ liệu, Đại học Truyền thông Trung Quốc.
+
+### Đồng sáng lập & Giám đốc khoa học : Hang Yin
+* Cựu Kỹ sư phần mềm cao cấp tại Google, các dự án hàng đầu về nhận dạng tiếng Quan Thoại, tìm kiếm giọng nói bằng tiếng Quan Thoại và trợ lý ngữ nghĩa thông minh của Gmail, với kinh nghiệm và tích lũy sâu sắc về trí tuệ nhân tạo;
+* Người sáng lập và Giám đốc phát triển của Bitcoin Gold;
+* Cử nhân khoa học tự nhiên, Khoa học Máy tính và Công nghệ, Đại học Fudan (tuyển sinh theo Quyết định sớm).
+
+### Đồng sáng lập : Zhe Wang
+* Giám đốc điều hành của Bitcoin Gold Trung Quốc;
+* Giám đốc điều hành của Xiaohei AI Games, huy động được hơn 10 triệu RMB tại vòng Thiên thần;
+* Cựu Giám đốc điều hành tại Miooc;
+* Cựu Giám đốc cộng nghệ của Máy bán hàng tự động Haha AI, huy động được hơn 50 triệu RMB cho 4 vòng;
+* Có nhiều kinh nghiệm trong việc cấu trúc, thiết kế, sản xuất hàng loạt phần cứng và đối sánh nhà cung cấp;
+* Thạc sĩ, Khoa học Máy tính và Công nghệ, Đại học Khoa học và Công nghệ Huazhong.
+
+### Giám đốc nghiên cứu khoa học ： Shunfan Zhou
+* Tiến sĩ, Phòng thí nghiệm Bảo mật và Phần mềm Hệ thống, Đại học Fudan， có lĩnh vực nghiên cứu bao gồm khai thác lỗ hổng nhị phân, nghiên cứu bảo mật blockchain, v.v..
+* Học với nhà khoa học chính của Dự án 973 Quốc gia、 Giám đốc Hiệp hội An ninh Không gian mạng Trung Quốc, Giáo sư YangMin, Nhóm chuyên gia bảo mật di động và bảo mật blockchain trẻ nhất Trung Quốc
+* Đã xuất bản một số bài báo liên quan đến an toàn trên các tạp chí hàng đầu, 《Xác định quyền riêng tư do người dùng nhập trong các ứng dụng dành cho thiết bị di động ở quy mô lớn》 Được lập chỉ mục bởi IEEE. Giảng viện USENIX Security Symposium 2015, Đã xuất bản một bài báo về bảo mật di động 《UIPicker: Nhận dạng quyền riêng tư do người dùng nhập trong các ứng dụng di động》.
+* Tham gia Dự án Quốc gia 973 “Lý thuyết cơ bản và công nghệ chính về phát hiện và kiểm soát hành vi độc hại của ứng dụng di động”, Quỹ Khoa học Tự nhiên Quốc gia Trung Quốc “Phân tích tính dễ bị tổn thương và các biện pháp đối phó với mạng di động và thiết bị đầu cuối” một số vấn đề trọng điểm quốc gia và các vấn đề quốc gia. Đứng thứ 9 trong Vòng chung kết toàn cầu BCFT2018, cuộc thi bảo mật hàng đầu thế giới
+
+### Giám đốc Nghiên cứu ： Jun Jiang
+* Cựu Giám đốc công nghệ, Trưởng phòng phát triển tại KnewOne;
+* Cựu Kiến trúc sư Phần mềm tại DJI, chịu trách nhiệm thiết lập hệ thống kiểm soát rủi ro nội bộ và xây dựng đội ngũ;
+* Có ảnh hưởng trong các Cộng đồng Công nghệ Trung Quốc với tư cách là Trưởng bộ phận Ruby Trung Quốc, phụ trách RubyConf, đã tổ chức thành công 9 phiên với hơn 5.000 người tham dự; tổ chức các sự kiện đam mê như RailGirls, Rubyists Beijing, nơi từng thu hút rất nhiều KOLs blockchain nổi tiếng của Trung Quốc như @xiaolai.
+
+### Kỹ sư cao cấp ： Xiaoxuan Tang
+* Đồng sáng lập và Giám đốc công nghệ tại Nền tảng kinh doanh điện tử Quà tặng trực tuyến Liwushuo với kinh nghiệm quản lý và xây dựng nhóm trên sản phẩm 10 triệu người dùng; huy động được gần 100 triệu RMB tại vòng C.
+* Giám đốc phát triển trong 3 trò chơi và sản phẩm hơn 10 triệu người dùng của Trung Quốc; một trong những thế hệ cộng tác viên Cocos2d-x đầu tiên;
+* Diễn giả được mời tại Apple SWIFT 2017 & 2018;
+* Cử nhân khoa học tự nhiên, Kỹ sư phần mềm, Đại học Trung Sơn (nhập học theo Quyết định sớm).
+
+### Cộng đồng & Tăng trưởng ： Antonia Yang
+* 3 năm kinh nghiệm xây dựng cộng đồng và tổ chức sự kiện;
+* Cựu hoạt động cộng đồng, Cộng đồng công nghệ CryptoGeek;
+* Trợ lý Phiên dịch của Hiệp hội Phiên dịch Trung Quốc;
+* Cử nhân văn chương/xã hội, Ngôn ngữ và Dịch thuật, Đại học Chiết Giang (ghi danh theo Quyết định sớm).
+## Cột mốc
+Thời gian|Cột mốc
+---|---
+Quý 3, 2018|Xây dựng nhóm, tập trung vào nghiên cứu và khám phá trong lĩnh vực bảo mật dữ liệu blockchain
+Tháng 6, 2019|Sau khi Libra phát hành Whitepaper, nhóm đã thành lập cộng đồng LibraChina
+Tháng 7, 2019|Dự án pLibra được thành lập. Sau khi trao đổi với nhóm phát triển cốt lõi của Boca, kế hoạch kỹ thuật của Phala Network đã được xác định
+Tháng 8, 2019|Web3 Foundation công bố dự án pLIBRA là đối tác chính thức và ký hợp đồng tài trợ
+Tháng 8, 2019|Mạng Phala phát hành Whitepaper kỹ thuật
+Tháng 10, 2019|Mạng Phala hoàn thành vòng hạt giống do Candaq cung cấp
+Tháng 12, 2019|PoC thị trường dữ liệu dựa trên blockchain TEE đầu tiên dựa trên Substrate
+Tháng 1, 2020|Giai đoạn đầu tiên của mạng thử nghiệm Phala Network được khởi chạy và nguyên mẫu thử nghiệm pLIBRA được hoàn thành: các hợp đồng thông minh bí mật có thể được chạy trên mạng thử nghiệm Libra và được kết nối với mạng thử nghiệm Poca
+Tháng 2, 2020|Mạng Phala kết nối với mạng thử nghiệm Libra và phát hành pLIBRA beta
+Tháng 2, 2020|Hoàn thành đợt gây quỹ thứ hai
+Quý 1, 2020|Hoàn thành tuyển dụng Người gác cổng Super Node
+Quý 2, 2020|Sau khi khởi chạy mạng chính Polkadot Mainnet, Mạng Phala Mainnet khởi chạy
+Quý 3, 2020|Sau khi ra mắt mạng chính Polkadot, Phala sẽ tham gia đấu giá khe cắm Polkadot và trở thành một parachain; W3A được 1000 ứng dụng sử dụng và DAU vượt quá 100.000
+Quý 4, 2020|Phala trở thành một trong những thành phần layer2 nhất trên Ethereum và bắt đầu sinh lời
+
+## Nguồn
