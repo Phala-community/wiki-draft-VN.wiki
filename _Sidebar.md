@@ -1,6 +1,6 @@
 * [Trang chủ](https://github.com/Phala-community/wiki-draft-VN/wiki)
 * Học tập
-  * Kỹ thuật
+  * [Kỹ thuật](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0)
   * [PHA](https://github.com/Phala-community/wiki-draft-VN/wiki/M%C3%A3-th%C3%B4ng-b%C3%A1o-M%E1%BA%A1ng-Phala:-PHA)
   * [Cộng tác viên](https://github.com/Phala-community/wiki-draft-VN/wiki/C%E1%BB%99ng-t%C3%A1c-vi%C3%AAn-m%E1%BA%A1ng-Phala)
   * Cập nhật
