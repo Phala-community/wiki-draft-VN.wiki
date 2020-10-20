@@ -243,3 +243,17 @@ Quý 3, 2020|Sau khi ra mắt mạng chính Polkadot, Phala sẽ tham gia đấu
 Quý 4, 2020|Phala trở thành một trong những thành phần layer2 nhất trên Ethereum và bắt đầu sinh lời
 
 ## Nguồn
+### Thông tin thêm về chúng tôi
+Sản phẩm|Liên kết|Địa chỉ mã nguồn mở
+---|---|---
+Mạng Phala|https://phala.network|https://github.com/Phala-Network
+pLIBRA|https://plibra.io|https://github.com/Phala-Network/phala-polka-apps
+Mã thông báo quyền riêng tư PoC|/|https://github.com/libra-china-org/sgx-token-poc
+Trình duyệt mã nguồn mở Libra|https://librablock.io|https://github.com/libra-china-org/librabock-backend
+### Cộng đồng
+Cộng đồng|Liên kết
+---|---
+Wechat|Tìm kiếm tài khoản Wechat chính thức với từ khóa "Phala Network"
+Telegram|https://t.me/phalanetwork
+Twitter|https://twitter.com/PhalaNetwork
+Medium|https://medium.com/phala-network
