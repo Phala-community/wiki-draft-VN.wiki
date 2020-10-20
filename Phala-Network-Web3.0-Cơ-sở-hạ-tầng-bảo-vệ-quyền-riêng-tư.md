@@ -5,8 +5,9 @@ Phala cống hiến hết mình để giải phóng sức mạnh tính toán tro
 [Whitepaper kỹ thuật](https://files.phala.network/phala-paper.pdf)
 ***
 * [Nền tảng](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#N&#7873;n-t&#7843;ng)
-* [Phala là gì](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#)
+* [Phala là gì](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#giải-pháp)
   * [Công nghệ Inovation: TEE + Blockchain](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#C&ocirc;ng-ngh&#7879;)
+  * [Kích hoạt sản phẩm: W3A](https://github.com/Phala-community/wiki-draft-VN/wiki/Phala-Network-Web3.0-C%C6%A1-s%E1%BB%9F-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0#sản-phẩm)
 ***
 ## Nền tảng
 Dữ liệu là nền tảng của mọi hoạt động kinh doanh ngày nay. Từ Internet, tài chính đến công nghiệp và nông nghiệp, việc nâng cao hiệu quả kinh doanh, tiến bộ công nghệ và cải thiện trải nghiệm sản phẩm đều bắt nguồn từ thuật giả kim của dữ liệu. Tuy nhiên, việc sử dụng dữ liệu của các tổ chức tập trung chắc chắn sẽ dẫn đến các vấn đề lạm dụng: rò rỉ quyền riêng tư của Facebook và các tổ chức tài chính sử dụng dữ liệu để thực hiện các giao dịch không phù hợp cũng khiến việc bảo vệ quyền riêng tư trở thành vấn đề đạo đức quan trọng nhất trong ngành công nghệ.
