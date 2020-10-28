@@ -1,1 +1,2 @@
-a
+### 1. Mạng Phala là gì?
+Phala là mạng **hợp đồng thông minh bí mật** đầu tiên được xây dựng trên [Substrate](https://twitter.com/substrate_io), nhằm cung cấp các dịch vụ tính toán và bảo vệ dữ liệu bí mật cho các doanh nghiệp và người dùng. Mạng Phala sẽ phục vụ toàn bộ hệ sinh thái [Polkadot](https://twitter.com/polkadotnetwork) với tư cách là một trong những [chuỗi](https://polkadot.network/technology/#carousel-parachains) Polkadot.
