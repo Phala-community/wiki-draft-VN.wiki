@@ -5,3 +5,4 @@
   * [Cộng tác viên](https://github.com/Phala-community/wiki-draft-VN/wiki/C%E1%BB%99ng-t%C3%A1c-vi%C3%AAn-m%E1%BA%A1ng-Phala)
   * [Cập nhật](https://github.com/Phala-community/wiki-draft-VN/wiki/C%E1%BA%ADp-nh%E1%BA%ADt-(Phala-m%E1%BB%97i-tu%E1%BA%A7n))
   * [FAQ](https://github.com/Phala-community/wiki-draft-VN/wiki/C%C3%A1c-c%C3%A2u-h%E1%BB%8Fi-th%C6%B0%E1%BB%9Dng-g%E1%BA%B7p)
+  * [Những câu hỏi về Phala](https://github.com/Phala-community/wiki-draft-VN/wiki/Nh%E1%BB%AFng-c%C3%A2u-h%E1%BB%8Fi-v%E1%BB%81-Phala-b%E1%BA%A1n-n%C3%AAn-bi%E1%BA%BFt)
