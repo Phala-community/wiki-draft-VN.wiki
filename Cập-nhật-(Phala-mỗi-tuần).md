@@ -64,16 +64,16 @@
 * Sự ra mắt của trang xác nhận phần thưởng Stakedrop.
 * Một kỷ niệm cho con số ổn định lâu dài ở 1500+ trên các nút Phala.
 * Chương trình khai thác cho PoC-3 Testnet.
-## v0.2.7 08-16-2020
+## v0.2.6 08-09-2020
 ### Điểm nổi bật
 * Số lượng Full-node của Testnet Rorschach giữ 1000+ và nút gatekeeper ổn định ở 100+
-* Sau ba tháng bị khóa, sự kiện Stakedrop đã kết thúc. Địa chỉ ETH hiện đã được hỗ trợ và có thể được sử dụng để yêu cầu airdrop PHA sau ngày 15 tháng 8
+* Sau ba tháng bị look-up, sự kiện Stakedrop đã kết thúc. Địa chỉ ETH hiện đã được hỗ trợ và có thể được sử dụng để yêu cầu airdrop PHA sau ngày 15 tháng 8
 * Sau khi ra mắt Polkadot parachain testnet [Rococo](https://polkadot.network/introducing-rococo-polkadots-parachain-testnet/amp/?__twitter_impression=true), Phala đã triển khai thử nghiệm parachain càng sớm càng tốt. Chúng tôi sẽ đồng bộ hóa mạng chính để truy cập chuỗi chéo sau khi ra mắt mô-đun Kusama parachain
 * Đã dịch và xuất bản [Công nghệ Mạnh và Yếu](https://cdixon.org/2019/01/08/strong-and-weak-technologies)
 ### Phát triển
 * Hoàn thành nghiên cứu Cumulus và chạy Parachain trên testnet cục bộ thành công
-* Đã nâng cấp hợp đồng bảo mật PoC-2 và tối ưu hóa chức năng API 
-* Đã xây dựng lại thành phần giao diện người dùng của ví Darkjk
+* Đã nâng cấp hợp đồng bảo mật PoC-2 và tối ưu hóa chức năng API
+* Đã xây dựng lại thành phần giao diện người dùng của Dark Wallet
 * Có thể xem tài khoản bị ràng buộc trên Stakedrop
 * Về cơ bản xác định sơ đồ mã hóa trạng thái hiệu suất cao
 * Đang phát triển:
@@ -90,8 +90,10 @@
 * Chuẩn bị cho
 * Các cộng đồng ở nước ngoài đã tự nguyện sản xuất 3 bài báo bằng tiếng Nga và 2 bài báo bằng tiếng Ý, và mới gửi 3 thiết bị đã vượt qua thử nghiệm khai thác Phala
 ### Xem trước
-
-## v0.2.7 08-16-2020
+* Tuần tới, Testnet Rorschach sẽ ra mắt chức năng hoàn toàn mới "Dark wallet", các chức năng riêng tư thần bí để bạn trải nghiệm!
+* Lễ kỷ niệm sắp tới để cảm ơn cộng đồng Phala đã hỗ trợ và giúp duy trì số lượng nút ổn định ở mức 1000+
+#
+## v0.2.5 08-02-2020
 ### Điểm nổi bật
 * Số lượng Full-node của Testnet Rorschach giữ 1000+ và nút gatekeeper ổn định ở 100+
 * Sau ba tháng bị khóa, sự kiện Stakedrop đã kết thúc. Địa chỉ ETH hiện đã được hỗ trợ và có thể được sử dụng để yêu cầu airdrop PHA sau ngày 15 tháng 8
