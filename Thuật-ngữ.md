@@ -38,7 +38,10 @@ Một (toàn bộ) số phiên, là khoảng thời gian mà trình xác thực 
 ## Equivocation 验证器矛盾: Không rõ ràng
 Cung cấp thông tin xung đột cho mạng. BABE tương đương đòi hỏi phải tạo nhiều khối trong cùng một vị trí. Việc trang bị GRANDPA sẽ bao gồm việc ký kết nhiều chuỗi xung đột.
 
-## Extrinsic 交易: Bên ngoài
-Những thay đổi trạng thái đến từ thế giới bên ngoài, tức là chúng không phải là một phần của chính hệ thống. Phép ngoại cảm có thể có hai dạng, "[nội dung](https://github.com/Phala-community/wiki-draft-VN/wiki/Thu%E1%BA%ADt-ng%E1%BB%AF#Inherent-nội-dung)" và "giao dịch".
+## Extrinsic 交易: Phép ngoại cảm
+Những thay đổi trạng thái đến từ thế giới bên ngoài, tức là chúng không phải là một phần của chính hệ thống. Phép ngoại cảm có thể có hai dạng, "[nội dung](https://github.com/Phala-community/wiki-draft-VN/wiki/Thu%E1%BA%ADt-ng%E1%BB%AF#Inherent-nội-dung)" và "[giao dịch](https://github.com/Phala-community/wiki-draft-VN/wiki/Thu%E1%BA%ADt-ng%E1%BB%AF#Transaction-交易-Giao-dịch".
 
 ## Inherent: Nội dung
+Phép ngoại cảm vốn là "sự thật vốn có." Nội dung không bị đồn thổi trên mạng và được tác giả khối ghép vào. Chúng không đúng như mong muốn gửi tiền, do đó chúng không mang theo chữ ký. Thời gian chạy của blockchain phải có các quy tắc để xác thực nội dung. Ví dụ: dấu thời gian là nội dung. Chúng được xác thực bằng cách nằm trong một số biên mà mỗi trình xác thực cho là hợp lý.
+
+## Transaction 交易: Giao dịch
