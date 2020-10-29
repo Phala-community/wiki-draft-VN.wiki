@@ -1,0 +1,44 @@
+## Các phương pháp tìm kiếm phổ biến
+1. Baidu `Blockchain từ để tra cứu`
+2. Baidu Scholar hoặc Google Scholar `Nhập từ để tra cứu`
+3. Tìm một số [bảng thuật ngữ blockchain do cư dân mạng biên soạn](http://www.pinlue.com/article/2017/12/0613/274969658843.html) và nhập `từ cần kiểm tra` sau khi nhấn `ctrl + F`.
+
+## Attestation 验证: Chứng thực
+Trong hệ thống xác thực Phala, **chứng thực** là một loại thông báo mà người xác thực phát đi cho biết liệu họ nghĩ khối ứng cử viên parachain là hợp lệ hay không hợp lệ.
+
+## Block 区块: Khối
+Một tập hợp dữ liệu, chẳng hạn như các giao dịch, cùng cho thấy sự chuyển đổi trạng thái của blockchain.
+
+## Block explorer 区块浏览器: Trình duyệt khối
+Một ứng dụng cho phép người dùng khám phá các khối khác nhau trên một blockchain.
+
+## BLS BLS签名
+Chữ ký Boneh-Lynn-Shacham (BLS) ký chậm, xác minh rất chậm, yêu cầu các đường cong thân thiện ghép nối chậm và kém an toàn hơn nhiều và có xu hướng dễ uốn nguy hiểm. Tuy nhiên, BLS cho phép một loạt các tùy chọn tổng hợp chữ ký vượt xa bất kỳ sơ đồ chữ ký đã biết nào khác, điều này làm cho BLS trở thành một sơ đồ ưa thích để bỏ phiếu trong các thuật toán đồng thuận và cho chữ ký ngưỡng.
+
+## Bonding 绑定: Liên kết
+Một quy trình mà các mã thông báo có thể bị "đóng băng" để đổi lấy một số lợi ích khác. Ví dụ: đặt cọc là một hình thức liên kết mà bạn nhận được phần thưởng để đổi lấy việc đảm bảo mạng. Bạn cũng có thể liên kết mã thông báo để đổi lấy một khe cắm parachain.
+
+## Byzantine Fault Tolerance 拜占庭容错: Khả năng chịu lỗi của Byzantine
+Thuộc tính của một hệ thống chịu được các lỗi của Byzantine; nghĩa là, một hệ thống mà không chỉ các hệ thống con riêng lẻ có thể bị lỗi mà còn có thể không rõ ràng là một hệ thống con cụ thể có bị lỗi hay không. Có nghĩa là, những người quan sát khác nhau trên hệ thống có thể không đồng ý về việc hệ thống có bị lỗi hay không. Đảm bảo khả năng chịu lỗi của Byzantine là một phần quan trọng trong việc phát triển bất kỳ hệ thống phân tán nào.
+
+## Consensus 共识: Nhất trí
+Quá trình một nhóm các thực thể đồng ý về một giá trị dữ liệu cụ thể (chẳng hạn như thứ tự và cấu tạo của các khối trên blockchain). Có nhiều thuật toán được sử dụng để xác định sự đồng thuận.
+
+## Dapps Dapp(去中心化应用)
+Một thuật ngữ chung cho một ứng dụng phi tập trung, nghĩa là một ứng dụng chạy như một phần của mạng phân tán thay vì chạy trên một hệ thống hoặc tập hợp hệ thống cụ thể.
+
+## PHAs
+
+## Duty Roster: Bảng phân công nhiệm vụ
+Một bảng tra cứu chỉ định công việc mà một trình xác thực cụ thể bắt buộc phải thực hiện (tức là chứng thực tính hợp lệ của một paracahain cụ thể). Bảng phân công nhiệm vụ thường xuyên xáo trộn bộ xác thực thành các tập con khác nhau cho mỗi parachain.
+
+## Era 区块时(大部分时候也直接用era来说): Kỷ nguyên
+Một (toàn bộ) số phiên, là khoảng thời gian mà trình xác thực đặt (và từng bộ đề cử đang hoạt động của trình xác thực) được tính toán lại và nơi phần thưởng được trả.
+
+## Equivocation 验证器矛盾: Không rõ ràng
+Cung cấp thông tin xung đột cho mạng. BABE tương đương đòi hỏi phải tạo nhiều khối trong cùng một vị trí. Việc trang bị GRANDPA sẽ bao gồm việc ký kết nhiều chuỗi xung đột.
+
+## Extrinsic 交易: Bên ngoài
+Những thay đổi trạng thái đến từ thế giới bên ngoài, tức là chúng không phải là một phần của chính hệ thống. Phép ngoại cảm có thể có hai dạng, "[nội dung](https://github.com/Phala-community/wiki-draft-VN/wiki/Ch%C3%BA-th%C3%ADch#Inherent-nội-dung)" và "giao dịch".
+
+## Inherent: Nội dung
