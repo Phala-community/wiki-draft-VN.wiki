@@ -10,3 +10,7 @@
 * Sản phẩm
   * Testnet
   * [W3A](https://github.com/Phala-community/wiki-draft-VN/wiki/W3A:-Th%E1%BA%BF-m%E1%BA%A1nh-c%E1%BB%A7a-Polkadot-%C4%91%C6%B0%E1%BB%A3c-trao-quy%E1%BB%81n-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0)
+* Tài liệu phát triển
+* Cộng đồng
+  * [Các liên kết được sử dụng thường xuyên](https://github.com/Phala-community/wiki-draft-VN/wiki/C%C3%A1c-li%C3%AAn-k%E1%BA%BFt-%C4%91%C6%B0%E1%BB%A3c-s%E1%BB%AD-d%E1%BB%A5ng-th%C6%B0%E1%BB%9Dng-xuy%C3%AAn)
+  * [Chương trình người giám sát Phala](https://github.com/Phala-community/wiki-draft-VN/wiki/Ch%C6%B0%C6%A1ng-tr%C3%ACnh-ng%C6%B0%E1%BB%9Di-gi%C3%A1m-s%C3%A1t-Phala)
