@@ -39,9 +39,13 @@ Một (toàn bộ) số phiên, là khoảng thời gian mà trình xác thực 
 Cung cấp thông tin xung đột cho mạng. BABE tương đương đòi hỏi phải tạo nhiều khối trong cùng một vị trí. Việc trang bị GRANDPA sẽ bao gồm việc ký kết nhiều chuỗi xung đột.
 
 ## Extrinsic 交易: Phép ngoại cảm
-Những thay đổi trạng thái đến từ thế giới bên ngoài, tức là chúng không phải là một phần của chính hệ thống. Phép ngoại cảm có thể có hai dạng, "[nội dung](https://github.com/Phala-community/wiki-draft-VN/wiki/Thu%E1%BA%ADt-ng%E1%BB%AF#Inherent-nội-dung)" và "[giao dịch](https://github.com/Phala-community/wiki-draft-VN/wiki/Thu%E1%BA%ADt-ng%E1%BB%AF#Transaction-交易-Giao-dịch".
+Những thay đổi trạng thái đến từ thế giới bên ngoài, tức là chúng không phải là một phần của chính hệ thống. Phép ngoại cảm có thể có hai dạng, "[nội dung](https://github.com/Phala-community/wiki-draft-VN/wiki/Thu%E1%BA%ADt-ng%E1%BB%AF#Inherent-nội-dung)" và "[giao dịch](https://github.com/Phala-community/wiki-draft-VN/wiki/Thu%E1%BA%ADt-ng%E1%BB%AF#Transaction-交易-Giao-dịch)".
+
+## Finality 区块确认: Cuối cùng
+Thuộc tính của một khối không thể hoàn nguyên. Nói chung, các khối được tạo không phải là cuối cùng cho đến một thời điểm nào đó trong tương lai - có lẽ không bao giờ, trong trường hợp "tính cuối cùng theo xác suất". Chuỗi chuyển nối tiếp Polkadot sử dụng tiện ích xác định tính cuối cùng được gọi là GRANDPA.
 
 ## Inherent: Nội dung
 Phép ngoại cảm vốn là "sự thật vốn có." Nội dung không bị đồn thổi trên mạng và được tác giả khối ghép vào. Chúng không đúng như mong muốn gửi tiền, do đó chúng không mang theo chữ ký. Thời gian chạy của blockchain phải có các quy tắc để xác thực nội dung. Ví dụ: dấu thời gian là nội dung. Chúng được xác thực bằng cách nằm trong một số biên mà mỗi trình xác thực cho là hợp lý.
 
 ## Transaction 交易: Giao dịch
+Một phép ngoại cảm được ký kết. Các giao dịch được đồn thổi trên mạng và phải trả phí giao dịch. Các giao dịch là "có thể đúng", không giống như nội dung. Ví dụ: người ta có thể chứng minh rằng Alice muốn gửi tiền cho Bob bằng việc cô ấy đã ký một thông báo chuyển tiền bằng khóa cá nhân của mình.
