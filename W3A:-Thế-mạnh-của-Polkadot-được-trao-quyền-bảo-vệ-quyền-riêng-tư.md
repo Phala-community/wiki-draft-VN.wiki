@@ -21,3 +21,34 @@ Các tính chất của Web3 Analytics:
 * Trực quan hóa dữ liệu trên trang tổng quan dành cho nhà phát triển
 * Quản lý dữ liệu phi tập trung: Người dùng có 100% quyền kiểm soát đối với dữ liệu được thu thập và quyền truy cập của nó trên bảng điều khiển dữ liệu cá nhân
 * Plaza dữ liệu: Một thị trường cho thuê dữ liệu
+
+## Plaza dữ liệu
+[Plaza dữ liệu](https://github.com/Phala-Network/phala-polka-apps) là một tính năng mới do W3A cung cấp, nơi bạn có thể “thuê” dữ liệu: bằng cách trả một số tiền PHA nhất định, bạn có quyền phân tích dữ liệu của ai đó cho một trường hợp sử dụng cụ thể. Dữ liệu có thể được phân tích bằng thuật toán của bạn.
+
+4 bước:
+* Người tiêu dùng dữ liệu trước tiên cần viết một hợp đồng thông minh (thuật toán) và giải thích dữ liệu họ cần và nó dùng để làm gì, dữ liệu này sẽ được dịch đến các nhà cung cấp dữ liệu theo cách thân thiện với người dùng;
+* Các nhà cung cấp dữ liệu cho phép truy cập vào dữ liệu của họ;
+* Yêu cầu truy cập dữ liệu được cấp phép sẽ được xử lý bởi W3A trong các vùng phủ TEE.
+* W3A xuất kết quả cho người tiêu dùng dữ liệu và các nhà cung cấp dữ liệu sẽ nhận được kết quả của họ cùng một lúc.
+
+## Lộ trình phát triển
+Phala đã và đang phát triển W3A từ quý 1 năm 2020. Trong những tuần qua, chúng tôi đã làm việc với các chức năng chính như:
+* SDK mã hóa dữ liệu an toàn
+* Hợp đồng thông minh phân tích dữ liệu bảo vệ quyền riêng tư
+* Kho dữ liệu cá nhân  
+... và việc triển khai nhanh hơn hàng triệu lần so với sMPC.
+
+Trong 3 tháng tới, cả máy khách người dùng và máy khách nhà phát triển sẽ sẵn sàng để thử nghiệm công khai. Các nhà phát triển tích hợp W3A cũng sẽ nhận được một lượng PHA LỚN như phần thưởng của việc hỗ trợ các công nghệ bảo vệ quyền riêng tư.
+
+## Cùng nhau xây dựng Web3
+[Mạng Phala](https://github.com/Phala-Network/phala-blockchain) là một mạng hợp đồng thông minh bí mật có thể tương tác xuyên chuỗi dành cho các ứng dụng và dịch vụ phi tập trung bảo vệ quyền riêng tư. Phala chỉ mất một tháng để nhận được [Khoản tài trợ Web3 Foundation](https://github.com/w3f/General-Grants-Program) đầu tiên của chúng tôi vào tháng 6 năm 2019 - [pLIBRA](https://github.com/Phala-Network/phala-blockchain). Phala cũng là một trong những thành viên đầu tiên của [Chương trình Substrate Builders](https://www.substrate.io/builders-program/). Chúng tôi xây dựng mạng của mình trên Substrate vì:
+* Substrate cung cấp các phần chung mà hầu hết mọi blockchain đều cần như mạng, đồng thuận có thể định cấu hình, lưu trữ, mempool, v.v. Do đó, chúng tôi có thể tập trung nhiều hơn vào bản thân Phala, tầm nhìn của chúng tôi và hệ sinh thái thay vì mắc kẹt trong quá trình phát triển phức tạp từ đầu.
+* Là một mạng hợp đồng bí mật, chúng tôi không muốn giới hạn ranh giới chỉ với blockchain của mình mà còn mang lại lợi ích cho toàn bộ hệ sinh thái Web3. XCMP, SPREE và cơ sở hạ tầng có khả năng tương tác khác trên Polkadot làm cho nó trở nên khả thi. Đương nhiên, chúng tôi tin rằng Polkadot là phù hợp nhất.
+
+Kể từ ngày chúng tôi đăng ký tài trợ W3A, Phala đã nhận được hỗ trợ cả về kỹ thuật và sự kiện từ [Web3 Foundation](https://web3.foundation/) và [Parity](https://parity.io/).
+
+Ví dụ: một trong những phần cốt lõi trong Phala Network là thiết lập sự tin cậy giữa blockchain và pRuntime trong TEE. Do đó, pRuntime cần phải xác thực các khối và thông điệp bắt nguồn từ blockchain trong TEE, có nghĩa là chúng ta cần xây dựng một ứng dụng xác thực ánh sáng Substrate trong TEE.
+
+Không giống như các blockchain đơn giản như Bitcoin, việc xác thực các khối bằng thuật toán đồng thuận nâng cao của Substrate, Grandpa over Babe, là một thử thách khó khăn hơn. Chính các kỹ sư từ Chương trình Substrate Builder đã cung cấp cho chúng tôi sự trợ giúp đắc lực: các mẫu mã và một vài phiên xử lý mã ngay từ đầu. Nếu không có sự hỗ trợ từ Parity và W3F, chúng tôi không thể tưởng tượng nó có thể được xây dựng chỉ trong vòng ba tuần.
+
+Trong tương lai gần, Phala sẽ hoạt động với tư cách là một trong những phân nhánh của Polkadot và cơ sở hạ tầng bảo mật của blockchain để cung cấp dịch vụ bảo vệ dữ liệu với hiệu suất tính toán song song cấp hợp đồng.
