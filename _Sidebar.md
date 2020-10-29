@@ -7,3 +7,6 @@
   * [FAQ](https://github.com/Phala-community/wiki-draft-VN/wiki/C%C3%A1c-c%C3%A2u-h%E1%BB%8Fi-th%C6%B0%E1%BB%9Dng-g%E1%BA%B7p)
   * [Những câu hỏi về Phala](https://github.com/Phala-community/wiki-draft-VN/wiki/Nh%E1%BB%AFng-c%C3%A2u-h%E1%BB%8Fi-v%E1%BB%81-Phala-b%E1%BA%A1n-n%C3%AAn-bi%E1%BA%BFt)
   * [Chú thích](https://github.com/Phala-community/wiki-draft-VN/wiki/Ch%C3%BA-th%C3%ADch)
+* Sản phẩm
+  * Testnet
+  * [W3A](https://github.com/Phala-community/wiki-draft-VN/wiki/W3A:-Th%E1%BA%BF-m%E1%BA%A1nh-c%E1%BB%A7a-Polkadot-%C4%91%C6%B0%E1%BB%A3c-trao-quy%E1%BB%81n-b%E1%BA%A3o-v%E1%BB%87-quy%E1%BB%81n-ri%C3%AAng-t%C6%B0)
