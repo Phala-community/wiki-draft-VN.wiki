@@ -92,13 +92,118 @@
 ### Xem trước
 * Tuần tới, Testnet Rorschach sẽ ra mắt chức năng hoàn toàn mới "Dark wallet", các chức năng riêng tư thần bí để bạn trải nghiệm!
 * Lễ kỷ niệm sắp tới để cảm ơn cộng đồng Phala đã hỗ trợ và giúp duy trì số lượng nút ổn định ở mức 1000+
-#
+
 ## v0.2.5 08-02-2020
 ### Điểm nổi bật
-* Số lượng Full-node của Testnet Rorschach giữ 1000+ và nút gatekeeper ổn định ở 100+
-* Sau ba tháng bị khóa, sự kiện Stakedrop đã kết thúc. Địa chỉ ETH hiện đã được hỗ trợ và có thể được sử dụng để yêu cầu airdrop PHA sau ngày 15 tháng 8
-* Sau khi ra mắt Polkadot parachain testnet [Rococo](https://polkadot.network/introducing-rococo-polkadots-parachain-testnet/amp/?__twitter_impression=true), Phala đã triển khai thử nghiệm parachain càng sớm càng tốt. Chúng tôi sẽ đồng bộ hóa mạng chính để truy cập chuỗi chéo sau khi ra mắt mô-đun Kusama parachain
-* Đã dịch và xuất bản [Công nghệ Mạnh và Yếu](https://cdixon.org/2019/01/08/strong-and-weak-technologies)
+1. Số lượng nút Testnet Rorschach đã ổn định khoảng 1100 trong một thời gian dài🚀, đó là sự thành công và ổn định ngoài mong đợi khiến chúng tôi biết ơn sự ủng hộ của cộng đồng đối với Phala.
+2. Vào ngày 28 tháng 7, Marvin đã thuyết trình về khái niệm của Phala và giá trị của việc bảo vệ quyền riêng tư trên AMA với Bibox. Phala ngày càng được yêu thích ở nước ngoài ~
+3. [_**Avalanche và Polkadot**_](https://hackmd.io/@gavwood/HJrgddTxD) do Gavin Wood dịch và xuất bản, được xem hơn 1100 lần trên tài khoản chính thức của Wechat và nhận được hơn 600 lượt thích trên Bihu. Hơn 100.000 người đã đọc bài viết này 📢.
+4. Đặt địa chỉ ETH để nhận phần thưởng stakedrop KSM: https://stakedrop.phala.network/#/stakedrop/setethaddress
+
+### Phát triển
+1. Hợp đồng xác nhận phần thưởng của Stakedrop trên ETH
+2. Đã nâng cấp Substrate RC5
+3. Đã triển khai kiểm tra hiệu suất của phần cuối máy khai thác PoC-3
+4. Đã nâng cấp tập lệnh phân phối phần thưởng của PHA ERC20
+5. Đã nâng cấp phần phụ trợ của Bảng điều khiển PoC-2
+6. Đang phát triển
+  * Tích hợp End-to-end của hợp đồng yêu cầu Stakedrop
+  * Xác thực các nút nhẹ Libra trong hợp đồng bí mật
+  * Nghiên cứu về Parachain / Cumulus
+  * Thiết kế kinh tế mã thông báo trong PoC-3
+
+### Cộng đồng
+* **Cộng đồng toàn cầu:** Trung Quốc 5,845 (-141) | [Tiếng Anh](https://t.me/phalanetwork) 1,676 (+363) | [Tiếng Nga](https://t.me/PhalaRussian) 145 (+8) | [Tiếng Ý](https://t.me/phalaitalia) 45 (+0) | [Traditional Chinese](https://t.me/phalafaucetCN) 44
+* **Người theo dõi toàn cầu:** Tài khoản Wechat chính thức 6,431 (+65) | [Twitter](https://twitter.com/PhalaNetwork) 4,078 (+257)
+* **Hoạt động:**
+  * AMA trực tuyến với Bibox
+  * Kỷ niệm "1.000 nút trên testnet", 1.000 PHA cho 50 người:  
+https://twitter.com/Bibox365/status/1287928423411679232
+* **Nội dung:**
+  * Dịch và xuất bản [**_Avalanche và Polkadot_**](https://hackmd.io/@gavwood/HJrgddTxD)
+  * Đã chỉnh sửa và xuất bản video kỷ niệm "1.000 nút trên testnet" (phiên bản quốc tế):  
+https://twitter.com/PhalaNetwork/status/1288163243119136768
+
+## v0.2.4 07-26-2020
+### Điểm nổi bật
+* 5 ngày sau khi [Testnet Rorschach](https://medium.com/phala-network/meet-phala-testnet-rorschach-and-100-000-pha-incentive-program-eb297650f756?source=collection_home---4------0-----------------------) được công bố, số lượng nút đang chạy đã vượt quá 1000, vượt qua Kusuma và Polkadot và đứng thứ nhất trong Hệ sinh thái Polkadot! 81 thành phố được thắp sáng trên [Polkadot Telemetry](https://telemetry.polkadot.io/#list/Phala%20PoC-2) trải rộng trên 5 tiểu bang trên toàn cầu và bản đồ ngày càng lớn hơn.
+* Trang web Yêu cầu Phala Stakedrop đang hoạt động, cho phép [thiết lập địa chỉ ETH cho các tài khoản](https://stakedrop.phala.network/#/stakedrop/setethaddress).
+* [Chương trình Người giám sát Phala](https://medium.com/phala-network/phala-watchman-program-building-a-web3-0-trustless-world-with-phala-36900be308c4?source=collection_home---4------0-----------------------) được ra mắt ở nước ngoài! Cho đến nay, chúng tôi đã nhận được đơn đăng ký từ tiếng Nga, tiếng Pháp, tiếng Hindi, tiếng Việt, tiếng Indonesia, tiếng Bỉ và nhiều ngôn ngữ phụ khác. Hai người trong số họ đã tham gia Cộng đồng Phala. Chào mừng :)
+### Phát triển
+* Phala UI được nâng cấp đầy đủ và sẽ sớm được triển khai. Giao diện người dùng mới giới thiệu chức năng Ví hỗ trợ chuyển đổi nội dung của bạn từ riêng tư sang công khai hoặc lần lượt. Https://github.com/Phala-Network/apps-experimental
+* Phiên bản Subscan của trình duyệt blockchain Phala đang trực tuyến.
+* Trang web Yêu cầu Phala Stakedrop đang hoạt động, cho phép thiết lập địa chỉ ETH cho các tài khoản.
+* Đang phát triển:
+  * Hợp đồng xác nhận phần thưởng của Stakedrop trên ETH
+  * Kiểm tra hiệu suất cuối trình khai thác PoC-3
+  * Đánh giá thiết kế kinh tế Token
+### Cộng đồng
+#### Cộng đồng toàn cầu: Trung Quốc 5,958 (-142) | [Tiếng Anh](https://t.me/phalanetwork) 1,313 (+399) | [Tiếng Nga](https://t.me/PhalaRussian) 137 (+62) | [Tiếng Ý](https://t.me/phalaitalia) 45 (+4)
+#### Người theo dõi toàn cầu: Tài khoản Wechat chính thức 6,366 (+103) | [Twitter](https://twitter.com/PhalaNetwork) 3,821 (+100)
+* Số lượng full-node vượt quá 1.000 và số lượng địa chỉ nút Phala hợp lệ đạt 810 (tất cả đều được thiết lập danh tính trên chuỗi), được phân phối ở 81 thành phố ở năm tiểu bang.
+* Số lượng Người gác cổng đạt 50+ và thời gian chạy trung bình là 15 ERA (90 giờ).
+* Số lượng địa chỉ đang hoạt động trên chuỗi Phala đạt 1.792 và tổng số 4.656 giao dịch đã được thực hiện.
+#### Lịch Phala
+* 28 Tháng 7: AMA với sàn giao dịch Bibox
+* 03 Tháng 8: AMA với Ví Math, phiên bản giới hạn của Awakeners NFT sẽ được phân phối!
+
+## v0.2.3 07-19-2020
+### Điểm nổi bật
+* 7 ngày sau khi công bố Testnet Rorschach, các nút do cộng đồng thiết lập phá vỡ 100. Sẽ có nhiều người tham gia hơn sau khi hoàn thành hướng dẫn.
+* Sản phẩm thử nghiệm của Phala, [Web3 Analytics](https://w3a.phala.network/), đã nhận được Tài trợ của Quỹ Web3, đây cũng là khoản tài trợ thứ hai của Phala kể từ khi thành lập.
+* Trong Hội thảo về quyền riêng tư của Cypher Money, Marvin đã được phỏng vấn về blockchain và điện toán quyền riêng tư cùng với Nhóm Oasis, Mạng HOPR và SUTERUSU. Video tóm tắt sẽ được xuất bản vào cuối tháng 7.
+* Trong tuần lễ Cloud DevCon đầu tiên của doraHacks, Hang Yin đã có buổi thuyết trình kỹ thuật trực tiếp cho các nhà phát triển Web3. Bản tóm tắt sẽ được đăng lên tài khoản Wechat chính thức của Phala vào tuần tới.
+* Chương trình người trợ giúp hiện đã được nâng cấp thành Chương trình người giám sát, cung cấp nhiều cách linh hoạt và đa dạng hơn để nhận giải thưởng PHA! Phiên bản tiếng Anh sẽ sớm được xuất bản trực tuyến.
+
+### Phát triển
+* Nâng cấp Substrate 2.0-rc4 đã triển khai
+* Cập nhật, phát triển và triển khai Dockerfile
+* Đã hoàn thành giao diện người dùng và phụ trợ của bảng điều khiển dữ liệu PoC-2, sẽ sớm được phát hành trực tuyến
+* Đang phát triển:
+  * Nâng cấp ví trong giao diện người dùng của ứng dụng Web, tích hợp chức năng chuyển giao trên chuỗi và TEE
+  * Gửi và xác nhận địa chỉ ETH của Stakedrop
+  * Làm vừa TEE và kết nối cầu nối; Nâng cấp Substrate Metadata on-chain
+### Cộng đồng
+#### Cộng đồng toàn cầu: Trung Quốc 6,128 (-46) | [Tiếng Anh](https://t.me/phalanetwork) 914 (+84) | [Tiếng Nga](https://t.me/PhalaRussian) 75 (+40) | [Tiếng Ý](https://t.me/phalaitalia) 41
+#### Người theo dõi toàn cầu: Tài khoản Wechat chính thức 6,263 (+98) | [Twitter](https://twitter.com/PhalaNetwork) 3,721 (+19)
+* Vòng thứ 9 của PHA đã được trao giải. Hiện tại, hơn 27.000 PHA đã được phân phát cho các hoạt động cộng đồng, tiêu tốn hơn 6.300 yên tiền phí. Nhóm vận hành Phala hiện đang làm việc với CCTip để tối ưu hóa logic phần thưởng và quy trình trao đổi mã thông báo nhằm nâng cao hiệu quả trong việc hiểu chương trình và nhận mã thông báo cho người dùng cộng đồng.
+* Trong tuần qua, các bài báo tiếng Trung Quốc đã được nhấn vào 3.364 lượt và 1.161 lượt về tiếng Anh.
+* Chương trình Người canh gác được công bố.
+* Tối ưu hóa VI và bố cục của trang chủ Phala trên Medium, làm cho nó phù hợp hơn với tông màu của thương hiệu Phala.
+* Tối ưu hóa trang đích của hộp thư W3A.
+* Tối ưu hóa logic phần thưởng của Testnet Rorschach.
+* Đã xuất bản hướng dẫn cho Testnet Rorschach vào ngày 19 tháng 7.
+* Đã nghiên cứu và thiết kế cấu trúc ban đầu cho Phala Wiki.
+* Nội dung wiki sẽ được cải thiện dần dần.
+* Sắp có: Mạng Phala trên tuoniaox.com
+### Lịch Phala
+* Tháng 7: AMA trực tuyến với sàn giao dịch Bibox
+
+## v0.2.2 07-12-2020
+### Điểm nổi bật
+* Phala testnet PoC2 chính thức được đặt tên là “Rorschach” để vinh danh Người canh gác kiên quyết. [Chương trình ưu đãi Testnet Rorschach](https://medium.com/phala-network/meet-phala-testnet-rorschach-and-100-000-pha-incentive-program-eb297650f756) sẽ ra mắt vào ngày 20 tháng 7, trình bày các chức năng như NPoS, chạy nút phi tập trung, tài sản riêng, v.v. Tham gia và vui chơi trong 5 nhiệm vụ với hơn 100.000 PHA được phân phối cho người chạy nút và tất cả những người tham gia!
+* Nền tảng nghệ thuật mật mã ArtGee đã đưa ra một nhận xét tuyệt vời “Ngày tận thế về quyền riêng tư: Bạn có 「 Đồng ý 」 giao dịch quyền riêng tư của mình để lấy sự thuận tiện và giải trí không?” trên thiết bị tương tác của Phala “Tôi không tin vào thỏa thuận người dùng của bạn” trong Tuần lễ Blockchain quốc tế Hàng Châu.
+* Vào ngày 10 tháng 7, Phala, Suterusu và Maskbook cùng nhau tổ chức AMA để thảo luận về “nhận dạng danh tính phi tập trung”. Phala đã tổ chức “Câu hỏi có giải thưởng” trên Bihu và Twitter, thu thập được khoảng 10 câu hỏi thú vị và đưa ra 71,6 PHA làm phần thưởng ~
+* Đã hoàn thành kế hoạch quan trọng cho việc ra mắt mainnet, sau đó kế hoạch này sẽ được công bố cho cộng đồng.
+* Hãy theo dõi sự tái sinh của điểm cộng đồng Phala :)
+### Phát triển
+* Các mã PoC-2 của Phala Network được đóng băng và tải lên Github.
+* Đã triển khai nâng cấp Runtime trên chuỗi (Spec: 2, Impl: 0).
+* Phala wiki hoạt động với hướng dẫn full-node và nút Người gác cổng.
+* Đã hoàn thành phần phụ trợ của bảng điều khiển dữ liệu PoC-2; giao diện người dùng sẽ sớm được phát hành trực tuyến. https://github.com/Phala-Network/poc2-dashboard
+### Cộng đồng
+#### Cộng đồng toàn cầu: Trung Quốc 6,174 (-36) | [Tiếng Anh](https://t.me/phalanetwork) 830 (+212) | [Tiếng Nga](https://t.me/PhalaRussian) 35
+#### Người theo dõi toàn cầu: Tài khoản Wechat chính thức 6,165 (+35) | [Twitter](https://twitter.com/PhalaNetwork) 3,703 (+334)
+* Đã hoàn thành hướng dẫn song ngữ Người gác cổng, full-node.
+* Đã xuất bản chương trình khuyến khích testnet sẽ vào ngày 20 tháng 7.
+* Cập nhật chi tiết về Kusama Financial Dark Pool.
+### Lịch Phala
+* ~ 15 tháng 8: KSM Stakedrop
+* 20 tháng 7 ~ 20 tháng 8: Rorschach hoạt động testnet
+* 13 tháng 7 ~ 19 tháng 7: nói chuyện trên AMA của DoraHack; thuyết trình tại một công ty Internet hàng đầu của Trung Quốc.
+
+## v0.2.3 07-19-2020
+### Điểm nổi bật
 ### Phát triển
 
 ### Cộng đồng
