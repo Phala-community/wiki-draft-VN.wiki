@@ -39,6 +39,6 @@ Một (toàn bộ) số phiên, là khoảng thời gian mà trình xác thực 
 Cung cấp thông tin xung đột cho mạng. BABE tương đương đòi hỏi phải tạo nhiều khối trong cùng một vị trí. Việc trang bị GRANDPA sẽ bao gồm việc ký kết nhiều chuỗi xung đột.
 
 ## Extrinsic 交易: Bên ngoài
-Những thay đổi trạng thái đến từ thế giới bên ngoài, tức là chúng không phải là một phần của chính hệ thống. Phép ngoại cảm có thể có hai dạng, "[nội dung](https://github.com/Phala-community/wiki-draft-VN/wiki/Ch%C3%BA-th%C3%ADch#Inherent-nội-dung)" và "giao dịch".
+Những thay đổi trạng thái đến từ thế giới bên ngoài, tức là chúng không phải là một phần của chính hệ thống. Phép ngoại cảm có thể có hai dạng, "[nội dung](https://github.com/Phala-community/wiki-draft-VN/wiki/Thu%E1%BA%ADt-ng%E1%BB%AF#Inherent-nội-dung)" và "giao dịch".
 
 ## Inherent: Nội dung
