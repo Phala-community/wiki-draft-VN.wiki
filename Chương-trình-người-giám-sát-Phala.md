@@ -56,4 +56,5 @@ Lưu ý rằng bạn có thể bị **luận tội** nếu bạn:
 # NỘP ĐƠN NGAY BÂY GIỜ
 Nếu bạn đã sẵn sàng tham gia cộng đồng Phala và CÓ MỘT VUI VẺ với đội Phala, vui lòng điền vào đơn đăng ký:
 >https://forms.gle/F1iE3t7w37vqPfoS6
+
 Sau khi gửi, vui lòng DM @ylylenlen trong [nhóm Phala Telegram](https://t.me/phalanetwork).
