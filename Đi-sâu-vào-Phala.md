@@ -544,4 +544,17 @@ Vì vậy, người ta có thể hỏi, việc tích hợp W3A có yêu cầu ph
 
 Câu trả lời là không, chỉ cần nhúng một vài dòng mã vào một ứng dụng hiện có và hợp đồng bí mật của chúng tôi sẽ thực hiện phần còn lại. Nó đơn giản như tích hợp Google Analytics. Chúng tôi sẽ cung cấp Ứng dụng quản lý dữ liệu cá nhân cho người dùng và chương trình phân tích dữ liệu phụ trợ cho các nhà phát triển.
 
-## What technical schemes do you have when it comes to the storage in the trusted computing process?
+## Bạn có những sơ đồ kỹ thuật nào khi nói đến việc lưu trữ trong quy trình tính toán đáng tin cậy?
+* Đầu tiên là mã hóa end-to-end, nó rất thuần thục và tôi sẽ không đề cập quá nhiều.
+* Thứ hai là dữ liệu được mã hóa, chúng tôi sẽ triển khai theo ba cách:
+  * Theo mặc định, chúng tôi sử dụng các thỏa thuận lưu trữ phi tập trung, chẳng hạn như Filecoin, Sia, v.v. Hoặc thậm chí chúng tôi chọn một vài thỏa thuận đối tác chiến lược, chẳng hạn như Crust, một sơ đồ lưu trữ phi tập trung giúp tối ưu hóa bằng chứng về không gian và thời gian sử dụng TEE.
+  * Và chúng tôi cũng hỗ trợ người dùng tự chọn nơi lưu trữ dữ liệu. Một số người chỉ muốn lưu trữ tập trung. Trong trường hợp này, chúng tôi sẽ xác định nó để những người sử dụng dữ liệu cũng sẽ nhận thấy sự đặc biệt của nó.
+
+## Giả sử rằng tôi là nhà phát triển hợp đồng thông minh trên ETH và muốn tích hợp khả năng tính toán quyền riêng tư của bạn, tôi cần phải làm gì? Tôi có sửa đổi mã trực tiếp hay triển khai lại mã trên nền tảng khác không?
+Chúng tôi có hai cách để thực hiện nó.
+
+Nếu bạn không muốn di chuyển hoàn toàn khỏi Ethereum, bạn có thể gọi Phala thông qua hợp đồng cầu nối trên ETH. Các nhà phát triển chỉ cần triển khai một hợp đồng bí mật trên chuỗi Phala để thực hiện hoạt động kinh doanh cốt lõi của họ. Thông qua dữ liệu chuỗi chéo, chúng tôi có thể cho phép các lệnh gọi hai chiều từ ETH đến Phala, điều này không chỉ có thể nhận ra tính bảo mật của Phala mà còn sử dụng lại hệ sinh thái phong phú trên ETH.
+
+Quá trình di chuyển hoàn toàn có thể hoạt động tốt hơn. Phala hỗ trợ hợp đồng thông minh WASM và bất kỳ ngôn ngữ nào hỗ trợ WASM đều có thể được sử dụng để phát triển hợp đồng Phala. Đặc biệt, đối với mã Solidity hiện có, trình biên dịch có thể được sử dụng để tự động di chuyển mã từ Solidity sang WASM.
+
+## In the ideal data privacy scheme, there will be a variety of data privacy protection. From the perspective of design, how do we extend the design of the data privacy for apps?
