@@ -40,3 +40,26 @@ Ngoài bảo mật dữ liệu, chúng tôi có hai lợi thế. Đầu tiên l�
 Vì vậy, tóm lại, Phala chứa một chuỗi chính và một mạng lưới khai thác phần cứng đáng tin cậy sẽ cố gắng trở thành một parachain của Polkadot. Hợp đồng được thực hiện song song trên nút đáng tin cậy và nhà phát triển triển khai cầu nối và Dapp dưới dạng hợp đồng qua mạng. Trong số đó, chuỗi chính cung cấp hợp đồng chéo, các cuộc gọi xuyên chuỗi, thợ đào cung cấp sức mạnh tính toán và cầu nối giao tiếp với chuỗi khối bên ngoài.
 
 Do đặc điểm của Phala, cấu trúc mạng của chúng tôi hơi giống với Polkadot, nhưng với trọng tâm rất khác. Đầu tiên, Polkadot giải quyết giao tiếp xuyên chuỗi, trong khi Phala quan tâm hơn đến khả năng tương tác giữa các hợp đồng song song. Ví dụ: chuỗi chính của chúng tôi chịu trách nhiệm giao tiếp giữa các hợp đồng, trong khi chuỗi chuyển tiếp ở Polkadot chịu trách nhiệm giao tiếp xuyên chuỗi. Thứ hai, parachain của Polkadot là không đồng nhất và là Byzantine, trong khi các nút đáng tin cậy của Phala là đồng nhất và không phải Byzantine. Do đó, Polkadot thách thức bảo mật chuỗi chéo và chúng tôi dựa vào bảo mật do Polkadot cung cấp để triển khai logic nghiệp vụ phức tạp hơn.
+## Ông có thể giới thiệu những điểm giống và khác biệt hay đổi mới của Phala so với các dự án khác?
+Mạng Phala là một nền tảng hợp đồng thông minh chung, xuyên chuỗi, bảo mật. Chúng tôi tin rằng blockchain tốt nhất trong việc cung cấp cho bên thứ ba đáng tin cậy và giảm chi phí thiết lập lòng tin. Do đó, nền tảng hợp đồng thông minh cung cấp quyền riêng tư, hiệu suất và giảm đáng kể ngưỡng phát triển sẽ mang lại nhiều ứng dụng DAPP mới hơn.
+
+Trong tầm nhìn của Web3.0, có các mạng giá trị và hệ thống kinh tế phi tập trung độc lập, lưu trữ và phân phối nội dung phi tập trung. Một phần quan trọng của lý tưởng này bị thiếu: sự kết hợp của công nghệ cho các ứng dụng phức tạp. Hãy xem những gì cần thiết để triển khai một ứng dụng phức tạp:
+### So sánh các tính năng kỹ thuật
+
+Dự án|TEE|Trạng thái <1>|Tính khả dụng <2>|Khả năng tương tác giữa các hợp đồng <3>|Chuỗi chéo
+---|:-:|:-:|:-:|:-:|:-:
+Oasis Labs|✓|✓|✓|×|×
+TEEX|✓|×|×|×|×
+Mạng Phala|✓|✓|✓|✓|✓
+
+Ghi chú:
+* Trạng thái <1>: Các hợp đồng không trạng thái chỉ thích hợp để thực hiện một lần các tác vụ tính toán. Vì chúng không thể liên kết nhiều lần thực thi trước và sau nên chúng không phù hợp với các hợp đồng thông minh có mục đích chung. Các hợp đồng trạng thái điển hình là: số dư mã thông báo ERC20, dữ liệu vị trí DEX, thông tin nhận dạng DID, v.v. Hợp đồng trạng thái được sử dụng trong các tình huống khác nhau.
+* Tính khả dụng <2>: Có nghĩa là việc thực hiện hợp đồng là tự động và bắt buộc, và sẽ không bị đình trệ bởi các hành động độc hại của bất kỳ bên nào (chẳng hạn như không cung cấp dữ liệu theo yêu cầu của hợp đồng). Tính khả dụng là một trong những đảm bảo an ninh cơ bản của các blockchain như Ethereum.
+* Khả năng tương tác giữa các hợp đồng <3> ： Đề cập đến việc gọi và kết hợp giữa các hợp đồng. Ví dụ, 80% trong số 10 hợp đồng hàng đầu trên Ethereum sử dụng lệnh gọi và kết hợp các hợp đồng. Trong các dự án DeFi, sự kết hợp của nhiều mã thông báo ERC20 là cách sử dụng hợp đồng thông minh phổ biến nhất.
+
+### Các tính năng sản phẩm
+Dự án|Cung cấp các hợp đồng bí mật cho các chuỗi khác|Chạy các hợp đồng thông minh bí mật|Xây dựng các ứng dụng phức tạp <1>
+---|:-:|:-:|:-:
+Oasis Labs|×|✓|×
+TEEX|✓|×|×
+Mạng Phala|✓|✓|✓
