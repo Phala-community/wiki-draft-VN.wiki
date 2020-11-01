@@ -253,3 +253,295 @@ Như những người bạn từ Arpa đã chia sẻ, việc sử dụng mã hó
 Do đó, chúng tôi cũng đã triển khai trường hợp sử dụng, cụ thể là Web3 Analytics, một nền tảng phân tích dữ liệu phi tập trung lâu dài cho người dùng và nhà phát triển. Bạn có thể nhúng SDK thu thập dữ liệu trong môi trường riêng tư và bảo mật vào trang web của mình trong một phút và bạn cũng có thể tận hưởng các dịch vụ thống kê tương tự như YouMeng và Google. Sản phẩm này rất khó thực hiện bằng cách áp dụng công nghệ mã hóa đồng hình.
 
 Để dùng thử bản demo: http://w3a.phala.network/
+
+## Blockchain có thể ảnh hưởng đến những phần nào của bảo mật thông tin? Các giải pháp cơ bản là gì và những giải pháp nào có xu hướng được tùy chỉnh theo nhu cầu kinh doanh (ví dụ: DID, quản lý mật khẩu, quyền riêng tư của giao dịch, hợp đồng thông minh bí mật, v.v.)?
+Cảm ơn rất nhiều. Nếu Arpa và Platon là startup, thì Phala sẽ là start-start-start-start-startup. Tôi chỉ đơn giản là sẽ chia sẻ ý kiến ​​của tôi ở đây~
+
+Hãy tạm gác việc tính toán quyền riêng tư sang một bên, riêng blockchain đã đóng góp rất nhiều cho bảo mật thông tin truyền thống. Ví dụ, hệ thống đồng thuận blockchain về cơ bản giải quyết vấn đề chung của Byzantine trong vấn đề bảo mật thông tin truyền thống, tất cả được hiểu ở đây. Hãy để tôi tập trung vào vấn đề MPC.
+
+Năm 1982, Viện sĩ Qizhi Yao đưa ra một ý tưởng được gọi là "triệu phú". Hai triệu phú gặp nhau trên phố. Mỗi người đều muốn biết ai giàu hơn mà không cần tiết lộ số tài sản chính xác của mình. Làm thế nào để bạn biết ai có nhiều tiền hơn mà không có bên thứ ba?
+
+Trong lĩnh vực mật mã, vấn đề có thể được mô tả là "vấn đề tính toán cộng tác giữa một nhóm người tham gia không đáng tin cậy nhằm bảo vệ quyền riêng tư mà không có bên thứ ba đáng tin cậy." Ông cũng đưa ra một khung lý thuyết được gọi là "Tính toán đa bên an toàn" (MPC).
+
+Hiện tại, có hai phương pháp chính để giải quyết vấn đề này: một là sử dụng mật mã thuần túy, nghe có vẻ lý tưởng nhất, nhưng trên thực tế, khả năng tính toán hiện tại không bằng phương pháp này; Cách tiếp cận khác là sử dụng thiết kế phần cứng triển khai Bên thứ ba đáng tin cậy (TTP), có thể nhận dữ liệu đầu vào riêng tư từ nhiều bên, thực thi logic đã thiết lập một cách trung thực và báo cáo lại kết quả. Giải pháp phần cứng này đã được sở hữu bởi hàng nghìn thiết bị và đây là CPU TEE (Môi trường thực thi tin cậy).
+
+MPC, theo nghĩa rộng, sẽ có một bước đột phá lớn trong việc ứng dụng cơ sở hạ tầng Internet:
+### Triển khai tương tác đáng tin cậy với dữ liệu
+Hy vọng rằng các tổ chức khác nhau có thể cung cấp một bộ tiêu chuẩn thống nhất cho chỉ mục thông tin, truy vấn, trao đổi và theo dõi dữ liệu được xây dựng trong mạng điện toán cộng tác, để thực hiện kết nối đáng tin cậy của dữ liệu giữa các tổ chức, giải quyết các vấn đề về bảo mật và quyền riêng tư của dữ liệu và giảm đáng kể chi phí giao dịch và ma sát của giao dịch thông tin dữ liệu
+### Triển khai bảo mật truy vấn dữ liệu
+Bảo mật truy vấn dữ liệu là một lĩnh vực ứng dụng quan trọng của máy tính đa bên an toàn. Việc sử dụng công nghệ tính toán đa bên an toàn có thể đảm bảo rằng bên truy vấn dữ liệu chỉ có thể nhận được kết quả truy vấn, để lại thông tin bản ghi khác của cơ sở dữ liệu là không xác định. Đồng thời, bên sở hữu cơ sở dữ liệu không biết yêu cầu truy vấn cụ thể của người dùng.
+### Triển khai phân tích dữ liệu chung
+Với sự phát triển của công nghệ dữ liệu, sản xuất và thu thập dữ liệu và thông tin trong các hoạt động xã hội đã tăng lên đáng kể. Việc thu thập dữ liệu thông tin nhạy cảm, hợp tác liên ngành cũng như hoạt động của các công ty đa quốc gia thách thức thuật toán phân tích dữ liệu truyền thống. Các thuật toán phân tích dữ liệu hiện tại có thể dẫn đến rò rỉ quyền riêng tư. Trước tình hình đó, các vấn đề về quyền riêng tư và bảo mật trong phân tích dữ liệu được chú ý rất nhiều.
+
+Hợp đồng thông minh bí mật là cơ sở hạ tầng, không phải ứng dụng tùy chỉnh. Trên thực tế, việc tìm kiếm cách phù hợp nhất để hạ cánh theo ba hướng này, chẳng hạn như tài chính, ngân hàng dữ liệu, điều trị y tế, trí tuệ nhân tạo, v.v.
+# Bảo vệ quyền riêng tư
+## Nói về máy tính cá nhân, hầu hết người dùng không cảm nhận được. Bạn có thể giới thiệu thêm từ góc độ cuộc sống hàng ngày trong tương lai? Còn thiếu gì nếu không có sức mạnh tính toán riêng tư?
+Bảo vệ quyền riêng tư là một quá trình phát triển tiến bộ. Bắt đầu từ cấp độ lập pháp và tuân thủ, nếu chúng ta có các công cụ công nghệ tiên tiến hơn, chúng sẽ dẫn đến các giải pháp ít ma sát hơn, hiệu quả hơn và triệt để hơn nhằm bảo vệ quyền riêng tư.
+
+Trong thời đại dữ liệu lớn, chúng ta đã thấy sự phát triển bùng nổ của dữ liệu, nhưng việc bảo quản dữ liệu hoàn toàn phụ thuộc vào tín dụng của các công ty lớn. Lý do đằng sau điều này là dữ liệu dễ bị sao chép đến nỗi bản thân người dùng không thể giữ an toàn.
+
+Có một ý tưởng nổi tiếng được gọi là Định luật Murphy, có nghĩa là nếu có hai hoặc nhiều cách để làm điều gì đó, thì chắc chắn sẽ có người chọn cách gây ra thảm họa. Vì vậy, nó thực sự có nghĩa là: nếu điều gì đó có khả năng xấu xảy ra, thì dù khả năng đó có nhỏ đến đâu, nó sẽ luôn xảy ra.
+
+Do đó, chúng ta có thể nhận thấy hiện tượng sau:
+* Khi bạn đăng ký ngày càng nhiều tài khoản, chúng tôi nhận thấy Số CMND, Số điện thoại, Số QQ của chúng tôi thường xuyên bị các cuộc gọi quấy rối, lừa đảo viễn thông.
+* Khi trí tuệ nhân tạo phát triển, chúng tôi thấy rằng hình ảnh khuôn mặt của chúng tôi được sử dụng trong nhiều cơ sở dữ liệu của công ty để học máy, nhưng dữ liệu cũng có thể được sử dụng để mở khóa và xác thực bởi tin tặc.
+* Không phải một trong những tội ác này, mà là một tội ác mà tất cả các công ty Internet đang làm: sử dụng dữ liệu của bạn để tìm ra chân dung và hành vi của bạn để họ biết cách kiếm nhiều tiền hơn!
+
+Đây là một trường hợp dưới góc độ riêng tư cá nhân, và cũng có rất nhiều doanh nghiệp trong đó thông tin bí mật của công ty, doanh nghiệp không được bảo vệ do luồng dữ liệu kinh doanh, mà tôi sẽ không chia sẻ quá nhiều ở đây.
+
+Một số người sẽ tranh luận Không đau, Không đạt. Nếu tôi không bàn giao dữ liệu, làm sao họ có thể cung cấp cho tôi dịch vụ tốt hơn?
+
+Nếu công nghệ như vậy không tồn tại trên thế giới, thì đây là một vấn đề đạo đức; Nếu một công nghệ như vậy tồn tại, thì đây không phải là một vấn đề, mà là một yêu cầu, đây là điều mà giao thức Phala giải quyết tốt nhất, cụ thể là các tình huống liên quan đến trao đổi và tính toán dữ liệu nhạy cảm.
+
+## Một trong những bảng cơ sở dữ liệu của Alibaba đã bị rò rỉ, chứa 1,3 tỷ hồ sơ chuyển khoản chi tiết của người dùng, có lẽ là do sự giám sát kém của các đối tác khác được liên kết với Alibaba. Làm thế nào để tránh được tình huống này (A cung cấp cho B một số dữ liệu bí mật để phân tích và nghiên cứu) bằng máy tính riêng?
+Câu hỏi hay! Vấn đề bạn mô tả không phải là bất thường giữa các công ty Internet: dữ liệu của bạn chủ yếu chảy theo hai cách:
+* Tập tin ngoại tuyến. Sản phẩm A tìm B để tính hiệu suất của sản phẩm đó trong vòng 100 ngày. Sau khi chạy trong cơ sở dữ liệu, B sẽ trả kết quả cho A. Vì dữ liệu rất dễ sao chép nên việc rò rỉ dữ liệu là điều thường thấy ở bất kỳ công ty nào, điều này sẽ chỉ là muộn chứ không bao giờ thiếu.
+* Cách thứ hai là giao diện. Điều này nghe có vẻ tiên tiến, nhưng nó cũng nguy hiểm không kém: các yêu cầu dữ liệu cũng có thể được thu thập dữ liệu dưới dạng tập lệnh. Như với phương pháp đầu tiên, các trường thường gọn gàng: số ID, số điện thoại, ID người dùng và địa chỉ là những phần dữ liệu phổ biến nhất.
+
+Vì vậy, làm thế nào để bạn tối ưu hóa nó?
+
+Đối với Phala, trong tình huống này, Ali lưu trữ dữ liệu được mã hóa tại một địa chỉ (chẳng hạn như hàm băm IPFS) và khóa chỉ thuộc sở hữu của người quản lý dữ liệu của Ali và TEE.
+
+Nếu bất kỳ công ty nào, chẳng hạn như Didi, muốn yêu cầu dữ liệu để tính giá trị DAU trung bình cho tất cả người dùng trả tiền cho Ali trong vòng 100 ngày, họ có thể viết yêu cầu này thành mã và gửi nó lên blockchain. Nếu không có gì sai với mã kiểm toán của Ali, mã này (hợp đồng bảo mật) sẽ chạy trong TEE sau chữ ký được ủy quyền. Dữ liệu được đọc từ giá trị băm IPFS và tính toán trong TEE, và xuất kết quả ở dạng bản rõ cho Didi. Didi chỉ có thể biết "trong vòng 100 ngày giá trị DAU trung bình của người dùng Alipay = 250 triệu", nhưng không thể lấy được bất kỳ thông tin bí mật nào của Ali.
+
+Nếu quy trình bảo mật này có thể được phổ biến, chắc chắn sẽ giảm thiểu hiệu quả vấn đề rò rỉ của từng công ty!
+
+## Là một công ty thương mại, tôi cần dịch một đoạn văn bản quan trọng, nhưng vì nó là bí mật nên tôi có thể không yên tâm gửi trực tiếp đến Dịch thuật Baidu. Sau đó, trong một môi trường máy tính đáng tin cậy, làm thế nào tôi có thể tin tưởng vào dịch vụ của bên thứ ba? Tôi có đang gửi một văn bản được mã hóa không?
+Hãy để tôi bắt đầu với những gì chúng tôi đang làm bây giờ: giả sử một bên là Bộ Ngoại giao và Trình dịch thuật Baidu là một bên.
+
+Bộ Ngoại giao sẽ tư nhân hóa một bộ hoàn chỉnh các dịch vụ Dịch thuật Baidu trong bộ phận CNTT của mình. Baidu thậm chí có thể đóng gói các máy chủ và gửi trực tiếp đến Bộ Ngoại giao (vì Baidu sợ khách hàng đánh cắp mã khóa), vì vậy Bộ Ngoại giao sẽ triển khai Dịch thuật Baidu tư nhân hóa và cảm thấy an toàn. Có hai vấn đề:
+* Đầu tiên là chi phí cao của một dịch vụ như vậy đối với doanh nghiệp lớn. Sẽ không thể thực hiện được thỏa thuận với số tiền ít hơn hàng triệu đô la.
+* Thứ hai là quên đi những dịch vụ thông minh với độ chính xác cao. Bởi vì một khi nội dung ở trên đám mây, nó sẽ bị rò rỉ. Vì vậy, hiệu quả bị ảnh hưởng: hãy thử nghĩ đến các bản đồ ngoại tuyến trước đây và Google Map bây giờ, sau đó bạn có thể thấy sự khác biệt là bao nhiêu.
+
+Vậy bạn sẽ làm gì với tính toán tin cậy? Và gần như cùng một ví dụ: Baidu sẽ chạy mã công cụ dịch thông qua cụm TEE, và dữ liệu đào tạo có thể được mã hóa và triển khai ở bên ngoài. Mọi bản dịch mà Bộ Ngoại giao yêu cầu đều được xuất thông qua cụm của TEE, đảm bảo rằng Baidu không biết yêu cầu của khách hàng có nội dung gì, để mọi người đều hài lòng.
+
+## Làm thế nào để giải quyết vấn đề sử dụng dữ liệu được chia sẻ nhưng bí mật giữa các công ty theo ba cách kỹ thuật?
+Có nhiều công nghệ để bảo vệ quyền riêng tư và mỗi công nghệ đều có phạm vi của nó. Vì vậy, trước tiên tôi muốn đề xuất một khuôn khổ đơn giản, để phân loại các vấn đề cụ thể.
+
+Trong trường hợp đầu tiên và đơn giản nhất, các đối tác muốn chia sẻ dữ liệu của họ mà không tiết lộ bất kỳ thông tin nào cho người khác, trong trường hợp này, đó chỉ là mã hóa thông thường.
+
+Trong trường hợp thứ hai, các đối tác vẫn chia sẻ dữ liệu và họ muốn người khác không biết gì ngoại trừ các đặc điểm của dữ liệu. Trong trường hợp này, chứng minh bằng không có kiến ​​thức có thể giải quyết được vấn đề. Ví dụ: khi sử dụng Zcash, người nhận và người gửi biết số tiền của giao dịch mà họ không muốn người khác biết. Đồng thời, để đảm bảo giao dịch là hợp pháp, nó cần phải chứng minh với nhà mạng rằng số tiền thực sự tồn tại và chưa được chi tiêu.
+
+Thứ ba phức tạp hơn, với việc những người tham gia không muốn chia sẻ dữ liệu và ít sẵn sàng để người khác xem nó, nhưng muốn thể hiện một số đặc điểm của dữ liệu. Tình huống này mô tả một vấn đề tính toán đa bên an toàn cổ điển mà TEE và MPC có thể giải quyết.
+
+Trong thực tế, nhiều tình huống phù hợp với điều này. Ví dụ, một số công ty quảng cáo trên Internet đều có một số dữ liệu về hành vi của người dùng. Nếu họ tích hợp dữ liệu, quảng cáo sẽ chính xác hơn nhiều, tuy nhiên, dữ liệu kinh doanh quá nhạy cảm để chia sẻ với nhau. Đây là nơi cần đến công nghệ, "những người tham gia không muốn chia sẻ dữ liệu với nhau" nhưng muốn có thể sử dụng dữ liệu từ nhiều nguồn để tính toán.
+
+Tóm lại: khi các thành viên có thể chia sẻ dữ liệu và không cần tiết lộ thông tin, mã hóa thông thường. Khi dữ liệu có thể được chia sẻ giữa các thành viên và chỉ các đặc điểm dữ liệu cần được tiết lộ, thì có thể sử dụng bằng chứng không có kiến ​​thức. TEE và MPC có thể được sử dụng khi dữ liệu không thể được chia sẻ giữa các thành viên và các đặc điểm dữ liệu cần được tiết lộ.
+
+Quay lại câu hỏi. Vấn đề đầu tiên, việc sử dụng chung dữ liệu giữa nhiều công ty, là xem xét liệu các công ty có sẵn sàng chia sẻ dữ liệu hay không. Nếu vậy, bằng chứng không tri thức là một giải pháp thay thế; nếu không, TEE hoặc MPC là bắt buộc.
+
+## Nếu chúng ta cần làm cho phương thức nhập Sogou không chiếm bất kỳ quyền riêng tư nào của người dùng và đạt được chức năng như bây giờ, thì làm thế nào? Maskbook đã trở thành một hit vào năm ngoái. Bạn nghĩ gì về "chế độ ánh sáng" này của ứng dụng quyền riêng tư?
+Làm thế nào để sử dụng phương thức nhập Sogou và bảo vệ quyền riêng tư? Việc cải thiện trải nghiệm của phương pháp nhập liệu đến từ hai loại dữ liệu: một lượng lớn kho dữ liệu mới và thói quen cá nhân của người dùng. Trong tình huống này, người dùng và người dùng, người dùng và Sogou không muốn chia sẻ dữ liệu với nhau và họ muốn sử dụng dữ liệu của tất cả các bên để cải thiện mô hình thuật toán. Vì vậy, đây là một vấn đề tính toán đa bên an toàn có thể được giải quyết bởi TEE và MPC.
+
+Tuy nhiên, điều thú vị về vấn đề này là một chút nhượng bộ về tính bảo mật có thể làm cho giải pháp trở nên rẻ hơn một cách thông minh. Mô hình thuật toán được đào tạo, nhưng quá trình cập nhật mô hình không nhất thiết yêu cầu dữ liệu gốc. Nói cách khác, có thể thực hiện một loạt chuyển đổi dữ liệu của người dùng để dữ liệu đó không còn chứa quyền riêng tư nhưng vẫn có thể cập nhật mô hình. Thuật toán này được gọi là học liên kết, là một sơ đồ bảo vệ quyền riêng tư cho học sâu. Theo thuật toán này, mô hình và dữ liệu cập nhật có thể được hiển thị đầy đủ. Trong số đó, bước chuyển đổi cập nhật dữ liệu có thể áp dụng phương pháp toán học hoặc TEE, MPC.
+
+"Chế độ ánh sáng" thật tuyệt vời, với cách trực tiếp nhất để giải quyết các vấn đề cấp bách nhất, nhằm thu hút người dùng. Tôi nghĩ rằng phát triển gia tăng là một quy luật chung, không chỉ để bảo vệ quyền riêng tư, mà cho toàn bộ ngành Internet. Những người thực hành blockchain phải nhận thức được thực tế rằng chúng ta vẫn đang trong giai đoạn đầu của blockchain và Web3.0, hoặc có thể chúng ta thậm chí chưa đạt được điều đó. Người dùng đã quen với trải nghiệm Web2.0 sẽ không thích ứng với Web3.0 trong một sớm một chiều. Bảo vệ quyền riêng tư cũng vậy. Chúng tôi có công nghệ tiên tiến nhất, nhưng để tận dụng tối đa nó, chúng tôi phải quay lại sản phẩm. Maskbook là một điểm khởi đầu tốt để hướng dẫn người dùng Web2.0 vào hệ sinh thái Web3.0 từ phía người dùng. Cá nhân tôi đề nghị bắt đầu từ phía công ty và dần dần mở cửa thị trường bảo vệ quyền riêng tư. Nói chung, một khi người dùng đã tham gia, các giải pháp triệt để và triệt để hơn có thể bắt đầu thể hiện khả năng của nó.
+
+## Tại sao bạn chọn blockchain cho giải pháp bảo mật?
+Chức năng chính của bằng chứng không tri thức là các giao dịch về quyền riêng tư và Mạng Phala kết hợp các ưu điểm của TEE và blockchain để hiện thực hóa một hợp đồng thông minh toàn cầu có thể giữ bí mật dữ liệu và phá vỡ giới hạn rằng tất cả dữ liệu trong hợp đồng thông minh phải được tiết lộ.
+
+Cụ thể, TEE là đơn vị thực thi hợp đồng bí mật trong CPU. Hợp đồng bí mật chạy trong một hộp đen đặc biệt trong vùng bảo mật CPU (Enclave). Việc thực hiện hợp đồng được cách ly hoàn toàn với hệ điều hành và thậm chí cả phần cứng bên ngoài để đảm bảo rằng dữ liệu không bị thế giới bên ngoài nhìn thấy. Quyền riêng tư của giao dịch được đảm bảo.
+
+Việc quản lý khóa cũng là một vấn đề rất đáng quan tâm. Khóa tương đương với quyền sở hữu tất cả các tài sản trên blockchain. Do đó, trên blockchain hiện tại, chìa khóa phải được người dùng giữ đúng cách, nếu không tài sản có thể bị mất. Hợp đồng thông minh có thể được sử dụng để đặt quyền một cách linh hoạt, nhưng do tính chất công khai, chúng không thể giữ khóa cho người dùng.
+
+Nhưng với một hợp đồng thông minh bí mật thì khác. Người dùng có thể lưu chìa khóa trong hợp đồng và sử dụng hợp đồng để xác minh danh tính người dùng một cách linh hoạt trước khi nhả chìa khóa mà không lo bị mất chìa khóa. Một lợi ích khác của việc có thể quản lý các khóa trong hợp đồng là việc quản lý tài sản xuyên chuỗi sẽ trở nên rất đơn giản. Ví dụ: tôi có thể lưu khóa cá nhân Bitcoin trong hợp đồng, cho phép gửi và nhận Bitcoin dưới dạng hợp đồng và một cách khác để đạt được hợp đồng thông minh chuỗi chéo của Bitcoin.
+
+Rõ ràng, các khả năng bảo mật mà blockchain thiếu có thể dễ dàng thực hiện trên TEE. Nhưng nếu không có sự trợ giúp của blockchain, TEE khó có thể giải quyết một số khiếm khuyết cố hữu.
+
+Như đã đề cập trước đó, sự phân tán của Phala được đảm bảo bởi phần cứng đáng tin cậy, tuy nhiên, một mình phần cứng không thể giải quyết hai vấn đề: tính khả dụng và tính nhất quán của trạng thái. Phần cứng riêng biệt không thể cung cấp dịch vụ sau khi tắt. Các nhà cung cấp dịch vụ độc hại có thể chấm dứt dịch vụ bất kỳ lúc nào, điều này không đáp ứng tính khả dụng. Thứ hai, nhiều nút tính toán đáng tin cậy thường có các yêu cầu tương tác, nhưng cơ sở của tính toán song song cho chúng ta biết rằng thứ tự thực thi mã không rõ ràng thường dẫn đến Điều kiện chạy đua, tức là chi tiêu gấp đôi tiền điện tử, không đáp ứng tính nhất quán của trạng thái Giới tính.
+
+Do đó, Phala cuối cùng đã áp dụng kiến ​​trúc lai giữa TEE-blockchain. Chúng tôi mã hóa dữ liệu trạng thái trên chuỗi và bất kỳ ai cũng có thể tải xuống mà không được phép. Sử dụng thuật toán đồng thuận, mỗi nút có thể có được trạng thái nhất quán.
+
+Kiến trúc lai giữa TEE-blockchain điển hình nhất là Ekiden của Okis Labs. Nhưng trong nghiên cứu ban đầu của chúng tôi, chúng tôi phát hiện ra rằng Ekiden thiếu nền tảng của khả năng kết hợp-khả năng tương tác.
+
+Khả năng kết hợp là không thể thiếu trong các ứng dụng blockchain thực tế và là cơ sở để đạt được hiệu ứng mạng quy mô lớn. 80% trong số 10 hợp đồng hàng đầu trong Ethereum sử dụng sự kết hợp và tương tác giữa các hợp đồng. Tương tự, giao thức giao dịch dữ liệu trên Phala cần được kết hợp với các ứng dụng và dịch vụ trên chuỗi, bao gồm lưu trữ phi tập trung, DeFi và cơ sở hạ tầng khác.
+
+Để đạt được khả năng kết hợp, Mạng Phala đã giới thiệu một cơ chế phân lớp và theo dõi sự kiện độc đáo. Nói một cách dễ hiểu, Phala tách biệt hai loại hoạt động đọc và ghi của hợp đồng và các hoạt động đọc được sắp xếp trên chuỗi, do đó loại bỏ Điều kiện đua và đạt được Bảo mật được chia sẻ giữa các TEE. Cho phép khả năng kết hợp giữa các hợp đồng và thậm chí với các blockchains bên ngoài.
+
+## Bạn nghĩ gì về cách mọi người sẽ sử dụng quyền riêng tư với dự án của bạn sau 5 năm?
+Tôi nghĩ rằng trong tương lai gần (trong tương lai), mọi người sẽ sử dụng Phala để bảo vệ quyền riêng tư của họ thông qua hai phương pháp:
+
+Phương pháp đầu tiên là các dịch vụ Internet cung cấp các hộp dữ liệu thích hợp để bảo vệ dữ liệu của người dùng. Ví dụ: ứng dụng hiện tại có thể truy cập và sử dụng hộp dữ liệu Web3 (W3A) để thay thế các dịch vụ tải lên và phân tích dữ liệu hiện có và người dùng có thể quản lý các yêu cầu dữ liệu của riêng họ.
+
+Vì vậy, làm thế nào để bạn thực hiện thay đổi? Chúng tôi muốn bắt đầu báo cáo từ điểm bị chôn vùi và từng bước từ nguyên nhân gốc để làm cho thế giới tốt hơn một chút. Chúng tôi hy vọng sẽ cung cấp một công cụ phân tích với chi phí truy cập thấp và trải nghiệm tương tự như Google Analytics, có thể giúp các nhà phát triển và doanh nghiệp phân tích dữ liệu sản phẩm trên cơ sở bảo vệ quyền riêng tư của người dùng và thậm chí bất kỳ ai theo tiền đề bảo mật. Bạn có thể sử dụng dữ liệu đuôi dài để phân tích sau khi người dùng ủy quyền. Sản phẩm này là Web3 Analytics (sau đây gọi là W3A)
+
+Chúng tôi thiết kế sản phẩm này từ góc độ quyền dữ liệu và cuối cùng đã hình thành sự phân tách của ba quyền lực:
+* Quyền sở hữu dữ liệu: Đảm bảo về mặt vật lý rằng quyền sở hữu dữ liệu chỉ thuộc về người dùng, chìa khóa ở đây là bảo vệ quyền riêng tư
+* Sức mạnh tính toán dữ liệu: sức mạnh tính toán được thực thi bởi hệ thống ủy quyền thông qua sự đảm bảo của blockchain, vì vậy nó thuộc về hợp đồng thông minh bí mật (mục đích của mạng Phala là chạy hợp đồng thông minh bí mật)
+* Quyền sử dụng dữ liệu: được lưu hành bởi hệ thống ủy quyền, người dùng ủy quyền cho nhà phát triển và bên thứ ba có thể sử dụng các phần được ủy quyền
+
+Tôi đã nghe nói, trước đó vô số dự án blockchain khoe khoang về việc có thể "phá vỡ các hầm chứa dữ liệu". Như mọi người thấy, làm thế nào chúng ta đạt được nó?
+* Đầu tiên, W3A cung cấp SDK web và thiết bị di động: chủ sở hữu trang web có thể truy cập SDK W3A và triển khai mã hóa đầu cuối để báo cáo các trang web bị chôn vùi. Ở đây có thể đảm bảo rằng khóa riêng tư thuộc sở hữu của người dùng và thiết bị khai thác TEE và cả nhà phát triển và chúng tôi đều không thể giải mã dữ liệu.
+* Thứ hai, quản lý dữ liệu người dùng phi tập trung: người dùng có thể ký khóa riêng và vào bảng điều khiển W3A để quản lý dữ liệu và quyền truy cập của họ. Anh ấy có thể xóa và tải xuống tất cả dữ liệu của mình
+* Thứ ba, đối với các bên thứ ba muốn sử dụng dữ liệu: họ có thể gửi dữ liệu đó dưới dạng hợp đồng thông minh bí mật của mạng Phala thông qua hợp đồng W3A được tạo mẫu hoặc SQL tùy chỉnh. Các hợp đồng tính toán này sẽ truy vấn xem liệu người dùng đã hoàn thành ủy quyền với chữ ký khóa cá nhân hay chưa. Nếu ủy quyền được hoàn thành, chương trình phân tích này sẽ hoàn thành việc phân tích dữ liệu trong TEE và hiển thị dữ liệu kết quả cho nhà phát triển. Trong bước này, không ai có thể xem dữ liệu nhưng có thể thấy rằng toàn bộ quy trình và dữ liệu đáng tin cậy
+
+Chủ sở hữu APP chỉ cần nhúng một vài dòng mã vào ứng dụng hiện có. Hợp đồng bảo mật của chúng tôi sẽ hoàn thành tất cả các công việc còn lại. Nó đơn giản như tích hợp Google Analytics. Chúng tôi sẽ cung cấp ứng dụng quản lý dữ liệu cá nhân cho người dùng. Và nền tảng phân tích dữ liệu cho các nhà phát triển.
+
+Thứ hai là phát triển DAPP mà không cần máy chủ trực tiếp trên blockchain. Phần này là khả năng của Phala như một parachain. Sự phát triển của bên thứ ba không nhất thiết phải dựa trên Phala, nhưng có thể phát triển dapp hoặc defi trên các blockchains kết hợp và sử dụng sức mạnh tính toán riêng tư mà họ cần.
+
+Ví dụ: một nhà phát triển cần phát triển một dapp và cần sử dụng các hợp đồng thông minh giống Ethereum, hợp đồng thông minh bí mật và lưu trữ phi tập trung sau khi mã hóa dữ liệu cá nhân. Nó có thể được phát triển trên bất kỳ blockchain nào và dễ dàng gọi giao thức Phala. Để hoàn thành nhiệm vụ ngoài chuỗi hộp đen.
+
+## Tôi cảm thấy rằng dường như có một mô hình mới trên Internet, đó là dữ liệu đang bị cô lập. Bạn có thể cảm nhận điều đó trực tiếp từ những thông tin ngày càng ít giá trị hơn từ nghiên cứu của Google. Dù là Facebook hay Taobao hay WeChat, họ đều đóng chặt dữ liệu của mình. Điều tôi muốn hỏi là chia sẻ dữ liệu có phải là xu hướng? Tại sao việc chia sẻ ngày càng trở nên khó khăn hơn? Cách chia sẻ có thay đổi không?
+Đúng vậy, sự phát triển của dữ liệu lớn thực chất là sự phát triển của sự cô lập dữ liệu, một hiện tượng chu kỳ 10 năm. Mười năm trước, chúng tôi rất vui mừng về tình hình ứng dụng và giá trị ngày càng tăng của Internet, nhưng phải mất mười năm sau vấn đề mới xuất hiện: không có thứ gọi là bữa trưa miễn phí.
+
+Đặt blockchain sang một bên, chúng ta chỉ nói về các xu hướng công nghệ, chẳng hạn như Serverless, tính toán edge, học liên kết, v.v., đằng sau chúng là chia sẻ dữ liệu. Nói theo một ngôn ngữ vĩ mô hơn và khái quát hơn, đó là sự gia tăng theo vòng xoáy giữa công nghệ mới - cải thiện hiệu quả địa phương - bảo mật và tính hợp pháp đạo đức. Trên thực tế, logic cơ bản của làn sóng công nghệ này là những suy nghĩ về an ninh và nhân quyền hơn, với hiệu quả cục bộ thấp hơn nhưng cơ sở toàn cầu tốt hơn. Đằng sau làn sóng này, có lẽ, là sự trỗi dậy của tình hình mới dựa trên cơ sở hạ tầng kỹ thuật số mới, nhưng tôi sẽ không đi sâu vào chi tiết của khoa học viễn tưởng.
+
+Thứ lỗi cho tôi vì tôi siêu hình.
+
+Nhưng các xu hướng dữ liệu trong chu kỳ này được chia sẻ bởi vì nút cổ chai của mô hình cũ đã đạt đến và không thể hỗ trợ làn sóng cách mạng công nghệ tiếp theo. Vì vậy, những gì chúng tôi đang làm là giúp đặt nền móng cho thế hệ tiếp theo.
+
+## Bạn nghĩ thế nào về sự cân bằng giữa quyền riêng tư và hiệu quả? Một số người nói rằng nếu dữ liệu được xử lý bởi người dùng, nó không thể tạo ra giá trị thương mại lớn nhất, bạn nghĩ sao? Ngoài ra, đối với khả năng bảo mật của máy tính riêng tư, chi phí của hiệu suất là bao nhiêu?
+Trước hết, việc nói dữ liệu không thể tạo ra giá trị thương mại lớn nhất nếu nằm trong tay người dùng là một kiểu ngụy biện. Để nhận ra điều đó, nó chỉ cần phân biệt quyền sở hữu và quyền sử dụng dữ liệu.
+
+Quyền sở hữu dữ liệu phải thuộc về chính người dùng, nghĩa là bên tạo dữ liệu và việc sử dụng dữ liệu phải là người dùng được bên tài sản ủy thác để tạo ra giá trị.
+
+Triết lý này được xây dựng kỹ hơn trong tư tưởng của Marx, với nhiều điểm phái sinh hơn, chẳng hạn như quan hệ sản xuất, các yếu tố sản xuất, v.v. Điều cần làm rõ là: về mặt kỹ thuật, quyền tài sản và quyền sử dụng có thể thực hiện tách biệt, không ảnh hưởng đến việc sử dụng và đó là thỏa thuận! Nếu ai đó giữ ý kiến ​​đó, người đó là ngu ngốc hoặc tồi tệ. Nếu người này đến từ một công ty Internet, thì anh ta chắc chắn là một kẻ rất tồi.
+
+Tất nhiên, có chi phí cho tính toán riêng tư. Nhưng bạn có thể coi nó như một thanh trượt với quyền riêng tư tối đa và hy sinh hiệu suất tối thiểu ở bên trái, và quyền riêng tư tối thiểu và hy sinh hiệu suất tối đa ở bên phải. Lược đồ TEE của Phala tương đương với vị trí ở giữa, trong khi các phương pháp mật mã chính như bằng chứng không tri thức và FHE nằm ở vị trí bên trái, mỗi loại có ứng dụng khác nhau.
+
+## Theo bạn, trở ngại lớn nhất đối với việc bảo vệ quyền riêng tư là gì?
+Bảo vệ quyền riêng tư là một quá trình phát triển tiến bộ. Bắt đầu từ cấp độ lập pháp và tuân thủ, nếu chúng ta có các công cụ công nghệ tiên tiến hơn, chúng sẽ dẫn đến các giải pháp ít ma sát hơn, hiệu quả hơn và triệt để hơn nhằm bảo vệ quyền riêng tư. Vì vậy, tôi nghĩ câu hỏi này có thể được thảo luận từ cả khía cạnh kỹ thuật và phi kỹ thuật.
+
+Từ quan điểm kỹ thuật, công nghệ bảo vệ quyền riêng tư ban đầu tập trung vào bằng chứng không tri thức, chủ yếu được sử dụng để bảo vệ quyền riêng tư khi chuyển giao và có những hạn chế lớn về chức năng và hiệu suất. Các công nghệ mới dựa trên MPC và TEE đang xuất hiện để cho phép các hợp đồng thông minh chung và phức tạp hơn, mà chúng tôi sẽ đề cập chi tiết hơn ở phần sau.
+
+Tuy nhiên, công nghệ thôi là chưa đủ, chúng ta cần tìm ra tình huống hạ cánh hợp lý nhất, để người dùng được hưởng lợi từ nó.
+
+Trong thời đại dữ liệu lớn, chúng ta đã thấy sự phát triển bùng nổ của dữ liệu, nhưng việc bảo quản dữ liệu hoàn toàn phụ thuộc vào tín dụng của các công ty lớn. Lý do đằng sau điều này là dữ liệu dễ bị sao chép đến nỗi bản thân người dùng không thể giữ an toàn. Vấn đề này chính là thứ mà hợp đồng thông minh bí mật của Phala giải quyết tốt nhất. Vì vậy, hiện tại chúng tôi nghĩ rằng hướng tốt nhất sẽ là trong các tình huống liên quan đến việc trao đổi và tính toán dữ liệu nhạy cảm,
+
+## Tiền điện tử + Quyền riêng tư = Rắc rối?
+Bảo vệ quyền riêng tư là một quá trình phát triển dần dần. Bắt đầu từ cấp độ lập pháp và tuân thủ, nếu chúng ta có các phương tiện kỹ thuật tiên tiến hơn, các phương tiện kỹ thuật này sẽ dẫn đến giải pháp bảo vệ quyền riêng tư ít va chạm hơn, hiệu quả hơn và triệt để hơn.
+
+Tôi nghĩ có bốn hướng về "tự do" cần được giải quyết:
+* Quyền riêng tư về tài chính
+* Quyền riêng tư dữ liệu
+* Quyền riêng tư về biểu đạt
+* Quyền không bị giám sát trong thế giới vật chất
+
+Orchid có thể giải quyết mục tiêu thứ 4, Mục tiêu của Dimension là 3 và 4, Mục tiêu của Phala là 1, 2. Chúng tôi tập trung vào quyền riêng tư dữ liệu.
+
+Trong thời đại dữ liệu lớn, chúng ta đã chứng kiến sự phát triển bùng nổ của dữ liệu, nhưng việc bảo quản dữ liệu hoàn toàn phụ thuộc vào tín dụng của các công ty lớn. Lý do đằng sau đó là dữ liệu quá dễ bị sao chép và người dùng không thể giữ nó đúng cách.
+
+Chúng ta có thể thấy các hiện tượng sau:
+* Khi bạn đăng ký ngày càng nhiều tài khoản, chúng tôi nhận thấy rằng số ID, số điện thoại, số QQ của chúng tôi thường xuyên xuất hiện trong các cuộc gọi quấy rối và gian lận viễn thông
+* Với sự phát triển vượt bậc của khả năng trí tuệ nhân tạo, chúng tôi nhận thấy rằng hình ảnh khuôn mặt của chúng tôi đã được tích hợp vào cơ sở dữ liệu của nhiều công ty để thực hiện học máy, nhưng những dữ liệu này cũng có thể được sử dụng làm "gà thịt" để mở khóa và xác minh danh tính
+* Không thuộc hành vi phạm tội trên, tất cả các công ty Internet đang sử dụng: dữ liệu của bạn để nghiên cứu chân dung và thói quen hành vi của bạn, để họ biết cách kiếm tiền tốt hơn!
+
+Đây là một trường hợp xét từ góc độ quyền riêng tư cá nhân, và vẫn còn một kịch bản kinh doanh lớn trong đó bí mật của các công ty và doanh nghiệp không được bảo vệ vì việc chuyển dữ liệu kinh doanh. Tôi sẽ không chia sẻ quá nhiều ở đây.
+
+Có người sẽ nói: Đổi lại chỉ có một phần thưởng, tôi không quay số liệu thì làm sao anh ấy có thể cho tôi phục vụ tốt hơn?
+
+Nếu không có công nghệ này trên thế giới, thì đây là một vấn đề đạo đức; Nếu có một công nghệ như vậy trên thế giới, thì đây không phải là một vấn đề, mà là một nhu cầu: một nhu cầu như vậy xảy ra là thứ mà giao thức Phala giải quyết tốt nhất, liên quan đến các kịch bản tính toán và trao đổi dữ liệu nhạy cảm.
+
+Trên thực tế, luật pháp của các quốc gia khác nhau đã bắt đầu cải thiện việc bảo vệ quyền riêng tư của công dân trên quy mô lớn và việc đảm bảo quyền riêng tư chỉ có thể sử dụng công nghệ blockchain. Vì vậy, tôi không nghĩ đó là rắc rối mà là một cơ hội
+
+## Hãy sử dụng Một câu cho thế giới tương lai với sự riêng tư.
+Tôi cần trích dẫn Lincoln ở đây
+
+`rằng thế giới này, dưới cuộc khủng hoảng về lòng tin tập trung, sẽ có một sự ra đời mới của tự do và việc sử dụng dữ liệu của con người, bởi con người, cho con người, sẽ không bị diệt vong khỏi trái đất.`
+
+## Vì chủ đề là "tương tác dữ liệu đáng tin cậy", tương tác dữ liệu đáng tin cậy sẽ như thế nào? Sự khác biệt giữa tương tác với dữ liệu truyền thống là gì?
+Hãy để tôi bắt đầu với hiểu biết của tôi về trao đổi dữ liệu truyền thống, hoặc Web2.
+
+Trong thời đại dữ liệu lớn, chúng ta đã thấy sự phát triển bùng nổ của dữ liệu, nhưng việc bảo quản dữ liệu hoàn toàn phụ thuộc vào tín dụng của các công ty lớn. Lý do đằng sau điều này là dữ liệu dễ bị sao chép đến nỗi bản thân người dùng không thể giữ an toàn.
+
+Có một ý tưởng nổi tiếng được gọi là Định luật Murphy, có nghĩa là nếu có hai hoặc nhiều cách để làm điều gì đó, thì chắc chắn sẽ có người chọn cách gây ra thảm họa. Vì vậy, nó thực sự có nghĩa là: nếu điều gì đó có khả năng xấu xảy ra, thì dù khả năng đó có nhỏ đến đâu, nó sẽ luôn xảy ra.
+
+Do đó, chúng ta có thể nhận thấy hiện tượng sau:
+* Khi bạn đăng ký ngày càng nhiều tài khoản, chúng tôi nhận thấy Số CMND, Số điện thoại, Số QQ của chúng tôi thường xuyên bị các cuộc gọi quấy rối, lừa đảo viễn thông.
+* Khi trí tuệ nhân tạo phát triển, chúng tôi thấy rằng hình ảnh khuôn mặt của chúng tôi được sử dụng trong nhiều cơ sở dữ liệu của công ty để học máy, nhưng dữ liệu cũng có thể được sử dụng để mở khóa và xác thực bởi tin tặc.
+* Không phải một trong những tội ác này, mà là một tội ác mà tất cả các công ty Internet đang làm: sử dụng dữ liệu của bạn để tìm ra chân dung và hành vi của bạn để họ biết cách kiếm nhiều tiền hơn!
+
+Đây là trường hợp dưới góc độ quyền riêng tư cá nhân, và cũng có rất nhiều doanh nghiệp trong đó thông tin bí mật của công ty, doanh nghiệp không được bảo vệ do luồng dữ liệu kinh doanh. Lý do là vì dữ liệu của công ty hiện được "cai trị bởi con người" chứ không phải "quy định của luật".
+
+"Cai trị bởi con người" là gì?
+
+Dữ liệu của bạn sẽ được báo cáo và lưu trữ trong cơ sở dữ liệu của Công ty APP. Một số nhóm và người sẽ duy trì bảng dữ liệu này. Khi doanh nghiệp cần, lập trình viên phụ trách dữ liệu sẽ được xin phép, và anh ta sẽ gửi một kết quả dữ liệu cho người khác.
+
+Trong một công ty lớn, quy trình này phải có các biện pháp bảo mật và quản lý quyền hạn nghiêm ngặt. Nhưng vấn đề là gì? Vấn đề là, miễn là nó được quản lý bởi con người, bạn có thể ngăn chặn nó trong một thời gian, nhưng không phải trong nhiều năm hoặc mãi mãi. Bởi vì lập trình viên có thể làm điều ác, các công ty có thể làm điều ác hoặc thậm chí thất bại, những người mua dữ liệu cũng vậy và bạn không kiểm soát được cách dữ liệu của mình được sử dụng.
+
+Vậy một tương tác dữ liệu đáng tin cậy sẽ như thế nào?  
+![](https://camo.githubusercontent.com/f50bc1e7b573e696e21076f66ec29c9d0bc9e376/68747470733a2f2f6861636b6d642e696f2f5f75706c6f6164732f536b425879657241382e706e67)
+
+### Triển khai tương tác đáng tin cậy với dữ liệu
+Hy vọng rằng các tổ chức khác nhau có thể cung cấp một bộ tiêu chuẩn thống nhất cho chỉ mục thông tin, truy vấn, trao đổi và theo dõi dữ liệu được xây dựng trong mạng điện toán cộng tác, để thực hiện kết nối đáng tin cậy của dữ liệu giữa các tổ chức, giải quyết các vấn đề về bảo mật và quyền riêng tư của dữ liệu và giảm đáng kể chi phí giao dịch và ma sát của giao dịch thông tin dữ liệu
+
+### Triển khai bảo mật truy vấn dữ liệu
+Bảo mật truy vấn dữ liệu là một lĩnh vực ứng dụng quan trọng của máy tính đa bên an toàn. Việc sử dụng công nghệ tính toán đa bên an toàn có thể đảm bảo rằng bên truy vấn dữ liệu chỉ có thể nhận được kết quả truy vấn, để lại thông tin bản ghi khác của cơ sở dữ liệu là không xác định. Đồng thời, bên sở hữu cơ sở dữ liệu không biết yêu cầu truy vấn cụ thể của người dùng.
+
+### Triển khai phân tích dữ liệu chung
+Với sự phát triển của công nghệ dữ liệu, sản xuất và thu thập dữ liệu và thông tin trong các hoạt động xã hội đã tăng lên đáng kể. Việc thu thập dữ liệu thông tin nhạy cảm, hợp tác liên ngành cũng như hoạt động của các công ty đa quốc gia thách thức thuật toán phân tích dữ liệu truyền thống. Các thuật toán phân tích dữ liệu hiện tại có thể dẫn đến rò rỉ quyền riêng tư. Trước tình hình đó, các vấn đề về quyền riêng tư và bảo mật trong phân tích dữ liệu được chú ý rất nhiều.
+
+## Trong thời đại dữ liệu lớn, việc lặp lại sản phẩm và phát triển doanh nghiệp không thể tách rời dữ liệu. Trước tình hình kinh tế suy thoái và không chắc chắn theo COVID-19, các công ty phải nắm bắt được giá trị của dữ liệu hoạt động quan trọng để thành công. Vậy làm cách nào để các công ty truy cập dữ liệu hoạt động của họ dễ dàng và đáng tin cậy hơn?
+Trước hết, tôi rất vui vì chúng ta đã đạt được sự đồng thuận về tầm quan trọng của dữ liệu: dữ liệu là chìa khóa cho sự thành công liên tục của một doanh nghiệp.
+
+Nhưng có một điều kiện ngầm: dữ liệu này là "phương pháp độc quyền" của việc kinh doanh thành công, hay "của quý" của Gollum trong Chúa tể của những chiếc nhẫn.
+
+Đó là một điều quý giá mà chỉ có thiết lập "quyền sở hữu" mới có thể giúp các công ty cạnh tranh. Vì vậy, chúng ta có thể nhận được một vài yếu tố chính:
+* Việc thu thập dữ liệu đáng tin cậy của doanh nghiệp phải bằng hoặc thậm chí thấp hơn chi phí thu thập ban đầu
+* Dữ liệu thu thập được phải được mã hóa để thiết lập quyền sở hữu. Dữ liệu hoàn toàn công khai không mang lại lợi thế cạnh tranh
+* Dữ liệu phải được sử dụng trong môi trường "đáng tin cậy"
+
+Như chúng ta đã biết, lý do Internet có thể phát triển mạnh mẽ và tạo ra rất nhiều dịch vụ thông minh là mọi di chuyển của mọi người đều được báo cáo cho các công ty Internet thông qua các điểm chôn vùi. Các công ty có thể hợp nhất, mua lại và bán lại dữ liệu của họ, vì vậy những gã khổng lồ như BAT và FLAG có thể đưa ra những thông tin chi tiết và quyết định kinh doanh hiệu quả nhất.
+
+Vì vậy, làm thế nào để bạn thực hiện thay đổi? Chúng tôi muốn bắt đầu báo cáo từ điểm bị chôn vùi và từng bước từ nguyên nhân gốc để làm cho thế giới tốt hơn một chút. Chúng tôi hy vọng sẽ cung cấp một công cụ phân tích với chi phí truy cập thấp và trải nghiệm tương tự như Google Analytics, có thể giúp các nhà phát triển và doanh nghiệp phân tích dữ liệu sản phẩm trên cơ sở bảo vệ quyền riêng tư của người dùng và thậm chí bất kỳ ai theo tiền đề bảo mật. Bạn có thể sử dụng dữ liệu đuôi dài để phân tích sau khi người dùng ủy quyền. Sản phẩm này là Web3 Analytics (sau đây được gọi là W3A)
+
+Chúng tôi thiết kế sản phẩm này từ góc độ quyền dữ liệu và cuối cùng đã hình thành sự phân tách của ba quyền lực:
+* Quyền sở hữu dữ liệu: Đảm bảo về mặt vật lý rằng quyền sở hữu dữ liệu chỉ thuộc về người dùng, chìa khóa ở đây là bảo vệ quyền riêng tư
+* Sức mạnh tính toán dữ liệu: sức mạnh tính toán được thực thi bởi hệ thống ủy quyền thông qua sự đảm bảo của blockchain, vì vậy nó thuộc về hợp đồng thông minh bí mật (mục đích của mạng Phala là chạy hợp đồng thông minh bí mật)
+* Quyền sử dụng dữ liệu: được lưu hành bởi hệ thống ủy quyền, người dùng ủy quyền cho nhà phát triển và bên thứ ba có thể sử dụng các phần được ủy quyền
+
+## Đối mặt với dịch bệnh, chúng tôi luôn muốn làm một điều gì đó. Ông có thể nói về vai trò của công nghệ blockchain trong công tác phòng chống dịch? Đồng thời, chúng tôi biết rằng việc theo dõi sự bùng phát đã mang lại rất nhiều sự tiết lộ dữ liệu cá nhân và có một sự cân bằng mong manh giữa bảo mật và quyền riêng tư. Các công nghệ về quyền riêng tư sẽ đóng vai trò như thế nào trong việc phòng chống và kiểm soát dịch bệnh?
+Câu hỏi thú vị. Theo tôi, trong tình hình dịch bệnh, blockchain đóng vai trò “theo dõi tăng cường”. Tuy nhiên, công nghệ này là một con dao hai lưỡi. Nếu nó không hợp tác với vai trò “bảo vệ quyền riêng tư”, nó sẽ biến thành một kết quả khủng khiếp!
+
+Những gì chúng ta có thể thấy từ dịch bệnh này là blockchain đã được sử dụng rộng rãi trong việc theo dõi tài liệu và quản lý từ thiện. Bản thân @Suji cũng là người đứng đầu dự án quyên góp đến Bắc Mỹ do Gitcoin khởi xướng, vì vậy đây là một bước đột phá mới rất hữu ích cho việc quản lý dịch bệnh.
+
+Không còn nghi ngờ gì nữa, blockchain có thể giúp các chính phủ theo dõi và truy tìm nơi mọi người đã đến. Tất nhiên, lợi ích lớn nhất của blockchain là không ai có thể nói dối. Nhưng (thật may mắn) cho đến nay vẫn chưa có chính phủ nào sử dụng blockchain để theo dõi hành vi của chính con người!
+
+Phala trước đây đã dịch một bài báo có tiêu đề "Thế giới sau Coronavirus" của Yuval Noah Harari. Mối quan tâm của ông là dịch bệnh sẽ thúc đẩy chính phủ tăng cường các công nghệ giám sát, điều có khả năng tiếp tục diễn ra trong thời kỳ hậu dịch. Quá trình triển khai như vậy thực sự khá hợp lý. Đây chính là điều chúng ta cần cảnh giác và lo lắng.
+
+Trên thực tế, đã có một số vụ rò rỉ hồ sơ giám sát ở Trung Quốc.
+
+Tất nhiên, tôi không nói vì lo ngại về quyền riêng tư, chúng ta không nên thu thập dữ liệu của mọi người để giúp ngăn chặn dịch bệnh. Theo một số biện pháp được thực hiện bởi Apple và Google, chúng tôi tin rằng có thể theo dõi các hồ sơ dịch bệnh một cách hợp lý mà không làm lộ bí mật của mọi người.
+
+Ví dụ: Thông qua Web3 Analytics của Phala, người dùng có thể tự quản lý dữ liệu du lịch của mình. Dữ liệu của người dùng được mã hóa và khả năng giải mã chỉ khả dụng với chữ ký người dùng. Quá trình giải mã được thực hiện trong máy khai thác TEE của Phala và không mô-đun nào có thể theo dõi việc thực thi TEE.
+
+Trạm phòng chống dịch chỉ cần yêu cầu người dùng ủy quyền và nội dung yêu cầu có thể là:
+* Gần đây bạn có ghé thăm siêu thị XX ở quận Triều Dương, Bắc Kinh không?
+
+Khi được ủy quyền, Phala trả lời: Không.
+
+Sẽ tốt hơn nhiều nếu sử dụng quy trình này để quản lý dữ liệu dịch bệnh.
+## Có vô số trường hợp rò rỉ dữ liệu, từ Facebook trước đây, đến ZOOM, Xiaoguo Culture và China Citic Bank gần đây. Dưới góc độ nguyên nhân rò rỉ, có thể thấy có nguyên nhân kỹ thuật và nguyên nhân do con người. Sau đó, làm thế nào máy tính bảo mật có thể giải quyết những vấn đề này trong tương lai? Mô hình kinh doanh điện toán tư nhân trong tương lai sẽ như thế nào?
+Đã từng có một câu nói được gọi là, có một xã hội, nơi có mọi người. Hiểu biết của tôi về rò rỉ quyền riêng tư là ở đâu có người, ở đó có người trong cuộc.
+
+Nhiều người bạn của tôi biết từ kinh nghiệm trước đây của tôi rằng vi phạm dữ liệu thực sự là một ngành công nghiệp cũ không bao giờ có thể bị loại bỏ hoàn toàn. Chỉ cần có nhu cầu, sẽ có người tìm cách nắm bắt. Các cách rò rỉ dữ liệu chính hiện nay là:
+* Các tin tặc luôn tối đa hóa giá trị của dữ liệu cá nhân
+* Bên cầu đăng ký và sau đó bên trung gian đi tìm người trong cuộc từ chủ sở hữu dữ liệu và mô hình này ngày càng tăng
+
+Và bạn có thể nói, gee, dữ liệu của tôi không có giá trị và bạn không thể làm gì với nó. Không hẳn: khi danh sách dữ liệu được hiển thị, nó có vẻ có giá trị thấp trong sản phẩm, không phải giá trị bằng không. Ví dụ: ngay cả khi tôi chỉ biết mối quan hệ giữa số điện thoại di động và tài khoản APP thú cưng của bạn, tôi có thể phân tích rất nhiều giá trị mở rộng. Thật khủng khiếp, và chúng ta phải giải quyết nó như thế nào?
+* Một con đường làm giảm sự tham gia của con người, chuyển đổi từ một nút của con người thành một nút không tin tưởng
+* Tăng chi phí làm điều ác càng nhiều càng tốt
+
+Trên thực tế, tất cả các vấn đề được trình bày ở đây đều dựa trên những ý tưởng tương tự, đó là tính toán bảo mật đa bên tổng quát để giải quyết vấn đề trao đổi dữ liệu và sự mất tin cậy của tính toán dữ liệu. Tôi sẽ không đi vào chi tiết hơn. Riêng tôi, tôi tin rằng đây là tương lai!
+## Máy tính riêng giúp người dùng có dữ liệu của riêng mình như thế nào?
+Trước hết, hơn 99,999% dữ liệu người dùng hiện tại không phải trên chuỗi, nó nằm ngoài chuỗi. Vì vậy, câu hỏi trở thành: Làm thế nào chúng ta có thể giúp người dùng Internet trên toàn thế giới bảo vệ dữ liệu cá nhân của họ?
+
+Như chúng ta đã biết, lý do Internet có thể phát triển mạnh mẽ và tạo ra rất nhiều dịch vụ thông minh là mọi di chuyển của mọi người đều được báo cáo cho các công ty Internet thông qua các điểm chôn vùi. Các công ty có thể hợp nhất, mua lại và bán lại dữ liệu của họ, vì vậy những gã khổng lồ như BAT và FLAG có thể đưa ra những thông tin chi tiết và quyết định kinh doanh hiệu quả nhất.
+
+Vậy làm cách nào để bạn thay đổi điều đó? Chúng tôi muốn bắt đầu bằng cách theo dõi nội dung điểm bị chôn vùi và làm cho thế giới trở nên tốt đẹp hơn từng bước một. Chúng tôi muốn có thể cung cấp quyền truy cập vào một công cụ phân tích giống như Google Analytics với chi phí thấp, có thể giúp các nhà phát triển và doanh nghiệp phân tích dữ liệu sản phẩm để bảo vệ quyền riêng tư của người dùng. Và bất kỳ ai sau khi được ủy quyền đều có thể phân tích dữ liệu bí mật trong thời gian dài. Sản phẩm này được gọi là Web3 Analytics (từ viết tắt sau W3A).
+
+Chúng tôi thiết kế sản phẩm này từ góc độ quyền dữ liệu và cuối cùng đã hình thành bộ ba quyền lực:
+* Quyền sở hữu dữ liệu: đảm bảo về mặt vật lý rằng quyền sở hữu dữ liệu chỉ thuộc về người dùng và điều quan trọng là bảo vệ quyền riêng tư
+* Sức mạnh tính toán dữ liệu: Sức mạnh tính toán được thực thi bởi hệ thống cấp phép thông qua bảo mật blockchain và do đó thuộc về hợp đồng thông minh bí mật (mục đích của mạng Phala là chạy hợp đồng thông minh bí mật).
+* Quyền sử dụng dữ liệu: do hệ thống phân quyền chuyển giao. Người dùng ủy quyền cho nhà phát triển và bên thứ ba có thể sử dụng phần được ủy quyền
+
+Nhiều dự án blockchain tự hào rằng chúng có thể "phá đảo dữ liệu", điều này khiến tôi thấy tẻ nhạt. Và như bạn có thể thấy, chúng tôi thực hiện điều đó như thế nào?
+* Đầu tiên, W3A cung cấp SDK dành cho web và thiết bị di động: chủ sở hữu trang web có thể truy cập SDK W3A và theo dõi nội dung điểm bị chôn vùi thông qua mã hóa đầu cuối. Đây là đảm bảo: khóa riêng tư chỉ thuộc sở hữu của người dùng và thiết bị khai thác TEE và cả nhà phát triển và chúng tôi đều không thể giải mã dữ liệu
+* Thứ hai, phân quyền quản lý dữ liệu người dùng: Người dùng có thể vào bảng điều khiển W3A để quản lý dữ liệu và các quyền truy cập của nó bằng chữ ký khóa riêng của mình. Anh ấy có thể xóa và tải xuống tất cả dữ liệu của mình
+* Thứ ba, đối với bên thứ ba muốn sử dụng dữ liệu: anh ta có thể gửi các hợp đồng thông minh bí mật của mạng Phala thông qua hợp đồng W3A được tạo mẫu hoặc SQL tùy chỉnh. Các hợp đồng tính toán này sẽ kiểm tra xem người dùng có cho phép chữ ký khóa cá nhân hay không. Nếu hoàn thành, chương trình phân tích có thể kết thúc phân tích dữ liệu trong TEE và hiển thị dữ liệu kết quả cho nhà phát triển. Trong quá trình này, không ai có thể xem dữ liệu, nhưng toàn bộ quy trình và dữ liệu được tin cậy
+
+Vì vậy, người ta có thể hỏi, việc tích hợp W3A có yêu cầu phát triển phức tạp không?
+
+Câu trả lời là không, chỉ cần nhúng một vài dòng mã vào một ứng dụng hiện có và hợp đồng bí mật của chúng tôi sẽ thực hiện phần còn lại. Nó đơn giản như tích hợp Google Analytics. Chúng tôi sẽ cung cấp Ứng dụng quản lý dữ liệu cá nhân cho người dùng và chương trình phân tích dữ liệu phụ trợ cho các nhà phát triển.
+
+## What technical schemes do you have when it comes to the storage in the trusted computing process?
