@@ -557,4 +557,157 @@ Nếu bạn không muốn di chuyển hoàn toàn khỏi Ethereum, bạn có th�
 
 Quá trình di chuyển hoàn toàn có thể hoạt động tốt hơn. Phala hỗ trợ hợp đồng thông minh WASM và bất kỳ ngôn ngữ nào hỗ trợ WASM đều có thể được sử dụng để phát triển hợp đồng Phala. Đặc biệt, đối với mã Solidity hiện có, trình biên dịch có thể được sử dụng để tự động di chuyển mã từ Solidity sang WASM.
 
-## In the ideal data privacy scheme, there will be a variety of data privacy protection. From the perspective of design, how do we extend the design of the data privacy for apps?
+## Trong sơ đồ bảo mật dữ liệu lý tưởng, sẽ có nhiều biện pháp bảo vệ quyền riêng tư dữ liệu. Từ góc độ thiết kế, làm cách nào để chúng tôi mở rộng thiết kế bảo mật dữ liệu cho các ứng dụng?
+Hiện nay có nhiều kỹ thuật khác nhau có thể triển khai các mức độ bảo vệ quyền riêng tư khác nhau. Họ thường được chia thành ba thế hệ:
+* Các đại diện tiêu biểu của công nghệ thế hệ đầu tiên là Zcash và Monero. Họ đã đạt được sự bảo vệ quyền riêng tư của giao dịch thông qua các công nghệ như bằng chứng không có tri thức, chữ ký vòng và giao dịch bí mật. Một tính năng nổi bật là công nghệ của họ có thể bảo vệ quyền riêng tư giao dịch của các loại tiền bản địa.
+* Đại diện điển hình của công nghệ thế hệ thứ hai là Aztec, một giao thức bảo mật trên Ethereum, sử dụng công nghệ tương tự như Zcash và có thể bảo vệ quyền riêng tư giao dịch cho bất kỳ mã thông báo ERC20 nào. Công nghệ thế hệ thứ hai là phần mở rộng của thế hệ thứ nhất, nhưng chúng chỉ có thể bảo vệ quyền riêng tư của giao dịch. Nếu nó liên quan đến các hợp đồng thông minh Turing hoàn chỉnh, nó không thể làm gì cả.
+* Trong thế hệ thứ ba của công nghệ, chúng tôi hy vọng sẽ mở rộng khái niệm 'bảo vệ quyền riêng tư' thành 'bảo vệ bí mật'. Quyền riêng tư không chỉ đề cập đến quyền riêng tư trong giao dịch của người dùng mà còn bảo vệ mọi dữ liệu bí mật trong hợp đồng thông minh không bị rò rỉ. Với công nghệ hợp đồng thông minh hiện tại, tất cả dữ liệu phải được tiết lộ đầy đủ và chúng tôi hy vọng rằng 'Hợp đồng thông minh bí mật' có thể giống như hợp đồng thông minh Turing hoàn chỉnh của Ethereum, có thể thực hiện các tính toán chung mà không để lộ dữ liệu bí mật.
+
+Hiện tại, công nghệ hợp đồng thông minh bí mật có thể được thực hiện thông qua điện toán đa bên (MPC) và môi trường thực thi đáng tin cậy (TEE). Trước đây là dựa trên các kỹ thuật mật mã thuần túy như mã hóa đồng hình và bằng chứng không có tri thức, không dựa vào phần cứng và có thể được áp dụng hiệu quả trong một số lĩnh vực cụ thể, chẳng hạn như xác minh số ngẫu nhiên, tạo khóa phân tán, v.v., nhưng có trung bình một triệu lần mất hiệu suất trong máy tính nói chung. Loại thứ hai dựa trên phần cứng máy tính đáng tin cậy (chủ yếu là CPU Intel), nhưng nó đã có thể triển khai tính toán mục đích chung một cách hiệu quả.
+
+Mạng Phala đã chọn một giải pháp điện toán đáng tin cậy và cam kết thực hiện hợp đồng thông minh toàn cầu của Turing nhằm bảo vệ dữ liệu bí mật.
+
+# Hợp đồng
+## Tại sao giao tiếp hợp đồng chéo lại khó khăn?
+* Tất cả các thợ đào Eth đang thực hiện các hợp đồng cùng một lúc và thuật toán đồng thuận và sự an toàn được xác định bởi Ethereum, vì vậy không có vấn đề gì khi giao tiếp giữa các hợp đồng. Vấn đề là tiến độ quá tốn thời gian.
+* Bởi vì sự đồng thuận blockchain của TEE được đảm bảo bởi TEE, mỗi người khai thác chạy các hợp đồng bí mật riêng biệt, nếu không toàn bộ công việc sẽ gặp rắc rối nếu một số phần mềm bị tấn công. Một ưu điểm khác là điều này hỗ trợ hệ thống tính toán song song và cải thiện hiệu suất.
+
+## Dựa trên câu hỏi này, làm thế nào để triển khai chức năng đáng tin cậy và có thể xác minh?
+Giải pháp của Ekiden là tính toán cục bộ từng hợp đồng bí mật và xuất kết quả trên chuỗi. Nhược điểm là phương pháp này sẽ làm mất khả năng gọi giữa các hợp đồng bí mật.
+
+TEEX không phải là một mạng điện toán để chạy các hợp đồng thông minh. Trong hợp đồng thông minh, tất cả các đầu ra được xác định nếu được cung cấp đầu vào. Do đó, các đầu vào thường là dữ liệu trên chuỗi. TEEX thiên về các tác vụ tính toán riêng biệt, nơi người dùng trực tiếp cung cấp dữ liệu mà không cần đảm bảo tính nhất quán. Vì vậy TEEX không khả dụng khi tính toán đồng bộ trạng thái giữa các tác vụ.
+
+Chúng tôi đã phát hiện ra yêu cầu và vấn đề này và thiết kế của chúng tôi đã tiến thêm một bước: các hợp đồng có thể gọi nhau trước khi thực hiện tính toán và Hợp đồng B có thể tham chiếu đến các kết quả trên dây chuyền của Hợp đồng A. Phương pháp triển khai này rất giống với thiết kế chuỗi tiếp sức của Polkadot và parachain. Khó khăn nằm ở việc đồng bộ hóa dữ liệu, trình tự trạng thái và giao thức truyền thông. Sau khi nghiên cứu với nhóm Polkadot, chúng tôi đã thiết kế một sơ đồ hoàn thiện. Có thể dễ dàng đạt được hiệu ứng tương tự với TEEX trên Phala, nhưng điều ngược lại là không thể.
+
+## Làm thế nào để đảm bảo tính bảo mật xác thực của các hợp đồng bí mật?
+Nếu người mua có thể tự ý gửi mã phân tích và người bán phê duyệt và thực hiện mã đó, hầu hết người bán sẽ không thể kiểm tra. Và rất dễ dàng để nhúng các lỗi vào mã phức tạp mà kiểm toán viên khó phát hiện.
+* Chúng tôi có thể duy trì một cơ sở mã chứa các mô-đun đã được kiểm toán chung và nếu chúng tôi xây dựng các khối từ các mô-đun hiện có, sẽ có ít công việc hơn.
+* Hỗ trợ công cụ phân tích chung bao gồm nhiều yêu cầu với chi phí kiểm tra thấp (Dữ liệu lớp SQL tập trung Sản phẩm thị trường: Google BigQuery), chẳng hạn như SQL.
+
+## Sự khác biệt giữa hợp đồng thông minh Eth và hợp đồng Phala là gì?
+Nói một cách đơn giản, Phala là một Ethereum, nơi dữ liệu hợp đồng có thể được bảo mật. Nhiều thứ không thể thực hiện được trong Ethereum trở thành khả thi trong Phala.
+
+## Làm cách nào để các nhà phát triển tích hợp hợp đồng Thông minh Ethereum vào hợp đồng Phala?
+Chúng tôi sẽ hỗ trợ hợp đồng thông minh WASM và bất kỳ ngôn ngữ nào hỗ trợ WASM đều có thể được sử dụng để phát triển hợp đồng Phala. Cụ thể, đối với mã Solidity hiện có, bạn có thể di chuyển nó bằng trình biên dịch từ Solidity sang WASM.
+
+# TEE
+## TEE là gì？
+Nói một cách dễ hiểu, Môi trường Thực thi TEE là "cô lập". Chúng tôi đảm bảo tính bí mật và không can thiệp của quá trình thực thi bằng cách thiết lập một môi trường hoàn toàn khép kín ở cấp độ phần cứng.
+
+Nghe có vẻ khó tin? Chắc hẳn mọi người đều có loại phần cứng đáng tin cậy này trong điện thoại của họ, chẳng hạn như tính năng vân tay của iPhone. IPhone có một con chip dành riêng để xác minh và lưu trữ dấu vân tay. Hoàn toàn không có cách nào từ bên ngoài can thiệp vào toàn bộ quá trình xác nhận hoặc đọc bất kỳ dữ liệu xác thực nào. Con chip chỉ cho nhà phát triển ứng dụng biết "có" hoặc "không". Các nhà phát triển có thể tin tưởng vào kết quả xác minh dấu vân tay miễn là họ có thể chứng minh rằng môi trường xác minh đã hoàn tất.
+
+## Có khó để di chuyển mã không?
+Mã chạy bên trong TEE cần được phát triển theo SDK của chúng tôi. Nhưng nhìn chung, công ty người mua đã có một giải pháp kỹ thuật. Ví dụ: máy học, nếu được thực hiện trong TEE, sẽ yêu cầu di chuyển toàn bộ bộ mã sang SDK với chi phí cao.
+
+## Học sâu thường sử dụng GPU cho máy tính lớn. TEE có dựa trên CPU không?
+* Hiện tại, TEE chỉ hỗ trợ CPU. Nvidia đang bổ sung hỗ trợ TEE cho các GPU của mình, vì vậy khả năng tính toán GPU sẽ khả thi trong tương lai (nhưng không phải bây giờ)
+* Xem xét tính toán song song với nhiều CPU. Theo kinh nghiệm của Google, các tác vụ tính toán ít phức tạp hơn có thể được giải quyết bằng máy xếp chồng
+
+## Điều gì sẽ xảy ra nếu TEE có thể dựa trên GPU? Làm thế nào để đối mặt với vấn đề tập trung vào TEE khi khả năng tính toán cao hơn?
+Đầu tiên, sức mạnh tính toán của TEE càng cao thì Phala càng tốt, mà không gây ra vấn đề tập trung, đây là một đặc điểm của kiến ​​trúc kết hợp TEE-blockchain. Lý do cơ bản là sự khác biệt cơ bản giữa Phala và các nguyên tắc blockchain ngày nay.
+
+Bitcoin và Ethereum sử dụng blockchain để giải quyết vấn đề chi tiêu gấp đôi và cái giá phải trả là chúng cần phải chạy một thuật toán đồng thuận đắt tiền trên mỗi nút để đạt được trạng thái nhất quán của tất cả các nút, do đó thực hiện "de-trust".
+
+Không giống như các chuỗi này, de-trust của Phala không chỉ cho phép phần cứng hoạt động như một bên thứ ba thông qua đảm bảo phần cứng đáng tin cậy mà còn cho phép bảo mật dữ liệu. Do đó, các nút của Phala về mặt kỹ thuật là "không phải Byzantine" về bản chất và hợp đồng có thể được thực hiện một cách an toàn mà không cần đến một thuật toán đồng thuận đắt tiền.
+
+Vì các thợ đào Phala không phải là Byzantine, một số tính năng rất thiết thực có sẵn.
+
+Đầu tiên là tính song song ở cấp độ hợp đồng. Vì không phải Byzantine, chúng tôi không cần phải bỏ tin tưởng bởi sự đồng thuận trên mỗi nút, vì vậy mỗi hợp đồng chỉ cần chạy trên ít nhất một người khai thác và mỗi người khai thác chỉ chịu trách nhiệm chạy hợp đồng của riêng mình, với các hợp đồng khác nhau được thực hiện song song trên toàn mạng. Kết quả là, hiệu suất tính toán của mạng tăng tuyến tính với sự gia tăng của các thợ đào, điều này có thể đạt được hiệu suất rất cao.
+
+Thứ hai là sự hỗ trợ vốn có của chuỗi chéo. Hợp đồng của Phala được thực hiện song song, vì vậy chúng tôi đã sử dụng blockchain để bổ sung cho TEE và thiết kế một bộ giao thức tương tác giữa các hợp đồng, tương thích với XCMP của Polkadot, vì vậy việc gọi chuỗi chéo cũng đơn giản như gọi hợp đồng.
+
+## Có vẻ như giải pháp công nghệ hiện tại của bạn phụ thuộc nhiều hơn vào Intel. Hầu hết mọi người nghĩ rằng Intel có thể ít làm điều ác hơn, nhưng về mặt kỹ thuật thì tốt hơn là có thể chuyển đổi tự do. Vậy bạn có dự định gì về mặt này? Bạn đang xem xét thêm nền tảng? Chẳng hạn như AMD?
+Đầu tiên, chúng ta hãy xem lại một chút thông tin cơ bản: TEE là một bộ tiêu chuẩn hệ thống TEE do Global Platform ban hành vào năm 2010, không phải do Intel tạo ra. Chúng tôi đã viết một câu chuyện nguồn gốc trước đây, bạn có thể xem nếu quan tâm.
+
+Nhiều sản phẩm thương mại hoặc mã nguồn mở thường đề cập đến các tiêu chuẩn TEE và triển khai nó theo các giao diện chức năng đã xác định của nó. Các tính năng tiêu chuẩn của TEE được định nghĩa gần đúng như sau:
+* Cơ chế bảo mật của sự hợp tác giữa phần mềm và phần cứng: Sự cô lập là thuộc tính thiết yếu của nó, có thể được hoàn thành bởi phần mềm, phần cứng hoặc các cơ chế bảo mật khác tích hợp phần mềm, phần cứng, IP và bus
+* Chia sẻ sức mạnh tính toán: sức mạnh tính toán tương đương và tài nguyên phần cứng hỗ trợ CPU
+* Tính cởi mở: TEE chỉ cần thiết nếu có một bên REE tương ứng. Chỉ khi mở mới có thể yêu cầu bảo vệ môi trường thực thi đáng tin cậy
+
+Ngoài SGX của Intel, còn có các giải pháp khác như SEV trong AMD, TrustZone trong ARM. Nhưng chúng tôi chọn phần cứng Intel làm lô TEE đầu tiên vì nền tảng Intel vừa mở vừa trưởng thành. Để ngăn chặn các thợ đào (và thậm chí cả Intel) làm điều xấu, các đặc điểm của mạng blockchain được phát huy tác dụng: Mạng cần thiết để xác minh xem kết quả CPU được phân phối có đáng tin cậy hay không. Mạng Phala tạo ra một lớp trừu tượng trên chữ ký, không dựa hoàn toàn vào Intel để cho biết chữ ký hoặc kết quả có đáng tin cậy hay không. Có một giao thức xác thực từ xa trong Intel mà chúng tôi chỉ tích hợp nó. Giả sử Intel làm điều xấu, hoặc có lỗi trong phần cứng, hoặc một số giao thức TEE trưởng thành hơn xuất hiện (như giao thức GPU để học AI), mạng Phala đều sẽ tích hợp tốt chúng.
+
+Đây cũng có thể được coi là một bổ sung cho TEE từ blockchain!
+
+## Sự khác biệt giữa TEE và các giải pháp tính toán đáng tin cậy khác, chẳng hạn như MPC là gì?
+SMPC (Tính toán đa bên an toàn) áp dụng chiến lược phân chia + làm xáo trộn. Chúng tôi chia thông tin đầu vào về quyền riêng tư được xử lý thành nhiều phần và nhập chúng vào nhiều nút để không có phần nào gây rò rỉ quyền riêng tư. Đồng thời, logic thực thi hiện có được biên dịch thành một "mạch", được phân phối giữa nhiều nút để thực thi nhằm đảm bảo tính riêng tư của tính toán. Ý tưởng xây dựng mạch điện cũng có liên quan đến ZK-Snarks. Vì việc tính toán xác thực giao dịch là tương đối cố định, nên không cần phải tạo mới mỗi lần, điều này làm giảm chi phí.
+
+Thách thức chính của tính toán đa bên an toàn là chi phí cao: sự phức tạp của giao tiếp giữa các nút, chi phí xây dựng mạch và gánh nặng bổ sung cần thiết để đề phòng các tác nhân độc hại.
+
+## Bạn có thể mô tả quá trình xác minh từ xa?
+Xác minh từ xa là một chức năng của TEE. Phần cứng tạo ra một yêu cầu xác minh bên trong TEE có chứa chữ ký phần cứng. Intel kiểm tra chữ ký và cấp chứng chỉ năng lực. Nói một cách đơn giản, đây giống như một bằng chứng không có kiến ​​thức, bất kỳ ai cũng có thể kiểm chứng, nhưng mạnh mẽ và linh hoạt hơn.
+
+## Cho đến nay, cả ba khách mời đã sử dụng bằng chứng không có kiến thức trong các dự án của họ. Làm thế nào về sự kết hợp của ba công nghệ? Kế hoạch nào có thể được thúc đẩy từ đó trong trí tưởng tượng của bạn?
+Từ quan điểm thực tế, cả bằng chứng không có kiến ​​thức về mật mã thuần túy và MPC đều có thể đạt được tính bảo mật cao và tính hoàn chỉnh về mặt lý thuyết, vì vậy chúng phù hợp với một số tình huống quan trọng nhất. Tuy nhiên, tất cả các công nghệ đều có những ứng dụng nhất định, với một mức giá nhất định.
+
+Chi phí của mật mã cao. Ví dụ, như Tiến sĩ Xie Xiang đã đề cập vừa rồi, MPC có thể hỗ trợ đào tạo mô hình học máy ở hai hoặc ba bên. Đối với một số vấn đề tính toán tổng quát hơn, chi phí có thể cao hơn một triệu lần so với ban đầu (tham khảo bài báo của Ekiden).
+
+TEE đạt được sức mạnh tính toán đa bên phổ quát với chi phí thấp, khoảng 1,5-2 lần chi phí tính toán gốc. Do đó, nó có thể được coi là một phần bổ sung cho sơ đồ mật mã mà tuyệt đối không theo đuổi tính hoàn chỉnh lý thuyết, có thể thực hiện 99% các ứng dụng thực tế trong cuộc sống hàng ngày của chúng ta.
+
+Một trong những hướng đi hiện tại của chúng tôi là thu thập và quản lý dữ liệu cá nhân, trong đó danh tính và khóa bảo mật được hoàn thành thông qua ZPK và MPC, trong khi các trang web và ứng dụng di động thông thường mà chúng tôi đang sử dụng có thể tạo ra một lượng lớn dữ liệu mỗi ngày. Với lượng dữ liệu lớn như vậy, chi phí của MPC là không thực tế, vì vậy TEE thực hiện 99% chức năng trong hệ thống của chúng tôi và là giải pháp phù hợp và hiệu quả nhất để thực thi.
+
+## Có vẻ như nền tảng được xác minh trước tiên phải cung cấp chứng chỉ. Toàn bộ chứng chỉ có phải là chứng chỉ AIK do CA cấp không?
+Đó không phải là trường hợp của SGX. SGX là:
+* Phần cứng đề xuất một trích dẫn chứa thông tin phần cứng, chương trình được tải trong enclave và tất cả thông tin phần sụn. Trích dẫn được ký bởi phần cứng và CA không liên quan đến phần này.
+* Trích dẫn được gửi đến máy chủ IAS và Intel quay lại để kiểm tra xem trích dẫn có khớp với chữ ký hay không vì Intel có cơ sở dữ liệu khóa công khai của phần cứng đáng tin cậy.
+* Sau khi Intel vượt qua kiểm tra, một chứng chỉ sẽ được cấp, đó là Báo cáo RA. Chứng chỉ này là X509 do IAS cấp và Intel là CA. Chứng chỉ chứa cam kết cho Enclave, vì vậy bên thứ ba có thể xác thực chương trình được thực thi trong Enclave.
+
+Cụ thể, giá trị MREnclave phụ thuộc vào tệp tham chiếu của chương trình được tải vào Enclave, được tạo bởi trình biên dịch SGX và mã đã biên dịch được ký bởi API SGX
+
+## Giải pháp của Phala bổ sung quyền riêng tư cho TEE và blockchain là gì? Sự khác biệt giữa Phala và dự án nổi tiếng Oasis Labs là gì? Tính năng đặc biệt của Phala, khả năng phối ghép đạt được như thế nào?
+Các khả năng bảo mật mà blockchain dường như thiếu có thể được triển khai dễ dàng trên TEE. Nhưng TEE, nếu không có sự trợ giúp của blockchain, sẽ để lại một số lỗ hổng cố hữu của nó chưa được giải quyết.
+
+Như đã đề cập trước đó, tính năng de-trust của Phala được đảm bảo bởi phần cứng đáng tin cậy, nhưng riêng phần cứng không giải quyết được hai vấn đề: tính khả dụng và tính nhất quán của trạng thái. Nếu phần cứng bị rút phích cắm, dịch vụ không thể được cung cấp và nhà cung cấp dịch vụ độc hại có thể chấm dứt dịch vụ bất kỳ lúc nào, điều này không phù hợp với tính khả dụng. Thứ hai, thường có nhu cầu tương tác giữa nhiều nút máy tính đáng tin cậy. Tuy nhiên, cơ sở của tính toán song song cho chúng ta biết rằng trình tự thực thi mã không rõ ràng thường dẫn đến Điều kiện đua, tức là chi tiêu gấp đôi trong tiền điện tử, không đáp ứng tính nhất quán của trạng thái.
+
+Kết quả là, Phala cuối cùng đã áp dụng kiến ​​trúc hỗn hợp TEE-blockchain. Chúng tôi mã hóa dữ liệu trạng thái và lưu trữ trên chuỗi, bất kỳ ai cũng có thể tải xuống mà không cần sự cho phép. Và với các thuật toán đồng thuận, mỗi nút sẽ có một trạng thái nhất quán.
+
+Kiến trúc hỗn hợp TEE-blockchain điển hình nhất là Ekiden từ Oasis Labs. Nhưng trong nghiên cứu ban đầu của chúng tôi, chúng tôi nhận thấy rằng Ekiden thiếu nền tảng cho khả năng kết hợp -- khả năng tương tác.
+
+Khả năng kết hợp là điều cần thiết trong ứng dụng blockchain thực tế và là cơ sở để thực hiện hiệu ứng mạng quy mô. 80% trong số 10 hợp đồng hàng đầu của Ethereum áp dụng sự kết hợp và tương tác giữa các hợp đồng. Tương tự, các giao thức thương mại dữ liệu của Phala cần được kết hợp với cơ sở hạ tầng trên chuỗi của các ứng dụng và dịch vụ, bao gồm lưu trữ phi tập trung, DeFi, v.v.
+
+Để đạt được khả năng kết hợp, Mạng Phala đã giới thiệu một cơ chế độc đáo của thiết kế phân lớp và tìm nguồn cung ứng sự kiện. Nói một cách đơn giản, Phala đã tách hai thao tác (đọc và ghi) hợp đồng. Và các hoạt động đọc được sắp xếp trên chuỗi, do đó loại bỏ Điều kiện cuộc đua và nhận ra bảo mật được chia sẻ giữa TEE, cho phép khả năng kết hợp giữa các hợp đồng và thậm chí chuỗi.
+
+# DID
+## Tại sao chúng ta cần công nghệ xác thực danh tính cá nhân?
+Bạn có thể nghĩ về Bitcoin và Eth vốn là riêng tư, nhưng chìa khóa cho nền tảng quyền riêng tư của nó là ẩn danh. Khi chuyển tiền trên Bitcoin hoặc Ethereum, nó sử dụng khóa riêng tư và địa chỉ được tạo bởi khóa cá nhân, không có số điện thoại liên hệ, tên thật, địa chỉ email và thông tin cá nhân khác của người dùng. Những gì bạn thấy là một chuỗi mật khẩu. Nhưng nếu bạn đến một sàn giao dịch và đăng nhập, nó yêu cầu số điện thoại cá nhân và chứng minh thư của bạn để đăng ký, sau đó địa chỉ của bạn được gắn với danh tính của bạn, kết nối khóa công khai với danh tính cá nhân của bạn.
+
+Từ góc độ bảo mật của Internet truyền thống, bất kể bạn sử dụng máy tính nào, địa chỉ IP đều được ghi lại, bao gồm số tài khoản, địa chỉ của bạn, v.v. Phân tích công việc xã hội cũng có thể theo dõi bạn dựa trên hành vi trên diễn đàn, tình bạn cá nhân và giao dịch của bạn.
+
+Kết quả là, chúng ta có thể thấy rằng khóa công khai của blockchain hiện chỉ giải quyết được một số vấn đề trong thế giới mã hóa. Trong khi 99,999% doanh nghiệp ngoài chuỗi vẫn gặp vấn đề về rò rỉ quyền riêng tư và quản lý tập trung không phù hợp, đây cũng là ưu điểm của DID:
+
+Sản phẩm DID có ít nhất ba người tham gia:
+* Người dùng, tức là người dùng DID, tạo và quản lý DID của mình thông qua ứng dụng hoặc ứng dụng và lưu trữ cục bộ dữ liệu liên quan đến danh tính
+* Trình xác thực (hoặc giao thức), cấp chứng chỉ kỹ thuật số cho người dùng để chứng minh danh tính của bạn, chẳng hạn như các cơ quan chính phủ, trường học và các tổ chức có thẩm quyền khác
+* Người gọi là doanh nghiệp, nhà phát triển, v.v. Họ cung cấp cho người dùng các dịch vụ ứng dụng dựa trên DID và ứng dụng xác minh DID của người dùng và chứng chỉ số. Ví dụ: ứng dụng Wechat mini sẽ yêu cầu Auth trên Wechat.
+
+Nó chủ yếu giải quyết hai loại vấn đề: quyền riêng tư và sự tin cậy.
+* Tạo cơ chế tin cậy với các biện pháp bảo mật hoàn chỉnh. Người dùng có thể tiết lộ thông tin nhạy cảm ít nhất có thể và cung cấp thông tin nhận dạng cho bên thứ ba khi họ có 100% quyền kiểm soát dữ liệu của chính mình. Thay vì có số điện thoại trong mỗi 100 ứng dụng trên điện thoại của họ
+* Cơ chế ủy quyền hoàn hảo. Khi người dùng cần có quyền hoặc xác thực, ủy quyền có thể được thực hiện thông qua xác thực và bên có quyền không thể lấy thông tin bên ngoài phạm vi ủy quyền của người dùng. Đây là phần cốt lõi của DID được gọi là khai báo có thể xác minh: sau khi trình khởi tạo xác minh rằng các thuộc tính cụ thể của người dùng (chẳng hạn như giới tính, tuổi, v.v.) là chính xác, trình khởi tạo sẽ bắt đầu một khai báo có thể xác minh về danh tính của người dùng. Bất kỳ bên đáng tin cậy nào (người xác minh) cần xác thực người dùng sẽ nhận được xác nhận quyền sở hữu có thể xác minh và xác minh tính xác thực của nó. Tiền đề cho hoạt động hiệu quả của hệ thống quản lý danh tính là bên được tin cậy phải thiết lập mối quan hệ đáng tin cậy với người khởi xướng khai báo.
+* Dựa vào hai điểm trên, việc hình thành sinh thái mạnh sẽ dễ dàng hơn. Hiện tại, cơ chế nhận dạng tập trung được sử dụng phổ biến không hơn WeChat, Alipay và các hệ thống khác, với một số xác thực của bên thứ ba. Nhưng vì DID có thể chứng minh mình vô tội, nên việc loại bỏ khủng hoảng niềm tin sẽ dễ dàng hơn, do đó làm tăng sự chấp nhận của thị trường. Chúng tôi tin rằng các dịch vụ nhận dạng hứa hẹn nhất trong tương lai sẽ dựa trên DID. Ví dụ, chúng tôi đều đăng ký bảo hiểm y tế, nhưng không chỉ nguy hiểm mà còn phiền phức khi làm lại ở mỗi thành phố.
+
+Bạn cũng có thể tham khảo một bức tranh và một bài báo hay:  
+https://www.chaindd.com/3253805.html
+
+![](https://camo.githubusercontent.com/fff11cf891214fd51d4a10857ecba9ba3006162a/68747470733a2f2f6861636b6d642e696f2f5f75706c6f6164732f7231636c42717231772e706e67)
+
+## Trở ngại hiện tại của DID là gì? Các giải pháp là gì?
+Vấn đề đầu tiên là định nghĩa không rõ ràng. Khái niệm DID mà tôi vừa đề cập khác với DID của Web3 ở một mức độ nào đó. DID thực có thể được tìm thấy trong định nghĩa W3C: số nhận dạng duy nhất trên toàn cầu, được đăng ký thông qua Công nghệ sổ cái phi tập trung (DLT) hoặc một số dạng mạng phi tập trung khác mà không cần đăng ký tập trung. DID yêu cầu tất cả các phần của kiến ​​trúc hệ thống nhận dạng phải được phân cấp, bao gồm lưu trữ, xác minh dữ liệu và giao dịch trên blockchain hoặc sổ cái phi tập trung. Từ giao thức ở dưới cùng đến ứng dụng ở trên cùng, tất cả các liên kết đều được phân cấp.
+
+Tuy nhiên, đối với môi trường trong nước, các yêu cầu quy định có tính thâm nhập cao và DID quá phi tập trung nên có thể không được chấp nhận. Ví dụ, đối với Bảo hiểm Y tế, nếu DID được sử dụng và người dùng từ chối báo cáo dữ liệu và dịch vụ, giám sát sẽ làm gì? Do đó, tương lai của dịch vụ DID ở Trung Quốc có thể là trạng thái tập trung cao độ + liên minh hai lớp. Có nghĩa là, các cơ quan chính phủ cấp chứng chỉ với khóa siêu riêng tư và các doanh nghiệp và liên minh được giám sát thực hiện báo cáo lưu trữ và mã hóa phi tập trung.
+
+Thứ hai, cơ sở hạ tầng vẫn còn một số bất cập. DID được phân lớp: giao thức mạng, sổ cái, giao thức DID, ứng dụng và một số lớp. Hiện tại, có các vấn đề về mất khóa cá nhân, khả năng mở rộng, hiệu suất và thậm chí cả trải nghiệm. Ví dụ: nếu khóa cá nhân bị mất, danh tính của người dùng hiện không thể khôi phục được.
+
+Thứ ba là DID sẽ nhanh chóng khiến dữ liệu bị cô lập, nhưng vấn đề sau đó vẫn chưa được giải quyết dẫn đến câu hỏi: doanh nghiệp, ứng dụng nào sẽ sử dụng DID? Trên thực tế, dữ liệu nằm rải rác giữa từng người dùng rất khó chạy hiệu quả. Có rất nhiều dự án tuyên bố sẽ phá vỡ sự cô lập dữ liệu, nhưng không ai có thể giải quyết vấn đề này. W3A dựa trên giao thức Phala chắc chắn đang làm việc cho điều này, nhưng chúng tôi cần phải thực hiện nhanh chóng với nỗ lực rất nhiều.
+
+## Có khả năng nào DID có thể bị mất không? Làm thế nào để khôi phục nó? Phala có thể làm gì về điều này?
+Để ngăn ngừa nguy cơ tiết lộ thông tin liên quan, dữ liệu riêng tư sẽ không được lưu trữ trên chuỗi hoặc sổ cái phi tập trung, ngay cả dưới dạng mã hóa. Chỉ số nhận dạng ẩn danh (DID), khóa công khai ẩn danh và địa chỉ proxy mới được lưu trữ trên chuỗi để tất cả dữ liệu cá nhân có thể được trao đổi bên ngoài sổ cái. Ngoài ra, việc mã hóa dữ liệu riêng tư được lưu trữ trên chuỗi rất dễ bị tấn công và dễ dẫn đến việc rò rỉ khóa cá nhân, vì vậy dữ liệu quan trọng cần được chuyển đổi ngoài chuỗi.
+
+Xác thực tập trung hiện tại sử dụng công nghệ sinh trắc học (dấu vân tay) TEE, đánh dấu nhận dạng thông qua TEE. Ví dụ: khi bạn sử dụng Alipay, bạn đang thực sự gọi TEE của một thiết bị thông minh để thực hiện thao tác hộp đen trên sinh trắc học như dấu vân tay, an toàn hơn. Nhưng khi bạn thay đổi điện thoại di động của mình, bạn cần phải nhập lại.
+
+Sự cố này hoạt động trong một dịch vụ tập trung vì có các id khác, chẳng hạn như số điện thoại di động, có thể được liên kết. Nhưng mã định danh duy nhất cho DID là khóa cá nhân. Làm thế nào để giải quyết nó?
+* Một số dịch vụ sử dụng khóa nhiều lớp. Nghĩa là, người dùng lưu trữ khóa riêng tư ngoại tuyến và lớp ứng dụng gọi ví phần cứng hoặc tính năng sinh trắc học
+* Một số dịch vụ sử dụng cơ chế liên hệ khẩn cấp. Sau khi xác thực ngoài chuỗi, một tập hợp các liên hệ khẩn cấp đạt đến ngưỡng có thể hỗ trợ việc thay thế nhanh chóng hoặc quản lý khóa cá nhân bị mất (có độ trễ). Loại dịch vụ này phổ biến hơn trong ví hợp đồng thông minh, chẳng hạn như MyKey ở Trung Quốc
+
+Vấn đề mất hoặc khôi phục khóa cá nhân cho DID cũng giống như vấn đề Phala kết nối TEE với mạng phi tập trung: các bản sao lưu nhiều nút được mã hóa đảm bảo rằng dữ liệu trong hộp đen có thể được phục hồi trong một số điều kiện nhất định. Giao thức Phala có hai ưu điểm theo hướng DID:
+* Sử dụng TEE, ngưỡng thông lượng của các chữ ký được tăng lên rất nhiều trên chuỗi. Ví dụ, mỗi ngày có hàng trăm triệu yêu cầu nhận dạng WeChat, rất khó được hỗ trợ trên chuỗi, chưa kể đến việc tính toán khôi phục danh tính với các hợp đồng phức tạp. Nhưng với phần cứng đáng tin cậy, ngưỡng này có thể được nâng lên
+* Cung cấp môi trường lưu trữ thông tin đáng tin cậy hơn trước. Dữ liệu được liên kết với DID, và thậm chí cả chính khóa, có thể được mã hóa qua Phala và được đặt trong vùng lưu trữ an toàn, tương đương với một lớp bảo mật bổ sung bên ngoài két sắt. "Mã hóa đầu cuối" thậm chí có thể đạt được thông qua các đặc điểm sinh trắc học của TEE trên thiết bị thông minh và TEE trong thiết bị đáng tin cậy trên Phala, với xác thực bắt tay trong một kênh được mã hóa.
+* Thứ ba là sự tương tác xuyên chuỗi. Chúng tôi biết rằng hầu hết người dùng hiện có nội dung với nhiều chuỗi và nếu DID cần xác thực và ký cho nhiều chuỗi, thì cần phải có một số loại giao thức chuỗi chéo. Vì Phala dựa trên Substrate nên nó có thể cung cấp dịch vụ chữ ký lưu trữ chuyển tài sản đa chuỗi cơ bản cho ví hợp đồng thông minh của bên thứ ba - Vấn đề thứ tư là vấn đề tiếp theo sau DID: dữ liệu bị cô lập. Với hàng chục nghìn sức mạnh dữ liệu để tính toán chung, rất khó để thực hiện bất kỳ giao thức MPC nào, trong khi TEE tương đối dễ thực hiện điều này vì các tính năng đặc biệt của nó. Vì vậy, có thể nói rằng hộp dữ liệu W3A dựa trên Phala là một đối sánh tự nhiên cho DID!
